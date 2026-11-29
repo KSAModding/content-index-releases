@@ -12,7 +12,10 @@
     "url": "https://ksamods.gg/share/files/vehicle/hangglider/1.1.0",
     "sha256": "F3A94F08220BE2BCC1CA932AAD5BC5944C0109785912A80E52661EDF6FB69803",
     "size": 6089,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://archive.org/download/ksamods-vehicle-hangglider-1_1_0-142a386e/hangglider-1.1.0.zip"
+    ]
   },
   "install_size": 66305,
   "install": {
