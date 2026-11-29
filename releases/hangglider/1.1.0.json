@@ -1,0 +1,39 @@
+{
+  "spec_version": 1,
+  "id": "hangglider",
+  "type": "vehicle",
+  "version": "1.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-11-29T21:09:39Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://ksamods.gg/share/files/vehicle/hangglider/1.1.0",
+    "sha256": "F3A94F08220BE2BCC1CA932AAD5BC5944C0109785912A80E52661EDF6FB69803",
+    "size": 6089,
+    "content_type": "application/zip"
+  },
+  "install_size": 66305,
+  "install": {
+    "root": "hangglider",
+    "derived": true,
+    "folder": "hangglider"
+  },
+  "dependencies": [],
+  "listing": {
+    "name": "Pararocket",
+    "authors": [
+      "LefTab"
+    ],
+    "abstract": "A paraglider, with a rocket attached!",
+    "description": "Works surprisingly well.\nTurn by rolling with Q and E, then pitching with W and S\n\nUpdate 11/29/2026:\n-Fixed inverted controls (thanks Goddchen)\n\n## Screenshots\n\n![Screenshot 1](ksa-image:screenshot-27)",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "aircraft"
+    ],
+    "links": {
+      "homepage": "https://ksamods.gg/vehicles/hangglider"
+    }
+  }
+}
