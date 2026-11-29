@@ -1,0 +1,40 @@
+{
+  "spec_version": 1,
+  "id": "Glider",
+  "type": "vehicle",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-11-29T21:51:38Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://ksamods.gg/share/files/vehicle/Glider/1.0.0",
+    "sha256": "1D4FEC324F2F76D457BF095A661409BCDFAEEF3B1FCCE42A7199FE3FEC497A4E",
+    "size": 4643,
+    "content_type": "application/zip"
+  },
+  "install_size": 49510,
+  "install": {
+    "root": "Glider",
+    "derived": true,
+    "folder": "Glider"
+  },
+  "dependencies": [],
+  "listing": {
+    "name": "Rocket glider",
+    "authors": [
+      "LefTab"
+    ],
+    "abstract": "Very pleasant to fly powered glider",
+    "description": "This is the glider I made in my tutorial video https://www.youtube.com/watch?v=mKbaOOaPquQ\n\nFlies very well, and controls as any plane would.\n\n## Screenshots\n\n![Screenshot 1](ksa-image:screenshot-54)\n\n![Screenshot 2](ksa-image:screenshot-55)\n\n![Screenshot 3](ksa-image:screenshot-56)",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "aircraft",
+      "airplane"
+    ],
+    "links": {
+      "homepage": "https://ksamods.gg/vehicles/Glider"
+    }
+  }
+}
