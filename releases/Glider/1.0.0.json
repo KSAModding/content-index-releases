@@ -12,7 +12,10 @@
     "url": "https://ksamods.gg/share/files/vehicle/Glider/1.0.0",
     "sha256": "1D4FEC324F2F76D457BF095A661409BCDFAEEF3B1FCCE42A7199FE3FEC497A4E",
     "size": 4643,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://archive.org/download/ksamods-vehicle-glider-1_0_0-35deb723/Glider-1.0.0.zip"
+    ]
   },
   "install_size": 49510,
   "install": {
