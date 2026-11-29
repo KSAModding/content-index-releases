@@ -12,7 +12,10 @@
     "url": "https://ksamods.gg/share/files/vehicle/BlipAV2/1.0.0",
     "sha256": "69572E257B40E1858DC0AB91971B94C0D98B903551C4C2654330F732A9809B93",
     "size": 1890774,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://archive.org/download/ksamods-vehicle-blipav2-1_0_0-f5f6c0fc/BlipAV2-1.0.0.zip"
+    ]
   },
   "install_size": 65319951,
   "install": {
