@@ -922,6 +922,22 @@
       ]
     },
     {
+      "id": "BlipAV2",
+      "total": 0,
+      "hosts": {
+        "ksamods": 0
+      },
+      "releases": [
+        {
+          "version": "1.0.0",
+          "total": 0,
+          "hosts": {
+            "ksamods": 0
+          }
+        }
+      ]
+    },
+    {
       "id": "Boatmobile",
       "total": 3,
       "hosts": {
