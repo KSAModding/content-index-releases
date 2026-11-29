@@ -907,16 +907,16 @@
     },
     {
       "id": "BlipA",
-      "total": 11,
+      "total": 12,
       "hosts": {
-        "ksamods": 11
+        "ksamods": 12
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 11,
+          "total": 12,
           "hosts": {
-            "ksamods": 11
+            "ksamods": 12
           }
         }
       ]
