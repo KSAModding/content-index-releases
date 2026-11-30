@@ -149,6 +149,11 @@
       "in_sitemap": true
     },
     {
+      "id": "KSAStarship",
+      "thread": 1896,
+      "in_sitemap": false
+    },
+    {
       "id": "KSATelemetryOverlay",
       "thread": 1237,
       "in_sitemap": true
