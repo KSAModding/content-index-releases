@@ -1,0 +1,59 @@
+{
+  "spec_version": 1,
+  "id": "KSAStarship",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-11-30T09:51:06Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/cairn5/KSA-SpaceX/releases/download/v0.1.0/KSA-SpaceX-0.1.0.zip",
+    "sha256": "9A9EC6E8F53C8FC1AABFBBC60F7481AA195D1788D3341420FA236C62AC76DADE",
+    "size": 159936773,
+    "content_type": "application/zip"
+  },
+  "install_size": 176595171,
+  "install": {
+    "root": "KSAStarship",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.7",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "AdvancedFlightComputer",
+      "kind": "recommends",
+      "source": "authored"
+    },
+    {
+      "id": "KSAero",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/cairn5/KSA-SpaceX/releases/tag/v0.1.0",
+  "changelog_text": "The first release of KSA-SpaceX: a Starship and the Starbase launch tower for Kitten Space Agency, with a tower that can catch the ship.\n\n## Highlights\n\n**Starship**\n- A 9 m Starship: nose, body and an optional stretch tank, about 50 m tall.\n- Three Raptors and three Raptor Vacuums, each lit, throttled and gimballed on its own. The bells glow as they heat.\n- Four flaps that move in flight with KSAero.\n- A tiled heat shield, lighter on the GPU: the ship is now about 360k triangles, down from 1.2M.\n- Hot-gas RCS built flush into the skin.\n\n**Starbase**\n- The tower, the launch mount and its pad, replacing the stock pad at Starbase OLM A.\n- Working carriage, quick-disconnect arm and chopsticks. The tower window opens with **Alt+T**.\n- **Tower catches**, flown by AdvancedFlightComputer:\n  - The chopsticks swing together to meet the ship, and close parallel on her pins.\n  - The rails on top of the arms are spring-loaded shock absorbers.\n  - The arms then clamp and hold her.\n- Picture-in-picture cameras on the tower and the ship.\n\n## Requirements\n\n- Kitten Space Agency v2026.11.25.5949.\n- [StarMap](https://github.com/StarMapLoader/StarMap) for the tower's machinery, catches and cameras. Without it you get the ship and a static tower.\n- [KSAero](https://github.com/cairn5/KSAero) for moving flaps (optional).\n- [AdvancedFlightComputer](https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer) to fly the entry, bellyflop, landing and catch (optional). Catches need a build with catch support, which isn't in a released AFC version yet.\n\n## Install\n\n1. Copy the zip's `KSAStarship` folder into your profile's `mods` folder. Your profile is usually `Documents\\My Games\\Kitten Space Agency`.\n2. Copy the zip's `Vehicles\\starship` and `Vehicles\\Starbase_PadA_Site` into the profile's `Vehicles` folder.\n3. Add `KSAStarship` to the profile's `manifest.toml`:\n\n   ```toml\n   [[mods]]\n   id = \"KSAStarship\"\n   enabled = true\n   ```\n\n4. In each save, set up the tower once:\n   - launch `Starbase_PadA_Site` at Starbase OLM A;\n   - open the tower window with **Alt+T**;\n   - press **SEAT TOWER**.\n\nThe [README](https://github.com/cairn5/KSA-SpaceX#readme) has more on playing.\n\n## Known issues\n\n- **Catches don't always work yet.** A ship that hands over to the landing burn too high can light too early or drift off the axis. The tower then waves her off to the ground beside it.\n- **Fuel is one mixed fill per tank**, so the ship's centre of mass isn't quite the real ship's.\n- **The Raptor Vacuum's Isp is about 17 s low**, because the game models the nozzle simply.\n\n## Tested together\n\nPacked from a game profile running:\n- KSA-SpaceX `6770ffc`: tower `086fa93`, ship `d1b8635`.\n- KSAero `4d0c88e` on `feature/hinged-flap`.\n- AdvancedFlightComputer `d7ee910e` on `feature/attitude-physics-step`.\n\nFan-made; not affiliated with or endorsed by SpaceX. MIT licensed.",
+  "listing": {
+    "name": "KSA-SpaceX: Starship and Starbase",
+    "authors": [
+      "cairn5"
+    ],
+    "abstract": "A Starship and the Starbase launch tower, with chopsticks that catch the ship.",
+    "description": "A 9 m Starship and the Starbase launch tower for Kitten Space Agency. The tower's \"chopstick\" arms can catch the ship as she comes back down.\n\n![Starship coming down between the tower's chopsticks](ksa-image:tower-catch)\n\n## Starship\n\n- Nose, body and an optional 10 m stretch tank, about 50 m tall.\n- Three sea-level Raptors and three Raptor Vacuums. Each lights, throttles and gimbals on its own, and the bells glow as they heat up.\n- Four flaps, two forward and two aft. They move in flight with KSAero; without it they're fixed plates.\n- A tiled heat shield, and hot-gas RCS thrusters built flush into the skin, as on the real ship.\n\n## Starbase\n\n- The launch tower, the orbital launch mount and its pad, replacing the stock pad at the Starbase OLM A launch site.\n- A working carriage, quick-disconnect arm and chopsticks, run from the tower window (Alt+T).\n- Tower catches, flown by Advanced Flight Computer:\n  - The arms swing together to meet the ship, and close parallel on her pins.\n  - The rails on top of the arms are spring-loaded shock absorbers.\n  - The arms then clamp and hold her.\n- Picture-in-picture cameras on the tower and the ship.\n\n## How to use\n\n- **Set up the tower once per save.**\n  - Launch the `Starbase_PadA_Site` craft at Starbase OLM A.\n  - Open the tower window (Alt+T) and press SEAT TOWER.\n  - The craft is in the release zip's `Vehicles` folder, with a ready-built `starship`.\n- **Build the ship** in the editor. Each flap snaps onto its own hard point on the hull.\n- **Catch the ship** with Advanced Flight Computer: choose the tower's catch as the landing target, then fly the entry and the bellyflop. AFC flips the ship upright and flies her down between the arms.\n\nCatches need a build of Advanced Flight Computer with catch support, which isn't in a released version yet. Without StarMap the parts still load: you get the ship and a static tower.\n\nFan-made; not affiliated with or endorsed by SpaceX.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-spacex.1896/",
+      "repository": "https://github.com/cairn5/KSA-SpaceX",
+      "bugtracker": "https://github.com/cairn5/KSA-SpaceX/issues"
+    }
+  }
+}
