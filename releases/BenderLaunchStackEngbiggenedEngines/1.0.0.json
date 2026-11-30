@@ -12,7 +12,10 @@
     "url": "https://ksamods.gg/share/files/vehicle/BenderLaunchStackEngbiggenedEngines/1.0.0",
     "sha256": "3EE27C9C862B64DD6266C83A330C5EE54720070D60316D8E190E4D2E3E0B420B",
     "size": 130481,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://archive.org/download/ksamods-vehicle-benderlaunchstackengbiggenedengines-1_0_0-3c3ecc4e/BenderLaunchStackEngbiggenedEngines-1.0.0.zip"
+    ]
   },
   "install_size": 3407696,
   "install": {
