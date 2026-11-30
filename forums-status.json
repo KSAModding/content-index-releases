@@ -44,6 +44,11 @@
       "in_sitemap": true
     },
     {
+      "id": "DarkSky",
+      "thread": 1887,
+      "in_sitemap": false
+    },
+    {
       "id": "DeltaVMap",
       "thread": 978,
       "in_sitemap": true
