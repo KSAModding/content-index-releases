@@ -1,0 +1,46 @@
+{
+  "spec_version": 1,
+  "id": "DarkSky",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-11-30T01:23:12Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/Restricted117/DarkSky/releases/download/0.1.0/DarkSky.zip",
+    "sha256": "D9B949EFAB646875A7C8BDFB68696CDD62B41BD86F7565263C44169E136DA06C",
+    "size": 19017,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 38342,
+  "install": {
+    "root": "DarkSky",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Restricted117/DarkSky/releases/tag/0.1.0",
+  "listing": {
+    "name": "DarkSky",
+    "authors": [
+      "Restricted117"
+    ],
+    "abstract": "Dynamic Skybox Dimming for KSA",
+    "description": "Dark Sky is a KSA mod that dynamically dims the skybox based on how obstructed the current star is to the view port camera. Dark sky also allows you to change the max brightness of the stars/milky way and adjust the size/brightness of distant object sprites.\n\n\n### Day side\n![Day Side](ksa-image:day)\n\n### Night side\n![Night Side](ksa-image:night)",
+    "license": "MIT",
+    "tags": [
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/darksky-dynamic-skybox-dimming.1887/",
+      "repository": "https://github.com/Restricted117/DarkSky",
+      "bugtracker": "https://github.com/Restricted117/DarkSky/issues"
+    }
+  }
+}
