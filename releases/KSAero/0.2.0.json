@@ -1,0 +1,58 @@
+{
+  "spec_version": 1,
+  "id": "KSAero",
+  "type": "mod",
+  "version": "0.2.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-11-30T10:05:11Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/cairn5/KSAero/releases/download/v0.2.0/KSAero-0.2.0.zip",
+    "sha256": "5076CE25504DD54853445DB0E4F8539C9AC72A3B1425283990E57EE986476B48",
+    "size": 23549,
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://spacedock.info/mod/4647/KSAero/download/0.2.0"
+    ]
+  },
+  "install_size": 54717,
+  "install": {
+    "root": "KSAero",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.7",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "AdvancedFlightComputer",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/cairn5/KSAero/releases/tag/v0.2.0",
+  "changelog_text": "## What's new\n- **Starship-style hinged flaps.** A flap folds about its root hinge, from tucked against the hull to straight out. KSAero poses it in flight and hands it to AdvancedFlightComputer's aero controller, like the all-moving fins.\n- **Surfaces from other mods, with no code.** A parts mod ships a `KSAeroSurfaces.xml` in its own folder, listing its fins and flaps. KSAero reads one from every enabled mod once all mods have loaded, its own first, and logs what it found.\n  - Each entry's range, rate and rest fold are optional and default to KSAero's own.\n  - An entry can give its own hinge axis and pivot.\n  - KSA-SpaceX's Starship flaps use this.\n- **Scaled surfaces.** KSAero finds a scaled surface's panels where its scaled pose puts them.\n\nThe README has the `KSAeroSurfaces.xml` format.\n\n**Full Changelog**: https://github.com/cairn5/KSAero/compare/v0.1.3...4d0c88e (#3)\n\n## Compatibility\nValidated against KSA build version **2026.11.25.5949**. Its version check still names 2026.11.16.5901, so the game log shows a harmless \"tested against\" warning.\n\n## Installation\nExtract into `Documents\\My Games\\Kitten Space Agency\\mods\\`, so that the files end up in `mods\\KSAero\\`.\nRequires [StarMap](https://github.com/StarMapLoader/StarMap).\n\nYou can also download and install it with the mod manager **Borea**: https://ksamodding.github.io/Borea/\n\n## Downloads\n\n| File | SHA-256 |\n| --- | --- |\n| KSAero-0.2.0.zip | `5076ce25504dd54853445db0e4f8539c9ac72a3b1425283990e57ee986476b48` |\n\n## Provenance\nThis zip was packed by hand from a game profile running this build, not by the nightly workflow, so it has no attestation. The code is `4d0c88e`, merged into `master` in #3.",
+  "listing": {
+    "name": "KSAero",
+    "authors": [
+      "cairn5"
+    ],
+    "abstract": "All-moving fins for Kitten Space Agency, flown on the game's own aerodynamics.",
+    "description": "Adds all-moving fins (1 m, 2 m and 3 m) that attach to a hull like a landing leg. Each blade turns about its span axis, up to 45 degrees either way at 30 degrees a second.\n\nThe fins fly on the game's own panel aerodynamics: KSAero turns the fin's panels in the game's aero mesh as the blade moves, so the vehicle is never re-meshed and the fins get the same flow, shielding and loads as the rest of the craft.\n\nKSAero registers its fins with [Advanced Flight Computer](https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer), whose attitude control and landing guidance fly them. Without it, nothing moves the fins.\n\nEarlier versions (0.1.x up to 0.1.2) replaced the game's drag with a simple body-of-revolution model. The game's own aerodynamics now does better, so that model is gone.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksaero.1353/",
+      "repository": "https://github.com/cairn5/KSAero",
+      "spacedock": "https://spacedock.info/mod/4647/KSAero",
+      "bugtracker": "https://github.com/cairn5/KSAero/issues"
+    }
+  }
+}
