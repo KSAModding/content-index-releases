@@ -109,6 +109,11 @@
       "in_sitemap": true
     },
     {
+      "id": "KSA_XR",
+      "thread": 778,
+      "in_sitemap": false
+    },
+    {
       "id": "KsaBabel",
       "thread": 1454,
       "in_sitemap": true
