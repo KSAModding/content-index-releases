@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "KSA_XR",
+  "type": "mod",
+  "version": "0.2.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-01T15:32:26Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/Ybalrid/KSA_XR/releases/download/v0.2/KSA_XR.v0.2.zip",
+    "sha256": "BA0250C55ED15CBD1EA1E8B16F0D538BC748CB4C7E90C026D18D1B6B22DD0111",
+    "size": 3588900,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 5820865,
+  "install": {
+    "root": "KSA_XR",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Ybalrid/KSA_XR/releases/tag/v0.2",
+  "changelog_text": "This release updates the mod for compatibility with recent version of the game. it was checked against 5949 specifically.\n\n## Features\n\n- Stereoscopic rendering offscreen using 2 additional viewport within BRUTAL\n- Manually patched back into the XR viewports the render passes for engine exhausts, oceans, plantetary rings, and shadow mapping from the Sun into the offscreen render path \n- Displays hand-controller 3D models in your view:\n  - On runtime that provide the necessary extensions, they are loaded via `XR_EXT_render_model`, and they are animated via `XR_EXT_render_model_interaction`\n  - On Meta's runtime, the proprietary extension `XR_FB_render_model` is used instead.\n  - On runtimes that do not support providing render models for controllers, a pair of openly licensed 3D generic models obtained from the WebXR are positioned at the tracked user hand \"Grip\" pose.\n\n## Issues\n\n- Low performance, read the readme of the repo about settings. On Meta (Oculus / Link) runtime, it may cause reprojection artifacts to show up. VDXR and SteamVR do not have this issue.\n- Rendering path for the XR view is **not** the one used by the main desktop view of the game. Multiple effects are not rendered properly. Some of these effects will be re-introduced in future releases.",
+  "listing": {
+    "name": "KSA_XR",
+    "authors": [
+      "Ybalrid"
+    ],
+    "abstract": "OpenXR mod for Kittens Space Agency",
+    "description": "[OpenXR 1.0](https://www.khronos.org/openxr/) support for [Kittens Space Agency](https://ahwoo.com/app/100000/kitten-space-agency)\n\nThis mod is intended to support any OpenXR compatible system implementing the HMD Form Factor, with a primary stereo view.\n\nThis mod is written against the [StarMap loader](https://github.com/StarMapLoader/StarMap)\n\nCurrent main branch tested against KSA build 5949, and StarMap 0.5.4\n\nNote: the above may not apply to the released build, as it may be required to build the current version of the code against the assemblies of the current KSA version.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa_xr-an-openxr-mod-for-kitten-space-agency.778/",
+      "repository": "https://github.com/Ybalrid/KSA_XR",
+      "bugtracker": "https://github.com/Ybalrid/KSA_XR/issues"
+    }
+  }
+}
