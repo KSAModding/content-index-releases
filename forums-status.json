@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-11-29T21:13:31Z",
-  "counted_at": "2026-11-29T21:13:31Z",
+  "checked_at": "2026-12-01T06:09:18Z",
+  "counted_at": "2026-12-01T06:09:18Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -46,7 +46,7 @@
     {
       "id": "DarkSky",
       "thread": 1887,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "DeltaVMap",
