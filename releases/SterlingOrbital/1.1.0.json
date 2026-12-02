@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "SterlingOrbital",
+  "type": "mod",
+  "version": "1.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-02T06:41:05Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "os": [
+    "windows"
+  ],
+  "download": {
+    "url": "https://github.com/SterlingOrbital/SterlingOrbital-SparrowLaunchSystem/releases/download/v1.1.0/SterlingOrbital_v1.1.0.zip",
+    "sha256": "549485EDBA2E22690831F48F6CE849D2CFA7009185986952F088CA517E1D7EE2",
+    "size": 98003653,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 183668572,
+  "install": {
+    "root": "SterlingOrbital",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/SterlingOrbital/SterlingOrbital-SparrowLaunchSystem/releases/tag/v1.1.0",
+  "changelog_text": "### v1.1.0 - Webcast cameras\n\n**New: webcast camera direction.** During a mission the webcast now runs its own cameras and cuts between shots on mission events, like a real launch broadcast: pad and tracking cameras at liftoff, a chase plane view of the ascent, onboard views down the booster and up from the interstage at stage separation, the second stage, split screen for booster and second stage, and the landing camera on the pad or the drone ship. Engine light flares the lens, and the onboard cameras shake with thrust, separation and touchdown.\n\n- Sterling Orbital menu > Webcast Cameras (Ctrl+Shift+C) and Webcast Lens Effects (Ctrl+Shift+E); both are saved.\n- The lens effects need the game's CMAA2 anti-aliasing off (the cameras work either way).\n\n**Fixes**\n- After a mission, the upper stage no longer starts turning when you switch it to Rate: the flight computer now fully hands control back (your attitude frame, rate limit and profile are restored, and no leftover target is left behind, also after RECOVER VEHICLE).\n- Webcast MAX-Q marker: now set at the real peak of dynamic pressure; on a light ascent it used to stay ahead of \"now\" for the rest of the flight.\n- Webcast: leaving with F2 and coming back no longer leaves the game UI half transparent or the top menu bar missing, and Ctrl+Shift+W can no longer open the webcast twice when another Sterling Orbital vehicle mod is installed.\n\n**Install / update:** replace the `SterlingOrbital` folder in `Documents\\My Games\\Kitten Space Agency\\mods\\` with the one in the zip, or update through Borea.\n\nRequires Kitten Space Agency 2026.11.25.5949 or newer and [StarMap](https://github.com/StarMapLoader/StarMap). License MIT AND CC-BY-4.0 (unchanged). Source: `source/SterlingFlight` in this repo.",
+  "listing": {
+    "name": "Sterling Orbital: Sparrow Launch System",
+    "authors": [
+      "Sterling Orbital"
+    ],
+    "abstract": "A reusable two-stage rocket with its own engines, a drone ship, and flight software that flies the whole mission and lands the booster back at the pad or at sea.",
+    "description": "The Sparrow is a reusable two-stage rocket for Kitten Space Agency. The flight software flies the whole mission:\nascent, staging, boostback or drone ship recovery, and a propulsive landing of the first stage.\n\n![The Sparrow booster after landing on the drone ship](ksa-image:hero)\n\nWhat's included:\n\n![Everything included in Sterling Orbital](ksa-image:whats-included)\n\n- Parts: first stage (clean and sooted liveries), interstage with built-in attitude thrusters, second stage, payload\n  adapter, fairing halves, grid fins, landing legs, the octaweb with nine Anvil 1D engines, and the Anvil Vac\n  upper-stage engine.\n- The autonomous drone ship \"It Was Never Goodbye\".\n- Flight software: mission control panel (Sterling Orbital menu or Ctrl+Shift+F), launch webcast, booster guidance\n  and landing, grid fin aerodynamics, landing leg suspension, engine sets (9 / 3 / 1), first-stage soot after the\n  entry and landing burns.\n- Webcast cameras: the broadcast cuts between pad, tracking, chase, onboard and landing cameras on mission events.\n\n![Exploded view of the Sparrow stack](ksa-image:exploded)\n\nAutomated flights launch from KSC (LC-39A) for now.\n\nParts derived from \"Falcon 9 - SpaceX\" by Stanley Creative, CC BY 4.0. Not affiliated with or endorsed by Space\nExploration Technologies Corp.\n",
+    "license": "MIT AND CC-BY-4.0",
+    "tags": [
+      "parts",
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sterling-orbital-sparrow-launch-system-reusable-rocket-autopilot-landings.1813/",
+      "repository": "https://github.com/SterlingOrbital/SterlingOrbital-SparrowLaunchSystem",
+      "bugtracker": "https://github.com/SterlingOrbital/SterlingOrbital-SparrowLaunchSystem/issues"
+    }
+  }
+}
