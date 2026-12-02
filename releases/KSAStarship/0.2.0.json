@@ -1,0 +1,59 @@
+{
+  "spec_version": 1,
+  "id": "KSAStarship",
+  "type": "mod",
+  "version": "0.2.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-02T09:33:39Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/cairn5/KSA-SpaceX/releases/download/v0.2.0/KSA-SpaceX-0.2.0.zip",
+    "sha256": "93C61665D28F7E9D3404E61C9B999CF06301AD008047A6D4A90510282FB73031",
+    "size": 163482123,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 182588830,
+  "install": {
+    "root": "KSAStarship",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.7",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "AdvancedFlightComputer",
+      "kind": "recommends",
+      "source": "authored"
+    },
+    {
+      "id": "KSAero",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/cairn5/KSA-SpaceX/releases/tag/v0.2.0",
+  "changelog_text": "## Changes\n\n- **Super Heavy placeholder:**\n  - Hot-stage ring (decoupler).\n  - 9 m x 70 m methalox tank, ~3,400 t, with 4 grid-fin hard points.\n  - One 33-Raptor cluster part: 3 + 10 gimbal, 20 fixed. Each engine toggles on its own (Prisma pattern, wired by tools/Bundle/ClusterWiring.cs). A bottom decoupler node for the launch mount.\n  - Grid fins fly as KSAero flat plates under a simple lattice visual.\n- **Raptors:**\n  - The Vacuum is assembled from the SL workbench's head plus model/raptor_vac_bell.json on every install.\n  - The newest powerhead pieces are carried over (untagged pieces in the engine's collections).\n  - The export turns any inward-wound piece outward.\n- **Plumes:** the Raptors' own templates (KSAStarship_RaptorSL / RaptorVac), drawn from the bell exit like stock, emission brightness 5.\n- **Catch funnel:** 0.8 m at the catch point (was 3 m), matching AFC's wave-off gate.\n- **Forward-flap camera:** looks aft down the body.\n- **README:** tower-catch picture, How to use at the top.\n\nNot yet in it: the nose logo halo fix (to follow on this branch).",
+  "listing": {
+    "name": "KSA-SpaceX: Starship and Starbase",
+    "authors": [
+      "cairn5"
+    ],
+    "abstract": "A Starship and the Starbase launch tower, with chopsticks that catch the ship.",
+    "description": "A 9 m Starship and the Starbase launch tower for Kitten Space Agency. The tower's \"chopstick\" arms can catch the ship as she comes back down.\n\n![Starship coming down between the tower's chopsticks](ksa-image:tower-catch)\n\n## Starship\n\n- Nose, body and an optional 10 m stretch tank, about 50 m tall.\n- Three sea-level Raptors and three Raptor Vacuums. Each lights, throttles and gimbals on its own, and the bells glow as they heat up.\n- Four flaps, two forward and two aft. They move in flight with KSAero; without it they're fixed plates.\n- A tiled heat shield, and hot-gas RCS thrusters built flush into the skin, as on the real ship.\n\n## Starbase\n\n- The launch tower, the orbital launch mount and its pad, replacing the stock pad at the Starbase OLM A launch site.\n- A working carriage, quick-disconnect arm and chopsticks, run from the tower window (Alt+T).\n- Tower catches, flown by Advanced Flight Computer:\n  - The arms swing together to meet the ship, and close parallel on her pins.\n  - The rails on top of the arms are spring-loaded shock absorbers.\n  - The arms then clamp and hold her.\n- Picture-in-picture cameras on the tower and the ship.\n\n## How to use\n\n- **Set up the tower once per save.**\n  - Launch the `Starbase_PadA_Site` craft at Starbase OLM A.\n  - Open the tower window (Alt+T) and press SEAT TOWER.\n  - The craft is in the release zip's `Vehicles` folder, with a ready-built `starship`.\n- **Build the ship** in the editor. Each flap snaps onto its own hard point on the hull.\n- **Catch the ship** with Advanced Flight Computer: choose the tower's catch as the landing target, then fly the entry and the bellyflop. AFC flips the ship upright and flies her down between the arms.\n\nCatches need a build of Advanced Flight Computer with catch support, which isn't in a released version yet. Without StarMap the parts still load: you get the ship and a static tower.\n\nFan-made; not affiliated with or endorsed by SpaceX.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-spacex.1896/",
+      "repository": "https://github.com/cairn5/KSA-SpaceX",
+      "bugtracker": "https://github.com/cairn5/KSA-SpaceX/issues"
+    }
+  }
+}
