@@ -1,0 +1,36 @@
+{
+  "spec_version": 1,
+  "id": "TinyGMKV",
+  "type": "vehicle",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-02T20:56:12Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://ksamods.gg/share/files/vehicle/TinyGMKV/1.0.0",
+    "sha256": "17559D6476BC14D49D0226BB2D862322D9CEAE770519AB3A7AB93EB74B1A2A76",
+    "size": 2300,
+    "content_type": "application/zip"
+  },
+  "install_size": 16657,
+  "install": {
+    "root": "Tiny G MK V",
+    "derived": true,
+    "folder": "Tiny G MK V"
+  },
+  "dependencies": [],
+  "listing": {
+    "name": "Tiny G MK V",
+    "authors": [
+      "Goddchen"
+    ],
+    "abstract": "4.83t to LEO - new record!",
+    "description": "## Screenshots\n\n![Screenshot 1](ksa-image:screenshot-57)",
+    "license": "CC-BY-4.0",
+    "links": {
+      "homepage": "https://ksamods.gg/vehicles/TinyGMKV"
+    }
+  }
+}
