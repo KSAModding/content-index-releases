@@ -304,6 +304,11 @@
       "in_sitemap": true
     },
     {
+      "id": "SterlingCondor",
+      "thread": 1939,
+      "in_sitemap": false
+    },
+    {
       "id": "SterlingOrbital",
       "thread": 1813,
       "in_sitemap": true
