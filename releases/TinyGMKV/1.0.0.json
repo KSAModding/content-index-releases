@@ -12,7 +12,10 @@
     "url": "https://ksamods.gg/share/files/vehicle/TinyGMKV/1.0.0",
     "sha256": "17559D6476BC14D49D0226BB2D862322D9CEAE770519AB3A7AB93EB74B1A2A76",
     "size": 2300,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://archive.org/download/ksamods-vehicle-tinygmkv-1_0_0-e19fbd7a/TinyGMKV-1.0.0.zip"
+    ]
   },
   "install_size": 16657,
   "install": {
