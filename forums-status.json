@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-01T06:09:18Z",
-  "counted_at": "2026-12-01T06:09:18Z",
+  "checked_at": "2026-12-02T02:09:35Z",
+  "counted_at": "2026-12-02T02:09:35Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -111,7 +111,7 @@
     {
       "id": "KSA_XR",
       "thread": 778,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KsaBabel",
