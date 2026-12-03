@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-02T02:09:35Z",
-  "counted_at": "2026-12-02T02:09:35Z",
+  "checked_at": "2026-12-03T12:07:43Z",
+  "counted_at": "2026-12-03T12:07:43Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -156,7 +156,7 @@
     {
       "id": "KSAStarship",
       "thread": 1896,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KSATelemetryOverlay",
