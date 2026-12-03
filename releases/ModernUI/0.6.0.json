@@ -1,0 +1,47 @@
+{
+  "spec_version": 1,
+  "id": "ModernUI",
+  "type": "mod",
+  "version": "0.6.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-03T12:03:25Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/ericnondahl/ModernUI/releases/download/v0.6.0/ModernUI.zip",
+    "sha256": "5046F7C67D4D5D195B4A404DEF350C39DF784CB19F53C12CE400C862A33ECEF2",
+    "size": 254209,
+    "content_type": "application/zip"
+  },
+  "install_size": 526290,
+  "install": {
+    "root": "ModernUI",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/ericnondahl/ModernUI/releases/tag/v0.6.0",
+  "changelog_text": "Resource rates on the bars, and an ELECTRICITY bar for the batteries.\n\n- **Resource rates.** Each bar at the bottom right shows how fast it is draining or filling, just before its percentage: KG/S for propellants, W for electricity. The game doesn't expose flows, so the HUD measures each amount's change over the last second of real time, per game second: steady at 1x and in time warp, held while paused, and started over when the capacity changes (a stage dropped, a vessel docked), so staging doesn't read as a drain. Hidden in CLEAN mode.\n- **ELECTRICITY bar.** A craft with batteries gets a bar for them under the propellants (the game's name for the resource, and its yellow with **Resource colours** on). The crew card's POWER reading is renamed ELECTRICITY to match. With six bars the stack keeps its old five-bar height, so it stays clear of the autopilot, burn and target cards above it.\n\n**Install:** unzip `ModernUI.zip` into your mods folder (you get `mods/ModernUI/`), enable ModernUI, and start the game through StarMap. Or install it with Borea: find ModernUI in Discover.\n\n**Dependencies:** [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.4 or later (Borea installs it for you). Built for KSA 2026.11.25.5949. Tested on Windows and macOS (the community Mac port); this release's changes so far on macOS only. Linux untested so far.\n\n**License:** MIT (see LICENSE). The bundled [Barlow](https://github.com/jpt/barlow) fonts (version 1.408) are under the SIL Open Font License 1.1; their license and the other notices are in THIRD_PARTY_NOTICES.md, in the zip and the repository.",
+  "listing": {
+    "name": "ModernUI",
+    "authors": [
+      "ericnondahl"
+    ],
+    "abstract": "A complete, minimalist replacement for the stock flight HUD that keeps the game in view",
+    "description": "# ModernUI\n\nModernUI replaces the whole stock flight HUD, controls included, with a modern, minimal\none: thin lines and big numbers, no boxes or frames. It stays at the edges of the screen\nand folds away when nothing needs you, so the game's visuals come first.\n\n![ModernUI in flight](ksa-image:Flight)\n\n- **Rings** for speed (filling towards orbit) and altitude; apoapsis and periapsis with\n  warp-to.\n- **A line-drawn navball** with every marker, heading, pitch, roll and their rates.\n- **Engine deck**: delta-v, TWR, stage; ignite, shutdown, stage, RCS.\n- **Resource bars** for the throttle, each propellant and the batteries' electricity, each\n  with how fast it is draining or filling (KG/S, W).\n- **Staging list** with each stage's delta-v, TWR, Isp and burn time, and what it fires\n  (engines with their fuel, decouplers, parachutes). Drag an action to another stage, or a\n  stage to reorder, in flight.\n- **Crew as wireframe cats**, with life support, electricity, radiation, and every vessel's next\n  crew deadline.\n- **Autopilot**, **burn control**, a **map-view burn editor**, a **target card**, and EVA\n  controls.\n- **Three modes** (P): CLEAN (gauges only, no controls), FLIGHT (panels fold to short headers), FULL.\n- **Six colours**: white, amber, orange, cyan, green or pink (Mods → ModernUI → Colour).\n- **Part windows to match**: a part's window (Open Details) and its click menu get the\n  same look, with tank contents as thin bars like the propellant bars (Mods → ModernUI →\n  Style part windows).\n- **Fits any window**: full screen, borderless or windowed, down to 4:3 (the HUD gets\n  smaller on a narrow window rather than overlapping).\n- **Your size**: 70% to 150% (Mods → ModernUI → Scale). Sizes above 100% need a window\n  wider than 16:9, such as an ultrawide.\n\nEvery control does what the stock button does, through the same game code.\n\n![Staging: hover an action to see it on the rocket, drag it to another stage, drag a stage to reorder](ksa-image:Staging)\n\n![A part's window and click menu in the HUD's style](ksa-image:PartWindow)\n\n![The HUD in each colour: white, amber, orange, cyan, green, pink](ksa-image:Colours)\n\n![Ascent in CLEAN mode](ksa-image:Clean)\n\n![Autopilot in orbit](ksa-image:Autopilot)\n\n![Burn editor in map view](ksa-image:BurnEditor)\n\n![EVA](ksa-image:Eva)\n\nTested on Windows and macOS (the community Mac port); reports from Linux are welcome.",
+    "license": "MIT AND OFL-1.1",
+    "tags": [
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/modernui-0-1-0-a-launch-webcast-style-flight-hud.1821/",
+      "repository": "https://github.com/ericnondahl/ModernUI",
+      "bugtracker": "https://github.com/ericnondahl/ModernUI/issues"
+    }
+  }
+}
