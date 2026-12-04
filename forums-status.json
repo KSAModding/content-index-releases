@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-03T12:07:43Z",
-  "counted_at": "2026-12-03T12:07:43Z",
+  "checked_at": "2026-12-04T13:34:21Z",
+  "counted_at": "2026-12-04T13:34:21Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -306,7 +306,7 @@
     {
       "id": "SterlingCondor",
       "thread": 1939,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "SterlingOrbital",
