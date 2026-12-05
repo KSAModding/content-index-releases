@@ -1,0 +1,53 @@
+{
+  "spec_version": 1,
+  "id": "sky-fawkes",
+  "type": "mod",
+  "version": "1.8.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-05T03:02:54Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/meow-sci/sky-fawkes/releases/download/v1.8.0/sky-fawkes-1.8.0.zip",
+    "sha256": "999D7361FFFE683F65C3487CE49B2F3C87D69C964307B1019392E25900867E92",
+    "size": 136205,
+    "content_type": "application/zip"
+  },
+  "install_size": 313626,
+  "install": {
+    "root": "sky-fawkes",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/sky-fawkes/releases/tag/v1.8.0",
+  "changelog_text": "**Updating:** back up `settings.json` from your existing `sky-fawkes/` folder, delete that old mod folder, extract the new `sky-fawkes/` folder, then restore your saved settings. Restart KSA after updating.\n\n## What's Changed\n* Feat/reentry realism by @alex-sherwin in https://github.com/meow-sci/sky-fawkes/pull/1\n\n## New Contributors\n* @alex-sherwin made their first contribution in https://github.com/meow-sci/sky-fawkes/pull/1\n\n**Full Changelog**: https://github.com/meow-sci/sky-fawkes/commits/v1.8.0",
+  "listing": {
+    "name": "sky-fawkes",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A reentry VFX mod",
+    "description": "Sky Fawkes adds reentry VFX\n\nMod name courtesy of community member NoMrBond\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n\n![screen2](ksa-image:screen2)\n\n\n![screen3](ksa-image:screen3)\n\n\n![screen4](ksa-image:screen4)\n\n\n![screen5](ksa-image:screen5)\n\n\n![screen6](ksa-image:screen6)\n\n\n![screen7](ksa-image:screen7)",
+    "license": "MIT",
+    "tags": [
+      "reentry",
+      "vfx",
+      "fire",
+      "flames",
+      "plasma"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sky-fawkes-release-reentry-vfx.1980/",
+      "homepage": "https://github.com/meow-sci/sky-fawkes",
+      "repository": "https://github.com/meow-sci/sky-fawkes",
+      "bugtracker": "https://github.com/meow-sci/sky-fawkes/issues"
+    }
+  }
+}
