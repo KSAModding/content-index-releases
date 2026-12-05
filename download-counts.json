@@ -920,16 +920,16 @@
     },
     {
       "id": "BenderLaunchStack",
-      "total": 5,
+      "total": 6,
       "hosts": {
-        "ksamods": 5
+        "ksamods": 6
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 5,
+          "total": 6,
           "hosts": {
-            "ksamods": 5
+            "ksamods": 6
           }
         }
       ]
@@ -6346,16 +6346,16 @@
     },
     {
       "id": "sillygoobshuttle",
-      "total": 20,
+      "total": 21,
       "hosts": {
-        "ksamods": 20
+        "ksamods": 21
       },
       "releases": [
         {
           "version": "0.9.0",
-          "total": 20,
+          "total": 21,
           "hosts": {
-            "ksamods": 20
+            "ksamods": 21
           }
         }
       ]
