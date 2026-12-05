@@ -299,6 +299,11 @@
       "in_sitemap": true
     },
     {
+      "id": "sky-fawkes",
+      "thread": 1980,
+      "in_sitemap": false
+    },
+    {
       "id": "StarMap",
       "thread": 384,
       "in_sitemap": true
