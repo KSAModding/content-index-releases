@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "KSA_XR",
+  "type": "mod",
+  "version": "0.2.1",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-06T19:05:12Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/Ybalrid/KSA_XR/releases/download/v0.2.1/KSA_XR.v0.2.1.zip",
+    "sha256": "AA6AFBE3463412A9D93DDC9E851EE691E9BA8158D1F19637B860962E9041E340",
+    "size": 3705235,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 6437313,
+  "install": {
+    "root": "KSA_XR",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Ybalrid/KSA_XR/releases/tag/v0.2.1",
+  "changelog_text": "This release was built against game build 5949.\n\n## Changes since v0.2\n\n- IVA cockpit interiors, windows, and canopy glass now render in VR.\n- Ambient occlusion adds contact shading to cockpit details and terrain in the headset.\n- Explosions, sparks, flying debris, and engine smoke trails now render in VR, including ground shadows cast by smoke trails.\n- Added scene bloom and the detailed Sun surface for close-up views.\n- Added support for KSA’s tone mapping and optional CMAA2 anti-aliasing in the headset.\n- Updated the bundled OpenXR loader and improved XR cleanup when closing the game.\n\nThe mod is now installable via the Borea mod manager\n\n**Full Changelog**: https://github.com/Ybalrid/KSA_XR/compare/v0.2...v0.2.1",
+  "listing": {
+    "name": "KSA_XR",
+    "authors": [
+      "Ybalrid"
+    ],
+    "abstract": "OpenXR mod for Kittens Space Agency",
+    "description": "[OpenXR 1.0](https://www.khronos.org/openxr/) support for [Kittens Space Agency](https://ahwoo.com/app/100000/kitten-space-agency)\n\nThis mod is intended to support any OpenXR compatible system implementing the HMD Form Factor, with a primary stereo view.\n\nThis mod is written against the [StarMap loader](https://github.com/StarMapLoader/StarMap)\n\nCurrent main branch tested against KSA build 5949, and StarMap 0.5.4\n\nNote: the above may not apply to the released build, as it may be required to build the current version of the code against the assemblies of the current KSA version.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa_xr-an-openxr-mod-for-kitten-space-agency.778/",
+      "repository": "https://github.com/Ybalrid/KSA_XR",
+      "bugtracker": "https://github.com/Ybalrid/KSA_XR/issues"
+    }
+  }
+}
