@@ -26,7 +26,7 @@
   },
   "dependencies": [],
   "changelog": "https://github.com/meow-sci/sky-fawkes/releases/tag/v1.9.0",
-  "changelog_text": "**Updating:** back up `settings.json` from your existing `sky-fawkes/` folder, delete that old mod folder, extract the new `sky-fawkes/` folder, then restore your saved settings. Restart KSA after updating.\n\n**Full Changelog**: https://github.com/meow-sci/sky-fawkes/compare/v1.8.0...v1.9.0",
+  "changelog_text": "- more visual settings exposed to player\n- smooth out some spikes and sharp mesh edges",
   "listing": {
     "name": "sky-fawkes",
     "authors": [
