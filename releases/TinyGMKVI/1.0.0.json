@@ -12,7 +12,10 @@
     "url": "https://ksamods.gg/share/files/vehicle/TinyGMKVI/1.0.0",
     "sha256": "BF2F7EBF572F0B2E0FCC33A139FD8EDFAE8F6163B86779FDD96D5DA2AE74B3B5",
     "size": 2428,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://archive.org/download/ksamods-vehicle-tinygmkvi-1_0_0-afddda60/TinyGMKVI-1.0.0.zip"
+    ]
   },
   "install_size": 19456,
   "install": {
