@@ -6749,16 +6749,16 @@
     },
     {
       "id": "TheHailMary",
-      "total": 43,
+      "total": 44,
       "hosts": {
-        "ksamods": 43
+        "ksamods": 44
       },
       "releases": [
         {
           "version": "1.3.0",
-          "total": 42,
+          "total": 43,
           "hosts": {
-            "ksamods": 42
+            "ksamods": 43
           }
         },
         {
