@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "PawPrints",
+  "type": "mod",
+  "version": "0.6.5",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-06T13:14:22Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "download": {
+    "url": "https://github.com/DymndLab/PawPrints/releases/download/v0.6.5/PawPrints-0.6.5.zip",
+    "sha256": "3CF6E05AB0DA63C75390648451D3C15B0EF858DC22D05C64427C54DB2734BA07",
+    "size": 6698139,
+    "content_type": "application/zip"
+  },
+  "install_size": 14945966,
+  "install": {
+    "root": "PawPrints",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "max": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/DymndLab/PawPrints/releases/tag/v0.6.5",
+  "changelog_text": "Sped up view placement and resizing by reusing craft measurements, added exportable diagnostic reports for troubleshooting, made scan progress and low-memory warnings clearer, and linked the scale slider to an editable numeric ratio.\n\n- Right-click **SCALE** to round to the nearest whole number, 5, or 10. Enter an exact ratio in **Adjust Scale**.\n- Low-memory warnings offer choices for manual generation and live previews. **Resume live updates** applies to the current session.\n- If the active vehicle differs from a saved drawing, select its vehicle and reopen the drawing.\n- The first resize in our Windows 1080p four-view test fell from 0.64 to 0.07 seconds. The complete placement, resize and export workflow went from 7.3 to 6.3 seconds.\n\nTested in Windows KSA 5949 with StarMap 0.5.4. Native Linux was not retested for this release.\n\nKnown issue: opening a drawing can preserve previously saved label shapes while newly placed labels use the current preference.",
+  "listing": {
+    "name": "PawPrints",
+    "authors": [
+      "Dymnd"
+    ],
+    "abstract": "Create blueprint-style craft drawings inside Kitten Space Agency, with projected and exploded views, annotations, and performance blocks.",
+    "description": "Turn the craft in your Vehicle Editor into a technical drawing. Put an assembled vehicle beside its exploded view, key the parts to a table, and pull engine figures onto the sheet. Add a kitten or banana for scale.\n\n![Gemini 7 on cream paper with an exploded assembly, an isometric view, a parts list and engine figures](ksa-image:gemini-7)\n\nUse exploded views to give a single assembly its own sheet. This Gemini 7 cargo bay shows the doors open and the tanks spaced for clear viewing of the assembly.\n\n![Exploded Gemini 7 cargo bay with tank callouts on charcoal paper](ksa-image:cargo-bay)\n\nStart with a blank sheet or a template. Arrange linked front and side views at a common scale, then add an isometric view, dimensions, flagnotes or formatted text. Finish with your own title block, paper theme and wear.\n\n![Blue lander drawing with linked front and right-side views, an isometric view, a parts list and flagnotes](ksa-image:lander)\n\nSave an editable drawing to reopen later, or preview and export a PNG at up to 4K.\n\nLoad a craft in the Vehicle Editor and choose **Editor > Open PawPrint Editor** or press **Ctrl+Alt+P**.\n",
+    "license": "MIT AND OFL-1.1",
+    "tags": [
+      "tools"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/pawprints-technical-drawings-creation-for-ksa-craft.1726/",
+      "repository": "https://github.com/DymndLab/PawPrints",
+      "bugtracker": "https://github.com/DymndLab/PawPrints/issues"
+    }
+  }
+}
