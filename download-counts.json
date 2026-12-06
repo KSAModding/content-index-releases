@@ -968,16 +968,16 @@
     },
     {
       "id": "BlipAV2",
-      "total": 4,
+      "total": 5,
       "hosts": {
-        "ksamods": 4
+        "ksamods": 5
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 4,
+          "total": 5,
           "hosts": {
-            "ksamods": 4
+            "ksamods": 5
           }
         }
       ]
@@ -6802,16 +6802,16 @@
     },
     {
       "id": "TinyGMKV",
-      "total": 7,
+      "total": 9,
       "hosts": {
-        "ksamods": 7
+        "ksamods": 9
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 7,
+          "total": 9,
           "hosts": {
-            "ksamods": 7
+            "ksamods": 9
           }
         }
       ]
