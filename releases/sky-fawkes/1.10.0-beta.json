@@ -1,0 +1,53 @@
+{
+  "spec_version": 1,
+  "id": "sky-fawkes",
+  "type": "mod",
+  "version": "1.10.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2026-12-06T00:55:48Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/meow-sci/sky-fawkes/releases/download/v1.10.0-beta/sky-fawkes-1.10.0-beta.zip",
+    "sha256": "D87CA968DD8204E8440D3020109D6141260EE0329CDC93AF13AC1D191F4CD315",
+    "size": 149821,
+    "content_type": "application/zip"
+  },
+  "install_size": 348539,
+  "install": {
+    "root": "sky-fawkes",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/sky-fawkes/releases/tag/v1.10.0-beta",
+  "changelog_text": "**Updating:** back up `settings.json` from your existing `sky-fawkes/` folder, delete that old mod folder, extract the new `sky-fawkes/` folder, then restore your saved settings. Restart KSA after updating.\n\n**Full Changelog**: https://github.com/meow-sci/sky-fawkes/compare/v1.9.0...v1.10.0-beta",
+  "listing": {
+    "name": "sky-fawkes",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A reentry VFX mod",
+    "description": "Sky Fawkes adds reentry VFX\n\nMod name courtesy of community member NoMrBond\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n\n![screen2](ksa-image:screen2)\n\n\n![screen3](ksa-image:screen3)\n\n\n![screen4](ksa-image:screen4)\n\n\n![screen5](ksa-image:screen5)\n\n\n![screen6](ksa-image:screen6)\n\n\n![screen7](ksa-image:screen7)",
+    "license": "MIT",
+    "tags": [
+      "reentry",
+      "vfx",
+      "fire",
+      "flames",
+      "plasma"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sky-fawkes-release-reentry-vfx.1980/",
+      "homepage": "https://github.com/meow-sci/sky-fawkes",
+      "repository": "https://github.com/meow-sci/sky-fawkes",
+      "bugtracker": "https://github.com/meow-sci/sky-fawkes/issues"
+    }
+  }
+}
