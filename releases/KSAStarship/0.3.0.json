@@ -1,0 +1,59 @@
+{
+  "spec_version": 1,
+  "id": "KSAStarship",
+  "type": "mod",
+  "version": "0.3.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-06T22:05:33Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/cairn5/KSA-SpaceX/releases/download/v0.3.0/KSA-SpaceX-0.3.0.zip",
+    "sha256": "A84DAE378F5144C5EEC2F179D63D62F7902EAA2D68727234BFD605BBECAF0CC3",
+    "size": 201099002,
+    "content_type": "application/zip"
+  },
+  "install_size": 223138544,
+  "install": {
+    "root": "KSAStarship",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.7",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "AdvancedFlightComputer",
+      "kind": "recommends",
+      "source": "authored"
+    },
+    {
+      "id": "KSAero",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/cairn5/KSA-SpaceX/releases/tag/v0.3.0",
+  "changelog_text": "## Changes\n\n- **Menu under Mods:** the KSAStarship menu now sits under the menu bar's **Mods** menu, beside other mods' entries (Mods > KSAStarship). The vent, cameras and fuel pages are all there.\n- **Fuel page** (Mods > KSAStarship > Fuel), for the craft you control:\n  - **Tanks:** each tank's contents by substance, its total, how full it is, and a dump reserve per tank.\n  - **Transfer** between any two tanks, at a set amount and rate. Bipropellants move together, in the source's mix ratio, so methalox moves CH4 and LOX in proportion.\n  - **Dump** any tank down to its reserve, at a shared rate.\n  - **CG:** the centre of mass now, and as it would be with the ticked tanks dumped to their reserves, with optional markers on the craft (blue now, orange after). Includes a belly-flop trim table per angle of attack, from the craft's own aero mesh.\n  - Transfers and dumps run in simulation time, and stop if you switch craft.\n- **Super Heavy:**\n  - **Grid fins:** three, where the model places them, on their own hard points. They fly as a 14 m² plate, the lattice's area.\n  - **Catch pins** under the two lateral grid fins, for tower catches with AFC.\n  - **RCS:** 8 hot-gas roll ports under the hot stage ring, rotation only, fed from the main tank.\n  - **Hot stage ring:** an open ring with a strut truss down onto the tank.\n  - **Engines:** the full 33-Raptor cluster again (3 / 10 / 20).\n  - **Looks:** the engine bay's flare and the tank's chines now show, and the tank and skirt have their own steel finish.\n- **Raptor plumes:** brighter (emission brightness 50, was 5).\n- **Editor:** flaps and grid fins are under KSAero's Aero category (were Structural).\n\nWorks with AFC and KSAero. The Super Heavy return's entry burn (Maximilian-Nesslauer/KSA-AdvancedFlightComputer#354) is on AFC's main, in its next release after v0.20.0.\n\n**Install:** unzip into `Documents/My Games/Kitten Space Agency/mods/`.\n\nSHA-256 of KSA-SpaceX-0.3.0.zip: `a84dae378f5144c5eec2f179d63d62f7902eaa2d68727234bfd605bbecaf0cc3`",
+  "listing": {
+    "name": "KSA-SpaceX: Starship and Starbase",
+    "authors": [
+      "cairn5"
+    ],
+    "abstract": "A Starship and the Starbase launch tower, with chopsticks that catch the ship.",
+    "description": "A 9 m Starship and the Starbase launch tower for Kitten Space Agency. The tower's \"chopstick\" arms can catch the ship as she comes back down.\n\n![Starship coming down between the tower's chopsticks](ksa-image:tower-catch)\n\n## Starship\n\n- Nose, body and an optional 10 m stretch tank, about 50 m tall.\n- Three sea-level Raptors and three Raptor Vacuums. Each lights, throttles and gimbals on its own, and the bells glow as they heat up.\n- Four flaps, two forward and two aft. They move in flight with KSAero; without it they're fixed plates.\n- A tiled heat shield, and hot-gas RCS thrusters built flush into the skin, as on the real ship.\n\n## Starbase\n\n- The launch tower, the orbital launch mount and its pad, replacing the stock pad at the Starbase OLM A launch site.\n- A working carriage, quick-disconnect arm and chopsticks, run from the tower window (Alt+T).\n- Tower catches, flown by Advanced Flight Computer:\n  - The arms swing together to meet the ship, and close parallel on her pins.\n  - The rails on top of the arms are spring-loaded shock absorbers.\n  - The arms then clamp and hold her.\n- Picture-in-picture cameras on the tower and the ship.\n\n## How to use\n\n- **Set up the tower once per save.**\n  - Launch the `Starbase_PadA_Site` craft at Starbase OLM A.\n  - Open the tower window (Alt+T) and press SEAT TOWER.\n  - The craft is in the release zip's `Vehicles` folder, with a ready-built `starship`.\n- **Build the ship** in the editor. Each flap snaps onto its own hard point on the hull.\n- **Catch the ship** with Advanced Flight Computer: choose the tower's catch as the landing target, then fly the entry and the bellyflop. AFC flips the ship upright and flies her down between the arms.\n\nCatches need a build of Advanced Flight Computer with catch support, which isn't in a released version yet. Without StarMap the parts still load: you get the ship and a static tower.\n\nFan-made; not affiliated with or endorsed by SpaceX.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-spacex.1896/",
+      "repository": "https://github.com/cairn5/KSA-SpaceX",
+      "bugtracker": "https://github.com/cairn5/KSA-SpaceX/issues"
+    }
+  }
+}
