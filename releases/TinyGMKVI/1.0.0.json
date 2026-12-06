@@ -1,0 +1,36 @@
+{
+  "spec_version": 1,
+  "id": "TinyGMKVI",
+  "type": "vehicle",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-06T20:22:05Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://ksamods.gg/share/files/vehicle/TinyGMKVI/1.0.0",
+    "sha256": "BF2F7EBF572F0B2E0FCC33A139FD8EDFAE8F6163B86779FDD96D5DA2AE74B3B5",
+    "size": 2428,
+    "content_type": "application/zip"
+  },
+  "install_size": 19456,
+  "install": {
+    "root": "Tiny G MK VI",
+    "derived": true,
+    "folder": "Tiny G MK VI"
+  },
+  "dependencies": [],
+  "listing": {
+    "name": "Tiny G MK VI",
+    "authors": [
+      "Goddchen"
+    ],
+    "abstract": "Sub 4 tons to LEO!",
+    "description": "## Screenshots\n\n![Screenshot 1](ksa-image:screenshot-61)",
+    "license": "CC-BY-4.0",
+    "links": {
+      "homepage": "https://ksamods.gg/vehicles/TinyGMKVI"
+    }
+  }
+}
