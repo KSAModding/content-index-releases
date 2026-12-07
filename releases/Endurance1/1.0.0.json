@@ -12,7 +12,10 @@
     "url": "https://ksamods.gg/share/files/vehicle/Endurance1/1.0.0",
     "sha256": "348FC74C45D6D2C5A2DD6715EEBF7EB664FDF9F60229A1788E40C5082C5B82A6",
     "size": 95293,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://archive.org/download/ksamods-vehicle-endurance1-1_0_0-846918fa/Endurance1-1.0.0.zip"
+    ]
   },
   "install_size": 1647901,
   "install": {
