@@ -1,0 +1,36 @@
+{
+  "spec_version": 1,
+  "id": "Endurance1",
+  "type": "vehicle",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-07T03:16:46Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://ksamods.gg/share/files/vehicle/Endurance1/1.0.0",
+    "sha256": "348FC74C45D6D2C5A2DD6715EEBF7EB664FDF9F60229A1788E40C5082C5B82A6",
+    "size": 95293,
+    "content_type": "application/zip"
+  },
+  "install_size": 1647901,
+  "install": {
+    "root": "Endurance1",
+    "derived": true,
+    "folder": "Endurance1"
+  },
+  "dependencies": [],
+  "listing": {
+    "name": "Endurance V1",
+    "authors": [
+      "Nova"
+    ],
+    "abstract": "The Endurance from Interstellar, to scale with The Hail Mary (~1.5x)",
+    "description": "## Screenshots\n\n![Screenshot 1](ksa-image:screenshot-62)",
+    "license": "CC-BY-4.0",
+    "links": {
+      "homepage": "https://ksamods.gg/vehicles/Endurance1"
+    }
+  }
+}
