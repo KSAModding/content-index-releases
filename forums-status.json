@@ -49,6 +49,11 @@
       "in_sitemap": true
     },
     {
+      "id": "DebrisSweep",
+      "thread": 2041,
+      "in_sitemap": false
+    },
+    {
       "id": "DeltaVMap",
       "thread": 978,
       "in_sitemap": true
@@ -179,6 +184,11 @@
       "in_sitemap": true
     },
     {
+      "id": "LaunchCatapult",
+      "thread": 2041,
+      "in_sitemap": false
+    },
+    {
       "id": "LonelyPlanets",
       "thread": 483,
       "in_sitemap": true
@@ -249,6 +259,11 @@
       "in_sitemap": true
     },
     {
+      "id": "ProcAeroParts",
+      "thread": 2041,
+      "in_sitemap": false
+    },
+    {
       "id": "purr2d2",
       "thread": 1500,
       "in_sitemap": true
@@ -302,6 +317,11 @@
       "id": "sky-fawkes",
       "thread": 1980,
       "in_sitemap": true
+    },
+    {
+      "id": "SpatialHud",
+      "thread": 2041,
+      "in_sitemap": false
     },
     {
       "id": "StarMap",
