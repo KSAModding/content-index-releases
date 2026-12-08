@@ -1,0 +1,59 @@
+{
+  "spec_version": 1,
+  "id": "KSAStarship",
+  "type": "mod",
+  "version": "0.4.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-08T22:16:35Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/cairn5/KSA-SpaceX/releases/download/v0.4.0/KSA-SpaceX-0.4.0.zip",
+    "sha256": "4D60241439BD972F52C90CD3870EB63D41D21904AD1C3AE9315E201427F72AE6",
+    "size": 202581183,
+    "content_type": "application/zip"
+  },
+  "install_size": 229057434,
+  "install": {
+    "root": "KSAStarship",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.7",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "AdvancedFlightComputer",
+      "kind": "recommends",
+      "source": "authored"
+    },
+    {
+      "id": "KSAero",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/cairn5/KSA-SpaceX/releases/tag/v0.4.0",
+  "changelog_text": "## Changes\n\n- **New part: Starship Nose (Payload Bay)**, a variant of the nose for carrying and deploying satellites. Swap it for the normal nose in the editor.\n  - **Doors:** Shuttle-style, two a side on the lee side, from the base to just under the forward RCS ports. They are hinged just above the heat shield and open to 120°.\n  - **Inside:** the bay is hollow, with ribs and stringers that follow the hull's steel panel lines. The header tank is a visible sphere in the nose and holds all of the nose's propellant.\n  - **Payload mounts:** two decoupler mounts, 4 m size: one on the bay floor and one on the windward wall facing out through the doors.\n  - Same flight computer, forward RCS, catch pins and flap hard points as the normal nose.\n- **Payload bay window** (Mods > KSAStarship > Payload bay): Open, Close and Stop for the whole bay or each door.\n  - The doors take 20 s to open and only move at 1x speed; they carry on when time warp ends.\n  - Their colliders move with them, so a payload can leave through the opening.\n  - Door angles are kept with your saves.\n  - Stock aero still treats the bay as closed, so open the doors in vacuum.\n\nKnown: the two roll RCS ports low on the bay sit on the aft doors and don't move with them. A ship with the payload bay nose can't be caught by the tower yet (the catch only knows the normal nose).\n\n**Install:** unzip into `Documents/My Games/Kitten Space Agency/mods/`.\n\nSHA-256 of KSA-SpaceX-0.4.0.zip: `4d60241439bd972f52c90cd3870eb63d41d21904ad1c3ae9315e201427f72ae6`",
+  "listing": {
+    "name": "KSA-SpaceX: Starship and Starbase",
+    "authors": [
+      "cairn5"
+    ],
+    "abstract": "A Starship and the Starbase launch tower, with chopsticks that catch the ship.",
+    "description": "A 9 m Starship and the Starbase launch tower for Kitten Space Agency. The tower's \"chopstick\" arms can catch the ship as she comes back down.\n\n![Starship coming down between the tower's chopsticks](ksa-image:tower-catch)\n\n## Starship\n\n- Nose, body and an optional 10 m stretch tank, about 50 m tall.\n- Three sea-level Raptors and three Raptor Vacuums. Each lights, throttles and gimbals on its own, and the bells glow as they heat up.\n- Four flaps, two forward and two aft. They move in flight with KSAero; without it they're fixed plates.\n- A tiled heat shield, and hot-gas RCS thrusters built flush into the skin, as on the real ship.\n\n## Starbase\n\n- The launch tower, the orbital launch mount and its pad, replacing the stock pad at the Starbase OLM A launch site.\n- A working carriage, quick-disconnect arm and chopsticks, run from the tower window (Alt+T).\n- Tower catches, flown by Advanced Flight Computer:\n  - The arms swing together to meet the ship, and close parallel on her pins.\n  - The rails on top of the arms are spring-loaded shock absorbers.\n  - The arms then clamp and hold her.\n- Picture-in-picture cameras on the tower and the ship.\n\n## How to use\n\n- **Set up the tower once per save.**\n  - Launch the `Starbase_PadA_Site` craft at Starbase OLM A.\n  - Open the tower window (Alt+T) and press SEAT TOWER.\n  - The craft is in the release zip's `Vehicles` folder, with a ready-built `starship`.\n- **Build the ship** in the editor. Each flap snaps onto its own hard point on the hull.\n- **Catch the ship** with Advanced Flight Computer: choose the tower's catch as the landing target, then fly the entry and the bellyflop. AFC flips the ship upright and flies her down between the arms.\n\nCatches need a build of Advanced Flight Computer with catch support, which isn't in a released version yet. Without StarMap the parts still load: you get the ship and a static tower.\n\nFan-made; not affiliated with or endorsed by SpaceX.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-spacex.1896/",
+      "repository": "https://github.com/cairn5/KSA-SpaceX",
+      "bugtracker": "https://github.com/cairn5/KSA-SpaceX/issues"
+    }
+  }
+}
