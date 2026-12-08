@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-06T23:33:46Z",
-  "counted_at": "2026-12-06T23:33:46Z",
+  "checked_at": "2026-12-08T04:56:11Z",
+  "counted_at": "2026-12-08T04:56:11Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -301,7 +301,7 @@
     {
       "id": "sky-fawkes",
       "thread": 1980,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "StarMap",
