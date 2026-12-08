@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "DebrisSweep",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-08T22:40:54Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/Rhen150/RhensDebrisSweep/releases/download/v0.1.0/DebrisSweep-0.1.0.zip",
+    "sha256": "26E726557685E2F6C2851B294983F7EF52EC3E89AB5A27989E840F5C41074CA0",
+    "size": 61051,
+    "content_type": "application/zip"
+  },
+  "install_size": 106686,
+  "install": {
+    "root": "DebrisSweep",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "SpatialHud",
+      "kind": "suggests",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/Rhen150/RhensDebrisSweep/releases/tag/v0.1.0",
+  "changelog_text": "First release of **Rhenium Aerospace Debris Cleanup** (id `DebrisSweep`): removes debris chosen by what a craft lacks (a command module, an engine, a docking port) and where it is (round a body, inside a lasso on the map, or at a launch site). Opens from Spatial UI's panel bar, or from its own button without Spatial UI. Works in a Borea instance.\n\nInstall: with [Borea](https://github.com/KSAModding/Borea) once listed, or by hand: unpack `DebrisSweep-0.1.0.zip` into `Documents\\My Games\\Kitten Space Agency\\mods\\` (one folder, `DebrisSweep`), and start KSA through [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.4 or later. Built for KSA v2026.11.16.5901.\n\nSHA-256 of `DebrisSweep-0.1.0.zip`: `26e726557685e2f6c2851b294983f7ef52ec3e89ab5a27989e840f5c41074ca0`",
+  "listing": {
+    "name": "Rhenium Aerospace Debris Cleanup",
+    "authors": [
+      "Rhenium Aerospace"
+    ],
+    "abstract": "Removes debris chosen by what a craft lacks (command module, engine, docking port) and where it is: per body, lasso or launch site.",
+    "description": "Pick what counts as debris (anything, craft without a command module, or craft without an engine, a command module or a docking port), then where: everything round a body, a lasso drawn on the map, or the area of a launch site. A panel in the Spatial UI style; without Spatial UI a button opens it.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "tools"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/",
+      "repository": "https://github.com/Rhen150/RhensDebrisSweep",
+      "bugtracker": "https://github.com/Rhen150/RhensDebrisSweep/issues"
+    }
+  }
+}
