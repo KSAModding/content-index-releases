@@ -1,0 +1,55 @@
+{
+  "spec_version": 1,
+  "id": "LaunchCatapult",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-08T22:40:49Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/Rhen150/RhensSpaceLaunchCatapult/releases/download/v0.1.0/LaunchCatapult-0.1.0.zip",
+    "sha256": "CBE7A5CD36082F611DF52C99C12D0A634BA014D2CDF651C724BC31E2F43011BA",
+    "size": 150606541,
+    "content_type": "application/zip"
+  },
+  "install_size": 382186685,
+  "install": {
+    "root": "LaunchCatapult",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "ProcAeroParts",
+      "kind": "suggests",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/Rhen150/RhensSpaceLaunchCatapult/releases/tag/v0.1.0",
+  "changelog_text": "First release of **Rhenium Aerospace Launch Facilities** (id `LaunchCatapult`).\n\n- An electromagnetic launch catapult on Kilimanjaro: the sled is a launch site, carries a rocket up the mountainside and releases it at the top of the pull-up.\n- A military-style airfield at the Cape: runways 09R, 09L and 06, eight hangars and an airship hangar, each a launch site where a craft starts on its wheels.\n- Night lighting at both sites: runway edge, centre line and threshold lights, taxiway and obstruction lights, hangar floodlights.\n- Works in a Borea instance.\n\nIf you installed the `RhensCapeAirfield` folder from Rhen's Procedural Aeronautics 0.3 or 0.4, delete it and its line in `manifest.toml` first, or the airfield is placed twice.\n\nInstall: with [Borea](https://github.com/KSAModding/Borea) once listed, or by hand: unpack `LaunchCatapult-0.1.0.zip` into `Documents\\My Games\\Kitten Space Agency\\mods\\` (one folder, `LaunchCatapult`), and start KSA through [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.4 or later. Built for KSA v2026.11.16.5901.\n\nSHA-256 of `LaunchCatapult-0.1.0.zip`: `cbe7a5cd36082f611df52c99c12d0a634ba014d2cdf651c724bc31e2f43011ba`",
+  "listing": {
+    "name": "Rhenium Aerospace Launch Facilities",
+    "authors": [
+      "Rhenium Aerospace"
+    ],
+    "abstract": "An electromagnetic launch catapult on Kilimanjaro and a military-style airfield at the Cape, with night lighting.",
+    "description": "An electromagnetic launch-assist catapult on Kilimanjaro: a sled carries a rocket up the mountainside on a magnetically driven track and releases it at the top of the pull-up, from where it flies on its own engines. The sled is a launch site.\n\nA military-style airfield at the Cape: runways 09R, 09L and 06, eight hangars and an airship hangar, each one a launch site where a craft starts on its wheels. Runway edge, centre line and threshold lights, taxiway and obstruction lights, and hangar floodlights come on at night.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay",
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/",
+      "repository": "https://github.com/Rhen150/RhensSpaceLaunchCatapult",
+      "bugtracker": "https://github.com/Rhen150/RhensSpaceLaunchCatapult/issues"
+    }
+  }
+}
