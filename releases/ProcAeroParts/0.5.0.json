@@ -1,0 +1,65 @@
+{
+  "spec_version": 1,
+  "id": "ProcAeroParts",
+  "type": "mod",
+  "version": "0.5.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-08T22:40:14Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/Rhen150/RhensProceduralAeronautics/releases/download/v0.5.0/ProcAeroParts-0.5.0.zip",
+    "sha256": "17A4742688C3CA3226BF5311DC2FE1232A403C02A77EDAEDAF7A83E8521BAF58",
+    "size": 479310240,
+    "content_type": "application/zip"
+  },
+  "install_size": 516181257,
+  "install": {
+    "root": "ProcAeroParts",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "LaunchCatapult",
+      "kind": "recommends",
+      "source": "authored"
+    },
+    {
+      "id": "SpatialHud",
+      "kind": "recommends",
+      "source": "authored"
+    },
+    {
+      "id": "DebrisSweep",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/Rhen150/RhensProceduralAeronautics/releases/tag/v0.5.0",
+  "changelog_text": "- **Now Rhenium Aerospace Procedural Aeronautics**, the label Rhen publishes his KSA mods under. The folder, the DLL\n  and every part id keep the name ProcAeroParts, so saved craft load as before.\n- **One folder.** The cockpits and fuselage modules are now inside `ProcAeroParts`. When updating, **delete the old\n  `ProcAeroPartsCockpits` folder** and its line in `manifest.toml`, or every cockpit part is there twice.\n- **The Cape airfield moved to Rhenium Aerospace Launch Facilities** (the electromagnetic catapult on Kilimanjaro\n  and the Cape airfield, https://github.com/Rhen150/RhensSpaceLaunchCatapult). **Delete the old `RhensCapeAirfield`\n  folder** before installing it, or the airfield is placed twice.\n- **Works in a Borea instance.** The mod kept its settings, logs and reports in `Documents\\My Games\\Kitten Space\n  Agency` by a fixed path, so in a Borea instance (a game profile in a folder of its own) it read and wrote the\n  wrong folder. It now asks the game for the profile folder, which StarMap moves to the instance.\n- The release zip is `ProcAeroParts-<version>.zip`, one folder, as mod managers expect.\n\nInstall: with [Borea](https://github.com/KSAModding/Borea) once listed, or by hand: unpack `ProcAeroParts-0.5.0.zip` into `Documents\\My Games\\Kitten Space Agency\\mods\\` (one folder, `ProcAeroParts`), and start KSA through [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.4 or later. Built for KSA v2026.11.16.5901.\n\nSHA-256 of `ProcAeroParts-0.5.0.zip`: `17a4742688c3ca3226bf5311dc2fe1232a403c02a77edaedaf7a83e8521baf58`\n\nHaving trouble? Click **SAVE REPORT** at the bottom of the flight panel's FLY tab and attach the zip to an issue.",
+  "listing": {
+    "name": "Rhenium Aerospace Procedural Aeronautics",
+    "authors": [
+      "Rhenium Aerospace"
+    ],
+    "abstract": "Procedural wings and control surfaces, landing gear, jet engines, cockpits and a flight panel for building and flying aircraft.",
+    "description": "One wing part whose span, chords, sweep, dihedral, twist, airfoil and control surface are set in the editor, flown as 24 strips along its span with finite-wing lift, induced drag, a gentle stall and compressibility. Eight landing gear designs with oleo struts, brakes, steering and doors. Jet engines in five families and thirteen sizes, with intakes, procedural ducts, afterburner plumes and contrails. Crewed cockpits, inline cockpits, crew cabins and fuselage modules.\n\nThe flight panel has a rate assist, a heading hold, an automatic landing, angle-of-attack, sideslip and G limiters, and a SAVE REPORT button that writes one zip with the craft, the flight recorder and the logs for bug reports.\n\nNo runway is included: Rhenium Aerospace Launch Facilities adds the Cape airfield, whose runways the automatic landing knows. Launch Facilities, Spatial UI and Debris Cleanup are all recommended with it.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/",
+      "repository": "https://github.com/Rhen150/RhensProceduralAeronautics",
+      "bugtracker": "https://github.com/Rhen150/RhensProceduralAeronautics/issues"
+    }
+  }
+}
