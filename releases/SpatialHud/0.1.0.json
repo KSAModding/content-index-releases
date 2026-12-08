@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "SpatialHud",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-08T22:40:51Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/Rhen150/RhensSpatialHud/releases/download/v0.1.0/SpatialHud-0.1.0.zip",
+    "sha256": "372551A5B9A1112EC31ADDEC374641ECF8071FA9045EF727CA9BD33D8C8CD0A5",
+    "size": 148166,
+    "content_type": "application/zip"
+  },
+  "install_size": 286908,
+  "install": {
+    "root": "SpatialHud",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Rhen150/RhensSpatialHud/releases/tag/v0.1.0",
+  "changelog_text": "First release of **Rhenium Aerospace Spatial UI** (id `SpatialHud`): a flight display drawn in space round the craft. A navball sphere with the horizon ring, angle lattice and velocity, normal, radial, target and burn markers; a nose reticle that shows roll; and movable panels with a top bar and menu in place of the stock gauges. Works in a Borea instance.\n\nInstall: with [Borea](https://github.com/KSAModding/Borea) once listed, or by hand: unpack `SpatialHud-0.1.0.zip` into `Documents\\My Games\\Kitten Space Agency\\mods\\` (one folder, `SpatialHud`), and start KSA through [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.4 or later. Built for KSA v2026.11.16.5901.\n\nSHA-256 of `SpatialHud-0.1.0.zip`: `372551a5b9a1112ec31addec374641ecf8071fa9045ef727ca9bd33d8c8cd0a5`",
+  "listing": {
+    "name": "Rhenium Aerospace Spatial UI",
+    "authors": [
+      "Rhenium Aerospace"
+    ],
+    "abstract": "A flight display drawn in space round the craft: a navball sphere, a nose reticle and flight panels, in place of the stock gauges.",
+    "description": "A navball drawn as a sphere round the craft, with the horizon ring, angle lattice and the velocity, normal, radial, target and burn markers, dimmed or left out where the craft covers them. A reticle lies on the sphere where the nose meets it and shows roll. The stock gauge panels are replaced by movable panels with a shared top bar and menu.\n",
+    "license": "MIT",
+    "tags": [
+      "user-interface",
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/",
+      "repository": "https://github.com/Rhen150/RhensSpatialHud",
+      "bugtracker": "https://github.com/Rhen150/RhensSpatialHud/issues"
+    }
+  }
+}
