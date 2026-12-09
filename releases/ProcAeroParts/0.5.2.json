@@ -1,0 +1,66 @@
+{
+  "spec_version": 1,
+  "id": "ProcAeroParts",
+  "type": "mod",
+  "version": "0.5.2",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-09T01:13:50Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/Rhen150/RhensProceduralAeronautics/releases/download/v0.5.2/ProcAeroParts-0.5.2.zip",
+    "sha256": "A429BAF30D181E95267B3445D666D97670F57EC0963E4CEE0F18E1FF7BDFCA12",
+    "size": 443056751,
+    "content_type": "application/zip"
+  },
+  "install_size": 479922885,
+  "install": {
+    "root": "ProcAeroParts",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "LaunchCatapult",
+      "kind": "recommends",
+      "source": "authored"
+    },
+    {
+      "id": "SpatialHud",
+      "kind": "recommends",
+      "source": "authored"
+    },
+    {
+      "id": "DebrisSweep",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/Rhen150/RhensProceduralAeronautics/releases/tag/v0.5.2",
+  "changelog_text": "**Fixes a crash when resizing the game window with several mods installed.**\n\nKSA holds at most 1024 textures on the graphics card, for the game and every mod together, and loads every mod texture at start. With this mod and Launch Facilities installed the table was nearly full, and resizing the window ran it out and closed the game. This mod's textures now go on the graphics card only while a part wearing them is drawn, and come off again after two minutes unseen. A part seen for the first time can cause a very short pause.\n\nThe **kite** paint scheme is retired. Kestrel, harrier, albatross, heron and pelican remain. Craft saved in kite still load, in the default kestrel paint.\n\nVideo tutorial, how to build and fly: https://youtu.be/PiIp6GFMydA\n\nInstall: unzip into `Documents\\My Games\\Kitten Space Agency\\mods` with StarMap 0.5.4 or later, or install through Borea.",
+  "listing": {
+    "name": "Rhenium Aerospace Procedural Aeronautics",
+    "authors": [
+      "Rhenium Aerospace"
+    ],
+    "abstract": "Procedural wings and control surfaces, landing gear, jet engines, cockpits and a flight panel for building and flying aircraft.",
+    "description": "One wing part whose span, chords, sweep, dihedral, twist, airfoil and control surface are set in the editor, flown as 24 strips along its span with finite-wing lift, induced drag, a gentle stall and compressibility. Eight landing gear designs with oleo struts, brakes, steering and doors. Jet engines in five families and thirteen sizes, with intakes, procedural ducts, afterburner plumes and contrails. Crewed cockpits, inline cockpits, crew cabins and fuselage modules.\n\nThe flight panel has a rate assist, a heading hold, an automatic landing, angle-of-attack, sideslip and G limiters, and a SAVE REPORT button that writes one zip with the craft, the flight recorder and the logs for bug reports.\n\nNo runway is included: Rhenium Aerospace Launch Facilities adds the Cape airfield, whose runways the automatic landing knows. Launch Facilities, Spatial UI and Debris Cleanup are all recommended with it.\n\nVideo tutorial, how to build and fly: https://youtu.be/PiIp6GFMydA\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/",
+      "repository": "https://github.com/Rhen150/RhensProceduralAeronautics",
+      "bugtracker": "https://github.com/Rhen150/RhensProceduralAeronautics/issues",
+      "tutorial": "https://youtu.be/PiIp6GFMydA"
+    }
+  }
+}
