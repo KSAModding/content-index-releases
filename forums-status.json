@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-08T04:56:11Z",
-  "counted_at": "2026-12-08T04:56:11Z",
+  "checked_at": "2026-12-09T14:26:31Z",
+  "counted_at": "2026-12-09T14:26:31Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -51,7 +51,7 @@
     {
       "id": "DebrisSweep",
       "thread": 2041,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "DeltaVMap",
@@ -186,7 +186,7 @@
     {
       "id": "LaunchCatapult",
       "thread": 2041,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "LonelyPlanets",
@@ -261,7 +261,7 @@
     {
       "id": "ProcAeroParts",
       "thread": 2041,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "purr2d2",
@@ -321,7 +321,7 @@
     {
       "id": "SpatialHud",
       "thread": 2041,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "StarMap",
