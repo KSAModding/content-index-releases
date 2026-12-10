@@ -6298,16 +6298,16 @@
     },
     {
       "id": "Ringwingshuttle",
-      "total": 11,
+      "total": 12,
       "hosts": {
-        "ksamods": 11
+        "ksamods": 12
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 11,
+          "total": 12,
           "hosts": {
-            "ksamods": 11
+            "ksamods": 12
           }
         }
       ]
@@ -6515,16 +6515,16 @@
     },
     {
       "id": "sillygoobshuttle",
-      "total": 22,
+      "total": 23,
       "hosts": {
-        "ksamods": 22
+        "ksamods": 23
       },
       "releases": [
         {
           "version": "0.9.0",
-          "total": 22,
+          "total": 23,
           "hosts": {
-            "ksamods": 22
+            "ksamods": 23
           }
         }
       ]
