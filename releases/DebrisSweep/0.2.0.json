@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "DebrisSweep",
+  "type": "mod",
+  "version": "0.2.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-09T21:35:38Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/Rhen150/RhensDebrisSweep/releases/download/v0.2.0/DebrisSweep-0.2.0.zip",
+    "sha256": "1729D3F092C218E6F0DAE069C119B7096963044B26C29151FCB3AFDE1B72F2B2",
+    "size": 70266,
+    "content_type": "application/zip"
+  },
+  "install_size": 125630,
+  "install": {
+    "root": "DebrisSweep",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "SpatialHud",
+      "kind": "suggests",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/Rhen150/RhensDebrisSweep/releases/tag/v0.2.0",
+  "changelog_text": "## AUTO tab\n\n- **AUTO** removes debris on its own, every 10 s to 1 h of real time (slider). Choose the bodies it sweeps, or **ALL BODIES**, and what the craft must have to be kept. The craft you fly and crewed craft are never removed by AUTO. The settings are saved.\n\n## MANUAL tab\n\n- **KEEP** in front of COMMAND, ENGINE and DOCKING: a lit button keeps every craft that has that part. ALL OF and ANY OF read with it.\n- **BODY**: ALL BODIES, or any number of the system's 54 bodies in a grid.\n- **LAUNCH SITE**: every launch site of the body, from any mod, in a list, nearest first, with how many craft are near each.\n- Lists that scroll have a scroll bar; the mouse wheel and arrows move them too.\n- Brighter text.\n\n## Install\n\n1. Install [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.4 or later (it needs the .NET 10 Runtime).\n2. Unzip **DebrisSweep-0.2.0.zip** into `Documents\\My Games\\Kitten Space Agency\\mods\\`, replacing the old folder.",
+  "listing": {
+    "name": "Rhenium Aerospace Debris Cleanup",
+    "authors": [
+      "Rhenium Aerospace"
+    ],
+    "abstract": "Removes debris chosen by what a craft lacks (command module, engine, docking port) and where it is: per body, lasso or launch site.",
+    "description": "Pick what counts as debris (anything, craft without a command module, or craft without an engine, a command module or a docking port), then where: everything round a body, a lasso drawn on the map, or the area of a launch site. A panel in the Spatial UI style; without Spatial UI a button opens it.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "tools"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/",
+      "repository": "https://github.com/Rhen150/RhensDebrisSweep",
+      "bugtracker": "https://github.com/Rhen150/RhensDebrisSweep/issues"
+    }
+  }
+}
