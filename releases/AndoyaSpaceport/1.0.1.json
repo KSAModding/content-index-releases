@@ -8,6 +8,8 @@
   "release_date": "2026-11-15T23:56:27Z",
   "game_min": "2026.11.10.5801",
   "game_min_revision": 5801,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
   "download": {
     "url": "https://github.com/Maximilian-Nesslauer/KSA-AndoyaSpaceport/releases/download/v1.0.1/AndoyaSpaceport-1.0.1.zip",
     "sha256": "9F4141015E841AE3B2C6EA0176916407289479680A842AC5B963C498527BF0AE",
