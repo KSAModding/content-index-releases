@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "AndoyaSpaceport",
+  "type": "mod",
+  "version": "1.1.2",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-11T15:18:23Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/Maximilian-Nesslauer/KSA-AndoyaSpaceport/releases/download/v1.1.2/AndoyaSpaceport-1.1.2.zip",
+    "sha256": "97F6120D0BBDA4A453BA188D57B9395AF8EF6038E3B4018240CBB51B5893228C",
+    "size": 31455395,
+    "content_type": "application/zip"
+  },
+  "install_size": 33847712,
+  "install": {
+    "root": "AndoyaSpaceport",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.3",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "PurrlinePrisma",
+      "kind": "suggests",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/Maximilian-Nesslauer/KSA-AndoyaSpaceport/releases/tag/v1.1.2",
+  "changelog_text": "## Changes\n\n- On KSA 2026.12.7.6067 the game stopped while it loaded when Andoya Spaceport was installed and ground clutter was on. KSA has ground clutter exclusion zones for six launch pads on a planet, the six stock pads use all of them, and Andoya Spaceport is the seventh launch pad of Earth. The code part of the mod now fills the six zones of the stock pads and skips the site, so the game loads. This needs StarMap; without StarMap, turn off ground clutter in the graphics settings.\n- The site now has a ground station with the range of the stock launch pads, so an uncrewed vehicle on the pad has a signal under the new signal rules.\n- The pad, the buildings, the lamps, the shadows and the colliders are the same as in 1.1.1. Saves load as before.\n\n## Known\n\n- The site has no ground clutter exclusion zone, as before, so grass can grow at the foot of the rock armour and around the hall.\n\n## Compatibility\n\nValidated against KSA build version **2026.12.7.6067**. This version needs 2026.12.7.6067 or later; on 2026.11.25.5949, use 1.1.1.\n\n## Installation\n\nExtract into `Documents\\My Games\\Kitten Space Agency\\mods\\AndoyaSpaceport\\`. Install [StarMap](https://github.com/StarMapLoader/StarMap) too: it loads the code part that lets the game start with ground clutter on, and that adds the lamps and the shadows.",
+  "listing": {
+    "name": "Andoya Spaceport",
+    "authors": [
+      "Maxi"
+    ],
+    "abstract": "A new launch site on Earth: a launch pad on a quay at Andoya in northern Norway, with a tower, tank farm, pipe racks, a hall, lamps at night and sun shadows.",
+    "description": "![The pad and the tank farm in low sun](ksa-image:pad-and-tanks)\n\n**Andoya Spaceport** is a launch site for Kitten Space Agency at Andoya, an island in northern Norway at 69 degrees north. It adds \"Andoya Spaceport\" to the launch site list of the vehicle editor. No stock launch site is changed.\n\n## What is in it\n\n- One launch pad on a quay, with a flame trench to the sea, rock armour and a road.\n- Access tower, light masts, pipe racks, valve skids, tank farm, containers, a hall, a trailer and a wheel loader.\n- Lamps that light the pad at night and fade in when the sun sinks below 8 degrees.\n- Sun shadows of the whole site when the vessel shadows are on in the graphics settings. The game draws no shadows for launch sites, so the mod adds them.\n- A ground station with the range of the stock launch pads, so an uncrewed vehicle on the pad has a signal.\n- A kitten can walk the tower stairs and the open flame trench.\n\n![The site in low sun](ksa-image:site-low-sun)\n\n![Night at the site](ksa-image:night)\n\n## Launching\n\nKeep legs, fins and boosters within about 15 m of the vehicle axis; a base wider than about 28 m does not fit the pad. At 69 degrees north the sun does not rise for some weeks around the winter solstice, so a new game can start in the dark.\n\nThe layout of the pad and the tank farm follows public aerial pictures; the other sizes are estimates. The site stands about 1.5 km west-north-west of the real pad, because the game terrain there is a hillside.\n\n![The tank farm from above](ksa-image:tank-farm)\n\n## Requirements\n\n[StarMap](https://github.com/StarMapLoader/StarMap) is required. KSA has ground clutter exclusion zones for six launch pads on a planet and the stock pads use all of them; the code part of the mod lets the game load with Andoya as the seventh pad on Earth, and it adds the lamps and the shadows. Without StarMap, turn off ground clutter in the graphics settings.\n\nWorks well with [Prisma by Purrline Rocketworks](https://github.com/Maximilian-Nesslauer/KSA-PurrlinePrisma), a small launcher that fits the pad.\n\n## Install\n\n- Borea: install Andoya Spaceport from the content list.\n- By hand: copy `AndoyaSpaceport` from the release zip into `Documents/My Games/Kitten Space Agency/mods/` and enable it.\n\nTo remove the mod, delete its folder.\n\nValidated against KSA build version 2026.12.7.6067.\n\nCode and game data are MIT. Meshes, textures and pictures are CC BY 4.0.\n",
+    "license": "MIT AND CC-BY-4.0",
+    "tags": [
+      "gameplay",
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/andoya-spaceport.1635/",
+      "repository": "https://github.com/Maximilian-Nesslauer/KSA-AndoyaSpaceport",
+      "bugtracker": "https://github.com/Maximilian-Nesslauer/KSA-AndoyaSpaceport/issues"
+    }
+  }
+}
