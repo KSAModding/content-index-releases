@@ -8,6 +8,8 @@
   "release_date": "2026-11-12T15:50:19Z",
   "game_min": "2026.11.10.5801",
   "game_min_revision": 5801,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
   "download": {
     "url": "https://github.com/Maximilian-Nesslauer/KSA-DeltaVMap/releases/download/v1.5.5/DeltaVMap.zip",
     "sha256": "E1DD13AA2972931A0613609288D1083CB5012638E856420551F96C2F3D8BFF3F",
