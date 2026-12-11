@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "SterlingCondor",
+  "type": "mod",
+  "version": "1.0.1",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-11T18:51:39Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "os": [
+    "windows"
+  ],
+  "download": {
+    "url": "https://github.com/SterlingOrbital/SterlingOrbital-Condor/releases/download/v1.0.1/SterlingCondor_v1.0.1.zip",
+    "sha256": "A8BBCF6461677CB899B12F797931A6D60F5E74F94C7E566B7C387206B7E36028",
+    "size": 47597950,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 60410420,
+  "install": {
+    "root": "SterlingCondor",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/SterlingOrbital/SterlingOrbital-Condor/releases/tag/v1.0.1",
+  "changelog_text": "## v1.0.1 - KSA 2026.12.7 update\n\nUpdated for Kitten Space Agency build 2026.12.7.6067, which moved some planet data the flight software reads and added the comms network.\n\n### Fixes\n- The drone ship spawns on station again. On the new game build it could not be placed and stayed wherever it was left.\n- The webcast cameras take over the main view again. On the new game build only the picture-in-picture camera worked.\n- The landing legs are much tougher and no longer break on ordinary touchdowns.\n\n### Comms network\n- The forward module and the payload adapter now carry antennas (5,000 km), so both stages keep their signal with the new Require Signal rule on. A booster landing on the drone ship below the horizon relays its signal through the second stage.\n\n### Install / update\nReplace the `SterlingCondor` folder in your mods folder with the one from the zip, or update through Borea.\n\n**Requires** Kitten Space Agency 2026.12.7.6067 or newer (this version will not run on older game builds) and the StarMap mod loader. License: MIT AND CC-BY-4.0.",
+  "listing": {
+    "name": "Sterling Orbital: Condor",
+    "authors": [
+      "Sterling Orbital"
+    ],
+    "abstract": "A heavy reusable two-stage rocket with its own engines, a drone ship, and flight software that flies the whole mission and lands the booster back at the pad or at sea.",
+    "description": "The Condor is a heavy reusable two-stage rocket for Kitten Space Agency. The flight software flies the whole mission:\nascent, staging, an entry burn, a strake-assisted descent, and a propulsive landing of the first stage back at the\nlaunch site (RTLS) or on the drone ship.\n\n![The Condor above the clouds](ksa-image:hero)\n\nWhat's included:\n\n![Everything included in the Condor](ksa-image:whats-included)\n\n- Parts: aft module with 6 deploying landing legs, first stage (methalox, about 1,000 t of propellant, also in a plain\n  white variant), 2 strakes, forward module with attitude thrusters and stage pushers, 4 all-moving forward fins,\n  second stage (hydrolox), payload adapter and 7 m fairing halves.\n- Engines: the Talon (methane + LOX, 7 on the first stage) and the Aerie Vac (hydrogen + LOX, 2 on the second stage).\n- The autonomous drone ship \"There and Back Again\".\n- Flight software: Condor Mission Control panel (Sterling Orbital menu or Ctrl+Shift+G), launch webcast, booster\n  guidance with entry and landing burns, forward fin steering, landing leg suspension, engine sets (7 / 3 / 1).\n- Webcast cameras: the broadcast cuts between pad, tracking, chase and onboard cameras, a long-lens tracker for the\n  landing burn and a drone that circles the landing site for the touchdown.\n\n![Exploded view of the Condor stack](ksa-image:exploded)\n\nRuns on its own, or side by side with Sterling Orbital: Sparrow Launch System (they share the Sterling Orbital menu).\nAutomated flights launch from KSC (LC-39A) for now.\n",
+    "license": "MIT AND CC-BY-4.0",
+    "tags": [
+      "parts",
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sterling-orbital-condor-heavy-reusable-rocket-autopilot-landings.1939/",
+      "repository": "https://github.com/SterlingOrbital/SterlingOrbital-Condor",
+      "bugtracker": "https://github.com/SterlingOrbital/SterlingOrbital-Condor/issues"
+    }
+  }
+}
