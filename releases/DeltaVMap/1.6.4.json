@@ -6,8 +6,8 @@
   "version_scheme": "semver",
   "release_status": "stable",
   "release_date": "2026-12-11T21:38:00Z",
-  "game_min": "2026.11.16.5901",
-  "game_min_revision": 5901,
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
   "download": {
     "url": "https://github.com/Maximilian-Nesslauer/KSA-DeltaVMap/releases/download/v1.6.4/DeltaVMap.zip",
     "sha256": "CFB5645797B63EA1AF0AFA1D8009CD067535CA909E16C33F1EE4EFB64A305B6F",
