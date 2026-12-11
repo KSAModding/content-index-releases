@@ -1,0 +1,55 @@
+{
+  "spec_version": 1,
+  "id": "KSAero",
+  "type": "mod",
+  "version": "0.2.1-nightly.20261211",
+  "version_scheme": "semver",
+  "release_status": "dev",
+  "release_date": "2026-12-11T19:47:39Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/cairn5/KSAero/releases/download/v0.2.1-nightly.20261211/KSAero-0.2.1-nightly.20261211.zip",
+    "sha256": "57C7C23B92DDD26AE59F2E15205B12141D89064B51F2D7BAC79A854CA8B32D83",
+    "size": 23242,
+    "content_type": "application/zip"
+  },
+  "install_size": 53219,
+  "install": {
+    "root": "KSAero",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.7",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "AdvancedFlightComputer",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/cairn5/KSAero/releases/tag/v0.2.1-nightly.20261211",
+  "changelog_text": "Nightly build of `master` at 8f7711a243eda1ed9f9624264040776b74b69682, for testing. It has not been flown as a release, so it can break things that the latest stable release does not.\n\nBorea offers nightlies only on its `dev` channel, and SpaceDock never gets them.\n\n## What's Changed\n* KSA 2026.12.7.6067: tested version by @cairn5 in https://github.com/cairn5/KSAero/pull/4\n\n\n**Full Changelog**: https://github.com/cairn5/KSAero/compare/v0.1.4-nightly.20261130...v0.2.1-nightly.20261211\n\n## Compatibility\nValidated against KSA build version **2026.12.7.6067**.\n\n## Installation\nExtract into `Documents\\My Games\\Kitten Space Agency\\mods\\`, so that the files end up in `mods\\KSAero\\`.\nRequires [StarMap](https://github.com/StarMapLoader/StarMap).\n\nYou can also download and install it with the mod manager **Borea**: https://ksamodding.github.io/Borea/\n\n## Downloads\n\n| File | SHA-256 |\n| --- | --- |\n| KSAero-0.2.1-nightly.20261211.zip | `57c7c23b92ddd26ae59f2e15205b12141d89064b51f2d7bac79a854ca8b32d83` |\n\n## Provenance\nThe zip was built by the nightly workflow of this repository. A promoted stable release carries the same bytes as the nightly it was promoted from, so the same attestation covers it. To check a download:\n\n```\ngh attestation verify <file> --repo cairn5/KSAero \\\n  --signer-workflow cairn5/KSAero/.github/workflows/nightly.yml\n```",
+  "listing": {
+    "name": "KSAero",
+    "authors": [
+      "cairn5"
+    ],
+    "abstract": "All-moving fins for Kitten Space Agency, flown on the game's own aerodynamics.",
+    "description": "Adds all-moving fins (1 m, 2 m and 3 m) that attach to a hull like a landing leg. Each blade turns about its span axis, up to 45 degrees either way at 30 degrees a second.\n\nThe fins fly on the game's own panel aerodynamics: KSAero turns the fin's panels in the game's aero mesh as the blade moves, so the vehicle is never re-meshed and the fins get the same flow, shielding and loads as the rest of the craft.\n\nKSAero registers its fins with [Advanced Flight Computer](https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer), whose attitude control and landing guidance fly them. Without it, nothing moves the fins.\n\nEarlier versions (0.1.x up to 0.1.2) replaced the game's drag with a simple body-of-revolution model. The game's own aerodynamics now does better, so that model is gone.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksaero.1353/",
+      "repository": "https://github.com/cairn5/KSAero",
+      "spacedock": "https://spacedock.info/mod/4647/KSAero",
+      "bugtracker": "https://github.com/cairn5/KSAero/issues"
+    }
+  }
+}
