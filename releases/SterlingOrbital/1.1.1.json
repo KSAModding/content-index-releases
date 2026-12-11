@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "SterlingOrbital",
+  "type": "mod",
+  "version": "1.1.1",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-11T18:50:38Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "os": [
+    "windows"
+  ],
+  "download": {
+    "url": "https://github.com/SterlingOrbital/SterlingOrbital-SparrowLaunchSystem/releases/download/v1.1.1/SterlingOrbital_v1.1.1.zip",
+    "sha256": "8B15484B5D81BDCFB6FD68728101B93CD17650ED5FC2C853DC21B93E93FE4E6D",
+    "size": 98003800,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 183669352,
+  "install": {
+    "root": "SterlingOrbital",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/SterlingOrbital/SterlingOrbital-SparrowLaunchSystem/releases/tag/v1.1.1",
+  "changelog_text": "## v1.1.1 - KSA 2026.12.7 update\n\nUpdated for Kitten Space Agency build 2026.12.7.6067, which moved some planet data the flight software reads and added the comms network.\n\n### Fixes\n- The drone ship spawns on station again. On the new game build it could not be placed and stayed wherever it was left.\n- The webcast cameras take over the main view again. On the new game build only the picture-in-picture camera worked.\n\n### Comms network\n- The interstage and the payload adapter now carry antennas (5,000 km), so both stages keep their signal with the new Require Signal rule on. A booster landing on the drone ship below the horizon relays its signal through the second stage.\n- The payload adapter has a small battery so the second stage can power that relay.\n\n### Install / update\nReplace the `SterlingOrbital` folder in your mods folder with the one from the zip, or update through Borea.\n\n**Requires** Kitten Space Agency 2026.12.7.6067 or newer (this version will not run on older game builds) and the StarMap mod loader. License: MIT AND CC-BY-4.0.",
+  "listing": {
+    "name": "Sterling Orbital: Sparrow Launch System",
+    "authors": [
+      "Sterling Orbital"
+    ],
+    "abstract": "A reusable two-stage rocket with its own engines, a drone ship, and flight software that flies the whole mission and lands the booster back at the pad or at sea.",
+    "description": "The Sparrow is a reusable two-stage rocket for Kitten Space Agency. The flight software flies the whole mission:\nascent, staging, boostback or drone ship recovery, and a propulsive landing of the first stage.\n\n![The Sparrow booster after landing on the drone ship](ksa-image:hero)\n\nWhat's included:\n\n![Everything included in Sterling Orbital](ksa-image:whats-included)\n\n- Parts: first stage (clean and sooted liveries), interstage with built-in attitude thrusters, second stage, payload\n  adapter, fairing halves, grid fins, landing legs, the octaweb with nine Anvil 1D engines, and the Anvil Vac\n  upper-stage engine.\n- The autonomous drone ship \"It Was Never Goodbye\".\n- Flight software: mission control panel (Sterling Orbital menu or Ctrl+Shift+F), launch webcast, booster guidance\n  and landing, grid fin aerodynamics, landing leg suspension, engine sets (9 / 3 / 1), first-stage soot after the\n  entry and landing burns.\n- Webcast cameras: the broadcast cuts between pad, tracking, chase, onboard and landing cameras on mission events.\n\n![Exploded view of the Sparrow stack](ksa-image:exploded)\n\nAutomated flights launch from KSC (LC-39A) for now.\n\nParts derived from \"Falcon 9 - SpaceX\" by Stanley Creative, CC BY 4.0. Not affiliated with or endorsed by Space\nExploration Technologies Corp.\n",
+    "license": "MIT AND CC-BY-4.0",
+    "tags": [
+      "parts",
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sterling-orbital-sparrow-launch-system-reusable-rocket-autopilot-landings.1813/",
+      "repository": "https://github.com/SterlingOrbital/SterlingOrbital-SparrowLaunchSystem",
+      "bugtracker": "https://github.com/SterlingOrbital/SterlingOrbital-SparrowLaunchSystem/issues"
+    }
+  }
+}
