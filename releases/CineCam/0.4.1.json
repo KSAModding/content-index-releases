@@ -8,6 +8,8 @@
   "release_date": "2026-11-25T11:15:17Z",
   "game_min": "2026.11.16.5901",
   "game_min_revision": 5901,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
   "download": {
     "url": "https://github.com/Maximilian-Nesslauer/KSA-CineCam/releases/download/v0.4.1/CineCam-0.4.1.zip",
     "sha256": "FECC778F6418F46A383BDF9064E0DE20C0CA1372BF55D5C15410E3906196DEE5",
