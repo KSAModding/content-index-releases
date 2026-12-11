@@ -8,6 +8,8 @@
   "release_date": "2026-12-06T22:15:50Z",
   "game_min": "2026.11.25.5949",
   "game_min_revision": 5949,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
   "download": {
     "url": "https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/releases/download/v0.20.1-nightly.20261206/AdvancedFlightComputer-0.20.1-nightly.20261206.zip",
     "sha256": "E36AFB909CFEC6179C9159C89DCEBF67DF4EE1ABDFFBFFD94CB2449DE707B625",
