@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "PurrlineFacet",
+  "type": "mod",
+  "version": "1.2.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-11T22:03:20Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/Maximilian-Nesslauer/KSA-PurrlineFacet/releases/download/v1.2.0/PurrlineFacet-1.2.0.zip",
+    "sha256": "EEE8356DDF9525DC6B3002555C9578D691D63F4A967FAB45034E2607C0D8B30C",
+    "size": 17001310,
+    "content_type": "application/zip"
+  },
+  "install_size": 18657759,
+  "install": {
+    "root": "PurrlineFacet",
+    "derived": true
+  },
+  "dependencies": [
+    {
+      "id": "PurrlinePrisma",
+      "kind": "suggests",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/Maximilian-Nesslauer/KSA-PurrlineFacet/releases/tag/v1.2.0",
+  "changelog_text": "## Required for KSA 2026.12.7.6067\n\nKSA 2026.12.7.6067 gives an uncrewed vehicle control only while it has a signal from a ground station or a relay. The Facet Bus and the CubeSats had no antenna, so they had no signal and kept attitude control only. This version needs KSA 2026.12.7.6067 or newer: the game does not know the antenna data on older builds and drops the part rows that carry it. Keep 1.1.1 on KSA 2026.11.25.5949.\n\n## Changes\n\n- The Facet Bus has a built-in antenna with a range power of 1,000 km and a relay power of 5 W. It reaches a ground station up to 500,000 km away.\n- The CubeSats have built-in antennas: 3U and 6U with 100 km and 2 W, 12U with 1,000 km and 5 W. The range to a ground station is about 158,000 km for 3U and 6U and 500,000 km for 12U.\n- The Patch Antenna, the Horn Antenna and the Dish are now working antennas that you can add to a vehicle for more range. A vehicle uses its strongest antenna.\n  - Patch Antenna: 3,000 km and 5 W, about 866,000 km to a ground station.\n  - Horn Antenna: 100,000 km and 10 W, about 5,000,000 km to a ground station.\n  - Dish: 1,000,000,000 km and 40 W, 500,000,000 km to a ground station, enough to reach Mars from an Earth station. The 40 W of the dish need solar wings or a battery to match.\n- The range between two nodes is the square root of the product of their range powers, and a ground station has 250,000,000 km. A pair of Facet Buses reaches 1,000 km, so use a stronger antenna on one side to bridge a longer gap.\n- All finishes of a part (bare, foil, cloth) have the same antenna.\n- Part IDs, shapes, colliders and masses are the same as in 1.1.1.\n\n## Compatibility\n\nValidated against KSA build version **2026.12.7.6067**.\n\n## Installation\n\nExtract into `Documents\\My Games\\Kitten Space Agency\\mods\\PurrlineFacet\\`.",
+  "listing": {
+    "name": "Facet by Purrline Rocketworks",
+    "authors": [
+      "Maxi"
+    ],
+    "abstract": "Satellite parts for small launchers: a rideshare rack with 3U, 6U and 12U cube satellites, and a kit to build small satellites and probes, with a bus, solar wings, instruments, antennas and the Alcor kick engine.",
+    "description": "![Facet cube satellites on the rack](ksa-image:hero)\n\n**Facet** is a set of satellite parts for small launchers in Kitten Space Agency, from the fictional rocket maker **Purrline Rocketworks**: a rideshare rack with cube satellites, and a kit to build small satellites and probes.\n\n## Parts\n\n- **Facet Cube Rack**: rideshare rack for cube satellites inside a fairing; bare, gold foil, white cloth.\n- **Facet Cube Adapter 1 m to 0.5 m**: adapter from 1 m to 0.5 m; bare, gold foil, white cloth.\n- **Facet Cube 3U**, **6U** and **12U**: cube satellites, two layouts each; the 12U unfolds its wings.\n- **Facet Bus**: battery-powered core of a small satellite or probe, with a status light, radiation protection and a built-in antenna; bare, gold foil, white cloth.\n- **Facet Battery Pack**: battery pack for the Bus; bare, gold foil, white cloth.\n- **Facet RCS Pod**: attitude control thrusters with their own tank.\n- **Facet Wing 2** and **Wing 3**: folding solar wings with two or three panels.\n- **Facet Tracking Wing 2** and **Tracking Wing 3**: folding wings that turn towards the Sun after deployment, rated at 138 W and 207 W.\n- **Facet Eye Imager**: Earth observation telescope; bare or with foil.\n- **Facet Camera Pod** and **Star Tracker**.\n- **Facet Horn Antenna** and **Patch Antenna**: antennas that give a vehicle a longer signal range.\n- **Facet Dish**: deploying dish antenna that reaches Mars from an Earth ground station.\n- **Facet Science Boom**: deploying science boom.\n- **Facet Voyager Tank**: propellant tank of a small probe; bare or in silver foil.\n- **Alcor Kick Engine**: kick engine on stock MMH and NTO.\n\nSizes and texture density follow the stock parts. The cube satellites have their own battery-powered control, antenna and radiation protection. A Bus rides on a stock 0.5 m decoupler.\n\n![Original parts and finishes](ksa-image:all-parts)\n\n![Facet Eye](ksa-image:eye)\n\n![Facet Voyager with the Alcor kick engine](ksa-image:voyager)\n\n![Rideshare with white cloth](ksa-image:rideshare-cloth)\n\n## Requirements\n\nNo other mod needed. Facet works with any launcher that has a fairing. [Prisma by Purrline Rocketworks](https://github.com/Maximilian-Nesslauer/KSA-PurrlinePrisma) is a small launcher with a fairing for Facet.\n\n## Install\n\n- Borea: install Facet from the content list.\n- By hand: copy `PurrlineFacet` from the release zip into `Documents/My Games/Kitten Space Agency/mods/` and enable it.\n\nTo remove the mod, delete its folder. Vehicles with its parts do not load without it.\n\nValidated against KSA build version 2026.12.7.6067.\n\nCode and game data are MIT. Meshes, textures, logo and pictures are CC BY 4.0.\n",
+    "license": "MIT AND CC-BY-4.0",
+    "tags": [
+      "parts"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/facet-by-purrline-rocketworks.1634/",
+      "repository": "https://github.com/Maximilian-Nesslauer/KSA-PurrlineFacet",
+      "bugtracker": "https://github.com/Maximilian-Nesslauer/KSA-PurrlineFacet/issues"
+    }
+  }
+}
