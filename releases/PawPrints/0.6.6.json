@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "PawPrints",
+  "type": "mod",
+  "version": "0.6.6",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-10T23:02:33Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "download": {
+    "url": "https://github.com/DymndLab/PawPrints/releases/download/v0.6.6/PawPrints-0.6.6.zip",
+    "sha256": "0AEF5061C53DA653068C9EE66CEEB429AE40B892CD19C4D68ADEDEE1C690E314",
+    "size": 22692932,
+    "content_type": "application/zip"
+  },
+  "install_size": 31152304,
+  "install": {
+    "root": "PawPrints",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "max": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/DymndLab/PawPrints/releases/tag/v0.6.6",
+  "changelog_text": "- Magnify a landing leg, engine mount or other feature with **Place > Detail**. Drag the source letter to move the area being magnified, or drag the circle rim to resize it. Right-click the detail caption to adjust its scale or toggle its border.\n- Open **Tutorials** for 17 animated guides, or click **?** beside a supported tool or icon shelf setting. The written instructions stay visible below the animation while it loops.\n- Use **Select Front Face** to choose the front of your craft visually. Templates and grid placement try progressively smaller drawing scales in steps of five and reserve room for parts and flagnote tables. Tutorial still in work.\n- Make a desktop wallpaper with icon shelves. Adjust the icon spacing, grid offsets and taskbar clearance to fit your desktop. This functionality will benefit from testing and should be considered a **work in progress.**\n- When opening a drawing that needs another vehicle, choose the original saved vehicle or try matching the active craft. **Save Drawing** keeps an editable project. **Export PNG** produces the image to share.\n\n**Compatibility:** KSA 2026.11.25.5949 and StarMap 0.5.4. The package includes the native Linux drawing backend. In-game Linux testing for this release is through community use.\n\n**Install:** Download the attached mod ZIP and follow the bundled installation guide.\n\n**ZIP SHA-256:** `0aef5061c53da653068c9ee66ceeb429ae40b892cd19c4d68adedee1c690e314`",
+  "listing": {
+    "name": "PawPrints",
+    "authors": [
+      "Dymnd"
+    ],
+    "abstract": "Create blueprint-style craft drawings inside Kitten Space Agency, with projected and exploded views, annotations, and performance blocks.",
+    "description": "Turn the craft in your Vehicle Editor into a technical drawing. Put an assembled vehicle beside its exploded view, key the parts to a table, and pull engine figures onto the sheet. Add a kitten or banana for scale.\n\n![Gemini 7 on cream paper with an exploded assembly, an isometric view, a parts list and engine figures](ksa-image:gemini-7)\n\nUse exploded views to give a single assembly its own sheet. This Gemini 7 cargo bay shows the doors open and the tanks spaced for clear viewing of the assembly.\n\n![Exploded Gemini 7 cargo bay with tank callouts on charcoal paper](ksa-image:cargo-bay)\n\nStart with a blank sheet or a template. Arrange linked front and side views at a common scale, then add an isometric view, dimensions, flagnotes or formatted text. Finish with your own title block, paper theme and wear.\n\n![Blue lander drawing with linked front and right-side views, an isometric view, a parts list and flagnotes](ksa-image:lander)\n\nSave an editable drawing to reopen later, or preview and export a PNG at up to 4K.\n\nLoad a craft in the Vehicle Editor and choose **Editor > Open PawPrint Editor** or press **Ctrl+Alt+P**.\n",
+    "license": "MIT AND OFL-1.1",
+    "tags": [
+      "tools"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/pawprints-technical-drawings-creation-for-ksa-craft.1726/",
+      "repository": "https://github.com/DymndLab/PawPrints",
+      "bugtracker": "https://github.com/DymndLab/PawPrints/issues"
+    }
+  }
+}
