@@ -1,0 +1,58 @@
+{
+  "spec_version": 1,
+  "id": "NodeLock",
+  "type": "mod",
+  "version": "0.1.4",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-12T02:46:47Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
+  "os": [
+    "windows"
+  ],
+  "download": {
+    "url": "https://github.com/DymndLab/NodeLock/releases/download/v0.1.4/NodeLock-0.1.4.zip",
+    "sha256": "5082622722790C6A6ABFD9C8305F2CF362045294E5AC30FB3BBD0952D45C72FC",
+    "size": 30539,
+    "content_type": "application/zip"
+  },
+  "install_size": 63795,
+  "install": {
+    "root": "NodeLock",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "PurrlineTessera",
+      "kind": "optional",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/DymndLab/NodeLock/releases/tag/v0.1.4",
+  "changelog_text": "For KSA 2026.12.7.6067 and StarMap 0.5.4+ on Windows.\n\nTap Tab to lock an attachment node. Q/E spins the part around the node while keeping radial batteries seated. W/A/S/D turns in 90-degree steps and selects compatible connectors. Hold Shift for deliberate 5-degree adjustments. Click to attach.\n\nIncludes stock battery and tank bay compatibility and optional support for the Tessera spherical tank. Disable older standalone bay patches before installation.\n\nWindows build and runtime probes passed. Live symmetry inheritance and save/reload remain unverified.",
+  "listing": {
+    "name": "NodeLock",
+    "authors": [
+      "Dymnd"
+    ],
+    "abstract": "Lock attachment nodes while placing parts, with battery and tank bay compatibility included.",
+    "description": "Keep a part snapped to the attachment node you choose while rotating it into place. Hover over a node and tap Tab to lock it, rotate with WASD/QE, then click to attach. Tap Tab again to unlock. Includes bay compatibility for radial batteries and spherical tanks.",
+    "license": "MIT",
+    "tags": [
+      "editor"
+    ],
+    "links": {
+      "repository": "https://github.com/DymndLab/NodeLock",
+      "bugtracker": "https://github.com/DymndLab/NodeLock/issues",
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/nodelock-attachment-node-tool-for-ksa.1771/"
+    }
+  }
+}
