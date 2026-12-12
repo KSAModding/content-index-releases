@@ -916,16 +916,16 @@
     },
     {
       "id": "ArgiziontMKI",
-      "total": 25,
+      "total": 26,
       "hosts": {
-        "ksamods": 25
+        "ksamods": 26
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 25,
+          "total": 26,
           "hosts": {
-            "ksamods": 25
+            "ksamods": 26
           }
         }
       ]
@@ -2049,6 +2049,22 @@
     },
     {
       "id": "GS2FuelModuleMKI",
+      "total": 14,
+      "hosts": {
+        "ksamods": 14
+      },
+      "releases": [
+        {
+          "version": "1.0.0",
+          "total": 14,
+          "hosts": {
+            "ksamods": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "GS2MKI",
       "total": 13,
       "hosts": {
         "ksamods": 13
@@ -2059,22 +2075,6 @@
           "total": 13,
           "hosts": {
             "ksamods": 13
-          }
-        }
-      ]
-    },
-    {
-      "id": "GS2MKI",
-      "total": 12,
-      "hosts": {
-        "ksamods": 12
-      },
-      "releases": [
-        {
-          "version": "1.0.0",
-          "total": 12,
-          "hosts": {
-            "ksamods": 12
           }
         }
       ]
@@ -6607,16 +6607,16 @@
     },
     {
       "id": "sillygoobshuttle",
-      "total": 24,
+      "total": 25,
       "hosts": {
-        "ksamods": 24
+        "ksamods": 25
       },
       "releases": [
         {
           "version": "0.9.0",
-          "total": 24,
+          "total": 25,
           "hosts": {
-            "ksamods": 24
+            "ksamods": 25
           }
         }
       ]
