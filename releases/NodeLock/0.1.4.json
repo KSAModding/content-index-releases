@@ -37,7 +37,7 @@
     }
   ],
   "changelog": "https://github.com/DymndLab/NodeLock/releases/tag/v0.1.4",
-  "changelog_text": "For KSA 2026.12.7.6067 and StarMap 0.5.4+ on Windows.\n\nTap Tab to lock an attachment node. Q/E spins the part around the node while keeping radial batteries seated. W/A/S/D turns in 90-degree steps and selects compatible connectors. Hold Shift for deliberate 5-degree adjustments. Click to attach.\n\nIncludes stock battery and tank bay compatibility and optional support for the Tessera spherical tank. Disable older standalone bay patches before installation.\n\nWindows build and runtime probes passed. Live symmetry inheritance and save/reload remain unverified.",
+  "changelog_text": "**NodeLock 0.1.4 supports KSA 2026.12.7.6067 only** on Windows with StarMap 0.5.4+. For KSA 2026.11.25.5949, use [NodeLock 0.1.1](https://github.com/DymndLab/NodeLock/releases/tag/v0.1.1).\n\nTap Tab to lock an attachment node. Q/E spins the part around the node while keeping radial batteries seated. W/A/S/D turns in 90-degree steps and selects compatible connectors. Hold Shift for deliberate 5-degree adjustments. Click to attach.\n\nIncludes stock battery and tank bay compatibility and optional support for the Tessera spherical tank. Disable older standalone bay patches before installation.\n\nWindows build and runtime probes passed. Live symmetry inheritance and save/reload remain unverified.",
   "listing": {
     "name": "NodeLock",
     "authors": [
