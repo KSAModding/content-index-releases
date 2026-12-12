@@ -8,8 +8,8 @@
   "release_date": "2026-12-10T23:02:33Z",
   "game_min": "2026.11.25.5949",
   "game_min_revision": 5949,
-  "game_max": "2026.11.25.5949",
-  "game_max_revision": 5949,
+  "game_max": "2026.12.7.6067",
+  "game_max_revision": 6067,
   "os": [
     "windows",
     "linux"
