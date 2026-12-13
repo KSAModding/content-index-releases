@@ -4563,16 +4563,16 @@
     },
     {
       "id": "LunarLander",
-      "total": 62,
+      "total": 63,
       "hosts": {
-        "ksamods": 62
+        "ksamods": 63
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 62,
+          "total": 63,
           "hosts": {
-            "ksamods": 62
+            "ksamods": 63
           }
         }
       ]
@@ -6507,16 +6507,16 @@
     },
     {
       "id": "Ringwingshuttle",
-      "total": 13,
+      "total": 14,
       "hosts": {
-        "ksamods": 13
+        "ksamods": 14
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 13,
+          "total": 14,
           "hosts": {
-            "ksamods": 13
+            "ksamods": 14
           }
         }
       ]
@@ -7171,16 +7171,16 @@
     },
     {
       "id": "TheHailMary",
-      "total": 50,
+      "total": 51,
       "hosts": {
-        "ksamods": 50
+        "ksamods": 51
       },
       "releases": [
         {
           "version": "1.3.0",
-          "total": 49,
+          "total": 50,
           "hosts": {
-            "ksamods": 49
+            "ksamods": 50
           }
         },
         {
@@ -7240,16 +7240,16 @@
     },
     {
       "id": "TinyGMKVI",
-      "total": 5,
+      "total": 6,
       "hosts": {
-        "ksamods": 5
+        "ksamods": 6
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 5,
+          "total": 6,
           "hosts": {
-            "ksamods": 5
+            "ksamods": 6
           }
         }
       ]
