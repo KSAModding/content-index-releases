@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "unscience",
+  "type": "mod",
+  "version": "2.45.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2026-12-12T04:20:50Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/unscience-2.45.0-beta/unscience-2.45.0-beta.zip",
+    "sha256": "0D5AE71F99093C6ABD293ACC4E0CA61AE8E195325AF3AB65662F7FC59CF5DB3E",
+    "size": 933098,
+    "content_type": "application/zip"
+  },
+  "install_size": 2105238,
+  "install": {
+    "root": "unscience",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/unscience-2.45.0-beta",
+  "changelog_text": "Changes since [`unscience-2.43.0-beta`](https://github.com/meow-sci/many-mods/compare/unscience-2.43.0-beta...unscience-2.45.0-beta).\n\nNo user-facing changes; rebuilt from the current sources.\n\n**Updating:** back up any settings files in your existing `unscience/` mod folder, delete that old folder, extract the new `unscience/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "unscience",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A supermod of silly submods that break physics and resize, recolor and rearrange the game",
+    "description": "unscience lets you do things to KSA.\n\nIt changes physics, replaces colors, moves parts, resizes things, changes effects and shaders, and makes noises. In general, it helps you break stuff for fun and no profit.\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay",
+      "user-interface",
+      "visual",
+      "audio",
+      "tools"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/unscience-mod.1261/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/unscience",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/unscience",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
