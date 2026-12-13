@@ -8,6 +8,8 @@
   "release_date": "2026-12-01T15:32:26Z",
   "game_min": "2026.11.25.5949",
   "game_min_revision": 5949,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
   "download": {
     "url": "https://github.com/Ybalrid/KSA_XR/releases/download/v0.2/KSA_XR.v0.2.zip",
     "sha256": "BA0250C55ED15CBD1EA1E8B16F0D538BC748CB4C7E90C026D18D1B6B22DD0111",
