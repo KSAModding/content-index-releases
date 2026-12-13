@@ -1,0 +1,61 @@
+{
+  "spec_version": 1,
+  "id": "KsaBabel",
+  "type": "mod",
+  "version": "0.2.7",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-13T14:05:43Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "game_max": "2026.11.25.5949",
+  "game_max_revision": 5949,
+  "os": [
+    "windows"
+  ],
+  "download": {
+    "url": "https://github.com/kuxiaowo/KSA-Babel/releases/download/v0.2.7/KsaBabel-0.2.7.zip",
+    "sha256": "AB867FCA994660D3DADECEC1A715BD9FB201B92DC809EA98248174AE10828928",
+    "size": 2867829,
+    "content_type": "application/zip"
+  },
+  "install_size": 8702366,
+  "install": {
+    "root": "KsaBabel",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "max": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "KsaChinese",
+      "kind": "conflict",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/kuxiaowo/KSA-Babel/releases/tag/v0.2.7",
+  "changelog_text": "## Windows x64 • KSA 2026.12.7.6067 • StarMap 0.5.4 • .NET 10\n\n已在游戏内切换全部九种语言。日、俄、德、法、意、西、巴西葡萄牙语含模型辅助译文，均待独立母语审阅。本次补译通信与中继、信号丢失后的控制权限、任务规划器、资源转移、工程读数、四款储罐以及游戏内更新日志的 281 行正文。未翻译的文字回退到英文。\n\n使用 Borea 或已有 StarMap 时请选择 **KsaBabel-0.2.7.zip**。便携包自带启动器和 StarMap。同一档案仅启用一种汉化模组。旧版请使用 [5949 对应版本](https://github.com/kuxiaowo/KSA-Babel/releases/tag/v0.2.6) 或 [5901 对应版本](https://github.com/kuxiaowo/KSA-Babel/releases/tag/v0.2.5)。\n\n隔离 Windows 实机验证了跨星系存读档和错误指纹停用。通信提示通过测试面板调用游戏原生接口验证。未逐项实飞断链，未覆盖多人、完整任务航行和所有分辨率。便携包已核对文件和哈希，本轮未实际启动便携启动器。\n\n## English\n\nAll nine locales were switched in game. Japanese, Russian, German, French, Italian, Spanish and Brazilian Portuguese include model-assisted translations and await independent native-speaker review. Updated communication links and signal loss controls, mission planning, resource transfers, engineering readouts, four air and water tanks, and all 281 lines of the bundled changelog. Untranslated strings fall back to English.\n\nUse **KsaBabel-0.2.7.zip** with Borea or an existing StarMap installation. The portable archive includes its own launcher and StarMap. Enable only one localization mod per profile.\n\nOn isolated Windows profiles we created a Sol save, loaded it from SolLite and resumed control of Rocket. A mismatched game fingerprint disabled the mod and preserved English. The test panel exercised native rules and four signal messages. Flight-induced outages, multiplayer, complete missions and other display sizes remain unverified. We checked the portable payload and hashes without starting its launcher.\n\nThanks to [cxxy161](https://github.com/kuxiaowo/KSA-CHINESE/pull/19) for the initial 6067 Chinese contribution, with DS and Hydregen credited by the contributor. See [credits and licenses](https://github.com/kuxiaowo/KSA-Babel/blob/v0.2.7/THIRD_PARTY.md) for KsaUiLanguages, Noto and other sources.\n\n[Verification report](https://github.com/kuxiaowo/KSA-Babel/blob/v0.2.7/reports/0.2.7-6067适配与验证.md) · [Source commit](https://github.com/kuxiaowo/KSA-Babel/commit/13b6513b77525cd2be32012828a9bd6617ac9647)\n\n| ZIP | SHA-256 |\n| --- | --- |\n| KsaBabel-0.2.7.zip | ab867fca994660d3dadecec1a715bd9fb201b92dc809ea98248174ae10828928 |\n| KsaBabel-0.2.7-6067-Portable.zip | 3cedd389ef6e42dbf41ea4aab7361ee9acf6c95ee3e28d5be777ae57cb5f79bf |",
+  "listing": {
+    "name": "KSA Babel / 喵语塔",
+    "authors": [
+      "kuxiaowo",
+      "KsaUiLanguages contributors"
+    ],
+    "abstract": "Nine-language UI localization for KSA build 5949; native-speaker review pending.",
+    "description": "![KSA Babel nine-language cover](ksa-image:cover)\n\nMultilingual display-layer localization for **KSA 2026.11.25.5949 on Windows x64**.\n\nThe 5949 update covers the save list’s star-system column, cross-system loading and video-memory alerts, destinations and visits, Life Support timing, thermal parts, and the editor center-of-mass overlay. It includes all 119 entries of the 5949 changelog. Seven extended locales await independent native-speaker review.\n\n**Translation review (earlier scope):** The maintainer has personally confirmed only the Simplified Chinese translation. Japanese, Russian, German, French, Italian, Spanish and Brazilian Portuguese were translated/reviewed by GPT for KSA using KSP aerospace terminology as reference; they have no independent native-speaker sign-off. Some initial Japanese translations came from the credited MIT-licensed KsaUiLanguages project. English mode displays KSA's original English text and retains the mod's added Language menu. The 11 dynamic templates support multilingual composition and original-English fallback; they are not 11 rewritten game texts.\n\n**Chinese-focused alternative:** [KSA Chinese / KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE), ID `KsaChinese`, offers English / Simplified Chinese. It has its own [Borea listing](https://github.com/KSAModding/content-index/blob/main/listings/KsaChinese.toml). Babel is a separate nine-language localization mod under `KsaBabel`; do not enable both in the same profile.\n\n- Translates supported UI, part and substance captions, tooltips and selected version history.\n- Includes a renamed Noto Sans SC font subset and a nine-language menu.\n- Seven additional languages include locale decisions for the current Chinese scope and 11 dynamic templates.\n- Language preferences are saved per game profile, outside the mod files, so Borea instances remain independent.\n- Preserves technical identifiers, part/model numbers, units, placeholders and player names.\n- Refuses uninspected game/dependency hashes; untranslated text falls back to the original.\n\nThis is **partial localization**, not an official translation or a claim of complete coverage. Older version-history text, native library/error text, texture lettering and complete UI/visual coverage remain unfinished. Compatibility with other localization mods has not been established.\n\nRequires .NET 10 x64 Runtime and StarMap 0.5.4. Extract the standard `KsaBabel-0.2.6.zip` into the selected profile's `mods` folder and enable `KsaBabel`. The plugin assembly is KsaBabel.dll. Launch through StarMap/Borea.\n\nFor Borea-managed migration, remove KsaChinese from the instance while retaining profile data; disabling it alone does not resolve the catalog conflict. For manual installation, disable KsaChinese before enabling Babel; Babel refuses activation while KsaChinese is enabled. When migrating from the old portable package, first back up its Profile and move the old `<game>/Content/KsaChinese` out of Content. Do not keep both Content/KsaBabel and profile mods/KsaBabel. The standard mod ZIP does not bundle a loader or launcher.\n\nSettings use the current profile's KsaBabel/settings.json. On first startup, only if this new file does not exist, Babel imports a valid locale from the same profile's old KsaChinese/settings.json, without modifying the old file or overwriting existing new settings. No saves are automatically moved and no other profiles are searched. The portable archive is KsaBabel-0.2.6-5949-Portable.zip; its launcher is KsaBabel/KsaBabelLauncher.exe.\n\nCode and translations: MIT, including portions derived from LiX-Works/KsaUiLanguages at b504774158cc03b582a0e75bfe94330cb841f11d. Font: Noto Sans SC subset, OFL-1.1. Original credits and license texts are included.\n",
+    "license": "MIT AND OFL-1.1",
+    "tags": [
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-babel-0-2-1-nine-language-localization-preview-for-ksa-5638.1454/",
+      "repository": "https://github.com/kuxiaowo/KSA-Babel",
+      "bugtracker": "https://github.com/kuxiaowo/KSA-Babel/issues",
+      "documentation": "https://github.com/kuxiaowo/KSA-Babel/blob/main/README-%E7%94%9F%E6%80%81%E5%AE%89%E8%A3%85.md"
+    }
+  }
+}
