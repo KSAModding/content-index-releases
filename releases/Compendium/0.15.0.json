@@ -12,7 +12,8 @@
     "url": "https://spacedock.info/mod/4074/Compendium/download/0.15.0",
     "sha256": "6E13ABA96641D109F7259902DA244E8E2FA76454F034321DB5C19ABA32ABFF2D",
     "size": 6861986,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-13T07:53:54Z"
   },
   "install_size": 20245519,
   "install": {
