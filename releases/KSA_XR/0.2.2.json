@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "KSA_XR",
+  "type": "mod",
+  "version": "0.2.2",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-13T14:35:58Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/Ybalrid/KSA_XR/releases/download/v0.2.2/KSA_XR.v0.2.2.zip",
+    "sha256": "9F2C7210DB8BC98E41FF133DF163BC770B28731033AB251A6B1A7E43E933F2F7",
+    "size": 3756774,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 6560704,
+  "install": {
+    "root": "KSA_XR",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Ybalrid/KSA_XR/releases/tag/v0.2.2",
+  "changelog_text": "The motivation behind this release is that the latest KSA buil (6067) broke the mod, more than the improvement listed below. \n\nThe vehicle editor is now viewable in VR, and the parts catalog is *somewhat browsable* from VR, but you cannot yet actually stack a rocket in VR.\n\n### Changes since v0.2.1\n\n- **Vehicle editor view in VR.** See the rocket assembly scene and your tracked controllers. You can switch between flight and the editor with XR running.\n- **Interactive parts catalog.** The catalog is the only part of the editor you can interact with in VR. Point and click with either controller to browse it. Dragging, positioning, and attaching parts to build a rocket still requires the desktop mouse.\n- **Ray-traced cockpits.** IVA now shows ray-traced lighting and reflections in VR on supported hardware, including lighting on the crew.\n- **More lighting and shadows.** Cloud shadows, nearby lights, and shadows cast by vessel lights now render in VR.\n- **Underwater effects** now render in the headset.\n- **Shutdown fixes.** Fixed crashes when quitting with XR active, including from the vehicle editor.\n- **KSA build 6067 compatibility.** Updated for KSA `2026.12.7.6067` and fixed a regression that interrupted headset rendering when the desktop window was resized.\n\n**Full Changelog**: https://github.com/Ybalrid/KSA_XR/compare/v0.2.1...v0.2.2",
+  "listing": {
+    "name": "KSA_XR",
+    "authors": [
+      "Ybalrid"
+    ],
+    "abstract": "OpenXR mod for Kittens Space Agency",
+    "description": "[OpenXR 1.0](https://www.khronos.org/openxr/) support for [Kittens Space Agency](https://ahwoo.com/app/100000/kitten-space-agency)\n\nThis mod is intended to support any OpenXR compatible system implementing the HMD Form Factor, with a primary stereo view.\n\nThis mod is written against the [StarMap loader](https://github.com/StarMapLoader/StarMap)\n\nCurrent main branch tested against KSA build 5949, and StarMap 0.5.4\n\nNote: the above may not apply to the released build, as it may be required to build the current version of the code against the assemblies of the current KSA version.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa_xr-an-openxr-mod-for-kitten-space-agency.778/",
+      "repository": "https://github.com/Ybalrid/KSA_XR",
+      "bugtracker": "https://github.com/Ybalrid/KSA_XR/issues"
+    }
+  }
+}
