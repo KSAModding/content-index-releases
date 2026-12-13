@@ -1,0 +1,50 @@
+{
+  "spec_version": 1,
+  "id": "purr2d2",
+  "type": "mod",
+  "version": "2.35.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2026-12-13T01:30:50Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/purr2d2-2.35.0-beta/purr2d2-2.35.0-beta.zip",
+    "sha256": "35E3A64E0F7DDF65EA5FD630F1109E8C9A21B98CA3ABCCDCB5A3AA1BFDC86A28",
+    "size": 3589161,
+    "content_type": "application/zip"
+  },
+  "install_size": 4927966,
+  "install": {
+    "root": "purr2d2",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/purr2d2-2.35.0-beta",
+  "changelog_text": "Changes since [`purr2d2-2.34.0`](https://github.com/meow-sci/many-mods/compare/purr2d2-2.34.0...purr2d2-2.35.0-beta).\n\n### Features\n\n- ignore save data of other mod versions (9e62f40)\n- sliced pieces no longer pile up on disk; saving them is your choice (6c0c7f9)\n- every swing cuts what the blade goes through, along the way it went (fefae57)\n- slice parts with open parachutes and on vessels of any size or wiring (d724561)\n- slice almost anything, many times faster, right where the blade goes through (37ea704)\n- show lightsaber, slicing and Furce time in the game's Profiler (be99a3d)\n\n### Fixes\n\n- no more game crash with over 128 vehicles or pieces in one place (118e47c)\n- dented parts keep their dents when they are sliced (ad424c5)\n\n### Performance\n\n- far less stutter after a cut, above all with many pieces (738955a)\n- cuts and swings leave less garbage in memory (1ebfe76)\n- find the part under the pointer at once, even next to very detailed models (6bd330b)\n- cuts appear sooner after the blade lands, also the first one (16269ec)\n- work out sliced meshes about ten times faster (f871d40)\n\n**Updating:** back up any settings files in your existing `purr2d2/` mod folder, delete that old folder, extract the new `purr2d2/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Purr2D2",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A mod that puts BFL9K laser blades and The Furce in your kittens' paws",
+    "description": "A Kitten Space Agency mod to add a certain space themed laser sword and telekenetic power to your kittens.\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/purr2d2n-release.1500/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/purr2d2",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/purr2d2",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
