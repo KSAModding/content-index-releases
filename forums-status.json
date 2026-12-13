@@ -324,6 +324,11 @@
       "in_sitemap": true
     },
     {
+      "id": "spacecat-spiff",
+      "thread": 2125,
+      "in_sitemap": false
+    },
+    {
       "id": "SpatialHud",
       "thread": 2041,
       "in_sitemap": true
@@ -344,9 +349,19 @@
       "in_sitemap": true
     },
     {
+      "id": "the-dish",
+      "thread": 2126,
+      "in_sitemap": false
+    },
+    {
       "id": "unscience",
       "thread": 1261,
       "in_sitemap": true
+    },
+    {
+      "id": "wing-walker",
+      "thread": 2128,
+      "in_sitemap": false
     },
     {
       "id": "wobbly-windows",
