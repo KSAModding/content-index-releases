@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "wing-walker",
+  "type": "mod",
+  "version": "1.46.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-13T23:31:04Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/wing-walker-1.46.0/wing-walker-1.46.0.zip",
+    "sha256": "27139BC4053BB2098F8F0B28C92ED935D7F657B405475B67ACDF62CE6CA3E29B",
+    "size": 929523,
+    "content_type": "application/zip"
+  },
+  "install_size": 1387707,
+  "install": {
+    "root": "wing-walker",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/wing-walker-1.46.0",
+  "changelog_text": "Changes since [`wing-walker-1.45.0`](https://github.com/meow-sci/many-mods/compare/wing-walker-1.45.0...wing-walker-1.46.0).\n\nNo user-facing changes; rebuilt from the current sources.\n\n**Updating:** back up any settings files in your existing `wing-walker/` mod folder, delete that old folder, extract the new `wing-walker/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Wing Walker",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A mod that puts kittens on the outside of your vessels",
+    "description": "Mount a kitten anywhere on the hull and fly the vessel from out there.\n\n- External Seat (a weathered beach chair)\n- Standing Mount (leather straps over the boots)\n- Beverage Cooler for supplies, in red or stainless steel, foil lined for ice cold drinks.\n\n%23%23 Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "eva",
+      "kittens",
+      "seats"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/wing-walker-front-row-iva-seats.2128/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/wing-walker",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/wing-walker",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
