@@ -24,6 +24,11 @@
       "in_sitemap": true
     },
     {
+      "id": "blasto",
+      "thread": 2120,
+      "in_sitemap": false
+    },
+    {
       "id": "CharacterManager",
       "thread": 1479,
       "in_sitemap": true
