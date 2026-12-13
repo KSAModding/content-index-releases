@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "blasto",
+  "type": "mod",
+  "version": "1.41.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-13T19:05:56Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/blasto-1.41.0/blasto-1.41.0.zip",
+    "sha256": "9C677386A1C59E720ED8A3BF9E14D8AF16970CF6F7B8AF67DDAACB44335BD69A",
+    "size": 81480,
+    "content_type": "application/zip"
+  },
+  "install_size": 196711,
+  "install": {
+    "root": "blasto",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/blasto-1.41.0",
+  "changelog_text": "**The mod folder is now `blasto`, in lowercase.** Updating from a `Blasto` folder: delete it, start KSA once without it so the game forgets the old name, and close KSA. Then install `blasto` and choose **Enable** when the game asks.\n\nChanges since [`blasto-1.39.0`](https://github.com/meow-sci/many-mods/compare/blasto-1.39.0...blasto-1.41.0).\n\n### Breaking changes\n\n- the mod folder is now \"blasto\" in lowercase, remove the old \"Blasto\" folder before updating (d2f4dbe)\n\n**Updating:** back up any settings files in your existing `blasto/` mod folder, delete that old folder, extract the new `blasto/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Blasto",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A mod that leaves rocket-exhaust blast marks and dust on the ground",
+    "description": "Every burn near the ground leaves irregular scorch streaks that stay put and save with your game. Landings, hovering and launches all contribute.\n\n- Marks follow thrust, gimbal direction and ground slope\n- Lunar regolith, Martian dust and dry soil each react their own way\n- Short dust bursts as you touch down\n- Size, darkness, streaks, buildup and dust can be tuned live from Mods > Blasto\n\n%23%23 Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)",
+    "license": "MIT",
+    "tags": [
+      "visual",
+      "landing",
+      "dust",
+      "vfx"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/blasto-landing-blast-marks-vfx.2120/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/blasto",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/blasto",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
