@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "sky-fawkes",
+  "type": "mod",
+  "version": "2.43.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-12T19:57:08Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/sky-fawkes-2.43.0/sky-fawkes-2.43.0.zip",
+    "sha256": "C7E248A9A229FE608A689B273B4FE12B3FF8642C2083A6A894F4C4A0DA5CC831",
+    "size": 156005,
+    "content_type": "application/zip"
+  },
+  "install_size": 342264,
+  "install": {
+    "root": "sky-fawkes",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/sky-fawkes-2.43.0",
+  "changelog_text": "Changes since [`sky-fawkes-2.40.0`](https://github.com/meow-sci/many-mods/compare/sky-fawkes-2.40.0...sky-fawkes-2.43.0).\n\n### Breaking changes\n\n- draw re-entry plasma as gas simulated on the graphics card (3ea42c5)\n\n### Features\n\n- a glowing plume with the streamers as bright strands in it (f81bace)\n- fewer, thicker streamers that taper on their way back (8ddf13b)\n- kittens riding outside get their own plasma and shape the airflow (c631713)\n- streamers leave the hull at its edges and follow the airflow (9bfe409)\n- see a re-entry from far away as a bright streak, and set how opaque the plasma is (f98412b)\n- try out re-entry plasma made entirely on the GPU (f23920f)\n\n### Fixes\n\n- trails no longer flicker in size at some angles (f853410)\n- no more hard white disc on a craft seen from far away (96d9f3c)\n- keep the hull's own look and tint only the faces that take the heat (ab839f5)\n- soften the outer edge of the plasma and clear old gas after a turn (565c38a)\n\n### Performance\n\n- skip plasma in camera windows where the craft is too small to see (651f90f)\n\n**Updating:** back up any settings files in your existing `sky-fawkes/` mod folder, delete that old folder, extract the new `sky-fawkes/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Sky Fawkes",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A re-entry VFX mod",
+    "description": "Sky Fawkes adds plasma, shock glow and ionization trails to vessels during atmospheric entry.\n\nIt does not add any kind of re-entry heat calculations, this is VFX only.\n\nMod name courtesy of community member NoMrBond.\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)\n\n![screen7](ksa-image:screen7)",
+    "license": "MIT",
+    "tags": [
+      "visual",
+      "reentry",
+      "vfx",
+      "fire",
+      "flames",
+      "plasma"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sky-fawkes-release-reentry-vfx.1980/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/sky-fawkes",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/sky-fawkes",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
