@@ -209,6 +209,11 @@
       "in_sitemap": true
     },
     {
+      "id": "magic-legs",
+      "thread": 2123,
+      "in_sitemap": false
+    },
+    {
       "id": "MeasureTools",
       "thread": 992,
       "in_sitemap": true
