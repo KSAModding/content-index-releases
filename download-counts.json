@@ -946,16 +946,16 @@
     },
     {
       "id": "ArgiziontMKI",
-      "total": 26,
+      "total": 27,
       "hosts": {
-        "ksamods": 26
+        "ksamods": 27
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 26,
+          "total": 27,
           "hosts": {
-            "ksamods": 26
+            "ksamods": 27
           }
         }
       ]
@@ -1996,16 +1996,16 @@
     },
     {
       "id": "fighterjettest",
-      "total": 32,
+      "total": 33,
       "hosts": {
-        "ksamods": 32
+        "ksamods": 33
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 32,
+          "total": 33,
           "hosts": {
-            "ksamods": 32
+            "ksamods": 33
           }
         }
       ]
@@ -7240,16 +7240,16 @@
     },
     {
       "id": "TinyGMKVI",
-      "total": 4,
+      "total": 5,
       "hosts": {
-        "ksamods": 4
+        "ksamods": 5
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 4,
+          "total": 5,
           "hosts": {
-            "ksamods": 4
+            "ksamods": 5
           }
         }
       ]
