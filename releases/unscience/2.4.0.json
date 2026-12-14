@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/unscience-2.4.0/unscience-2.4.0.zip",
     "sha256": "CC81DE2ED80C1A6DC72716DFEA90D60695335E8E4FF01CE7363B054533D80F3F",
     "size": 1054575,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-14T23:41:35Z"
   },
   "install_size": 2324876,
   "install": {
