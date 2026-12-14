@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "Compendium",
+  "type": "mod",
+  "version": "0.18.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-14T09:09:53Z",
+  "game_min": "2026.9.7.5402",
+  "game_min_revision": 5402,
+  "download": {
+    "url": "https://spacedock.info/mod/4074/Compendium/download/0.18.0",
+    "sha256": "19F123321EF43A4A79BC8ABF7DA835DCCF7146927E4225A1AF5EA27D70922BFB",
+    "size": 551609,
+    "content_type": "application/zip"
+  },
+  "install_size": 2263056,
+  "install": {
+    "root": "Compendium",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.6",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://spacedock.info/mod/4074/Compendium",
+  "changelog_text": "More additions to the new 'Aerobraking Estimator' information when looking at a Vehicle in the vehicle window area (one last commit for the day to button it up)\n\n- (0.17.0)\n- when in 'slider entry' mode you can now press a button to create a burn plan to get to the selected periapsis estimate height (and a button to remove the plan)\n- added infromation for the selected orientation's drag coefficient and projected area\n- added information on how much deltaV imparted on the vehicle by aerobraking is estimated\n- added visualizing the drag coefficient to the chart, and red line showing where max Q is, and a red line at the periapsis which would produce a decaying orbit / impact\n\n- (0.18.0)\n- added an option to visualize the orientation direction over the vehicle which the aerobrake encounter is set to use\n- draws the celestial in aerobrake encoutner's atmospheres in the orbit visualization.  Titan is a good celestial body to see this since it's atmosphere height is so large compared to the body's radius.",
+  "listing": {
+    "name": "Compendium",
+    "authors": [
+      "nanonestor"
+    ],
+    "abstract": "Compendium adds a window (which may be toggled on/off via ModMenu) which provides a helpful companion to exploring the currently loaded solar system!",
+    "description": "Compendium adds a window (which may be toggled on/off via ModMenu) which provides a helpful companion to exploring the currently loaded solar system!\n\n- Solar system bodies (celestials) are listed in categories and tiered based on parent bodies and their satellites (moons/moonlets).  \n- Orbit lines have toggle buttons for individual bodies, groups of bodies, and entire categories.  \n- Fun and useful information is displayed regarding each body's stats.  \n",
+    "license": "MIT",
+    "tags": [
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/compendium.647/",
+      "repository": "https://github.com/meow-sci/Compendium",
+      "spacedock": "https://spacedock.info/mod/4074/Compendium",
+      "bugtracker": "https://github.com/meow-sci/Compendium/issues"
+    }
+  }
+}
