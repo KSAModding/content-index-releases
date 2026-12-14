@@ -1,0 +1,50 @@
+{
+  "spec_version": 1,
+  "id": "Transelectrica",
+  "type": "mod",
+  "version": "0.3.5",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-14T21:35:24Z",
+  "game_min": "2026.11.25.5949",
+  "game_min_revision": 5949,
+  "download": {
+    "url": "https://github.com/Flu/transelectrica/releases/download/v0.3.5/Transelectrica_v0.3.5.zip",
+    "sha256": "4F3E695782F4564BBAC821C325173802E09BB7F9E45D5C448C018B73EE3055E1",
+    "size": 512269,
+    "content_type": "application/zip"
+  },
+  "install_size": 1257948,
+  "install": {
+    "root": "Transelectrica",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Flu/transelectrica/releases/tag/v0.3.5",
+  "changelog_text": "* Include license file in the Release of the mod",
+  "listing": {
+    "name": "Transelectrica",
+    "authors": [
+      "Adrian Fluturel"
+    ],
+    "abstract": "RTGs for electrically-deprived missions",
+    "description": "Transelectrica introduces RTGs to the game for missions that are too far away from the sun or that don't have the spare fuel to convert to electricity.\nThe GPHS-RTG, the only one currently in the game, produces about 272 We at beginning-of-mission. The mod provides a realistic decay mechanism of the nuclear mass inside as well as degradation of the thermocouples leading to decreased efficiency as time goes on.\n\n## In the editor\n![](ksa-image:in_editor_screenshot)\nBasic information about the RTG and the starting electrical power output is shown.\n\n## In flight\n![](ksa-image:in_flight_screenshot)\nCurrent readings of the mass of plutonium oxide left in the RTG, along with the efficiency factor of converting from watts thermal power to watts electrical power and the total output. When the total power output of the RTG drops below 10W, the generator is considered depleted and will no longer work. \n",
+    "license": "MIT",
+    "tags": [
+      "rtg",
+      "gphs-rtg",
+      "electricity",
+      "generator"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/transelectrica-rtgs.2141/",
+      "repository": "https://github.com/Flu/transelectrica/",
+      "bugtracker": "https://github.com/Flu/transelectrica/issues"
+    }
+  }
+}
