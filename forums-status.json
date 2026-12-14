@@ -364,6 +364,11 @@
       "in_sitemap": true
     },
     {
+      "id": "Transelectrica",
+      "thread": 2141,
+      "in_sitemap": false
+    },
+    {
       "id": "unscience",
       "thread": 1261,
       "in_sitemap": true
