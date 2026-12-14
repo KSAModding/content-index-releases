@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-13T22:14:29Z",
-  "counted_at": "2026-12-13T22:14:29Z",
+  "checked_at": "2026-12-14T22:13:06Z",
+  "counted_at": "2026-12-14T22:13:06Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -26,7 +26,7 @@
     {
       "id": "blasto",
       "thread": 2120,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "CharacterManager",
@@ -91,7 +91,7 @@
     {
       "id": "influenced",
       "thread": 2122,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KITN",
@@ -211,7 +211,7 @@
     {
       "id": "magic-legs",
       "thread": 2123,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MeasureTools",
@@ -336,7 +336,7 @@
     {
       "id": "spacecat-spiff",
       "thread": 2125,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "SpatialHud",
@@ -361,7 +361,7 @@
     {
       "id": "the-dish",
       "thread": 2126,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "unscience",
@@ -371,7 +371,7 @@
     {
       "id": "wing-walker",
       "thread": 2128,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "wobbly-windows",
