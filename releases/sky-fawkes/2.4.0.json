@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/sky-fawkes-2.4.0/sky-fawkes-2.4.0.zip",
     "sha256": "36B637CD76F3BBA03B628A765E270970D7ACFA9FDC71CDFFB7DD0FB9E12D62C4",
     "size": 149832,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-15T16:11:47Z"
   },
   "install_size": 348521,
   "install": {
