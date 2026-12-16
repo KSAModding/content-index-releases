@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-15T22:12:34Z",
-  "counted_at": "2026-12-15T22:12:34Z",
+  "checked_at": "2026-12-16T22:03:37Z",
+  "counted_at": "2026-12-16T22:03:37Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -366,7 +366,7 @@
     {
       "id": "Transelectrica",
       "thread": 2141,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "unscience",
