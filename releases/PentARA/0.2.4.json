@@ -1,0 +1,49 @@
+{
+  "spec_version": 1,
+  "id": "PentARA",
+  "type": "mod",
+  "version": "0.2.4",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2026-12-17T17:32:28Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/Onyxms/PentARA/releases/download/v0.2.4/PentARA-v0.2.4.zip",
+    "sha256": "55178CAFD40BDB36202DF3C8D2BE462BA5F2F0A173F94ADF0D9A50C1A7AB863D",
+    "size": 74441,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 234396,
+  "install": {
+    "root": "PentARA",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Onyxms/PentARA/releases/tag/v0.2.4",
+  "changelog_text": "**Download `PentARA-v0.2.4.zip` below**, not \"Source code\". Needs KSA 2026.12.7 or later, and StarMap for the hazards.\n\n### Fixed\n- **A full pentaborane tank that breaks now explodes**, instead of vanishing with a tiny pop. In air it goes up in a green fireball and leaves a poison cloud, both sized by what was in it.\n- When several tanks break at almost the same moment, each one leaves its poison cloud.\n- A tank that breaks no longer empties its neighbour when the rocket is coming apart.\n- Pieces that break off a burning rocket go on burning, and cook off like the rest.\n- An almost empty tank that breaks no longer makes a poison cloud and blows up the rocket.\n- The title of the exposure panel is no longer cut off.\n- The exposure radius also shows when you load a save and pause straight away.\n- An error that keeps repeating no longer fills the log.\n\n### Changed\n- The experimental options are now only in development versions, until they are finished. If you had one switched on, it is off in this version.\n\nThe full list is in [CHANGELOG.md](https://github.com/Onyxms/PentARA/blob/main/CHANGELOG.md).",
+  "listing": {
+    "name": "PentARA",
+    "authors": [
+      "Onyx"
+    ],
+    "abstract": "Adds pentaborane rocket fuel and new engines",
+    "description": "# PentARA\n\n**Pentaborane Advanced Rocketry Applications**\n\n*High-energy boron fuel, green fire, and kittens who really should have stood further back.*\n\n## What is it?\n\nPentARA adds **pentaborane** (B5H9) to Kitten Space Agency: a real high-energy rocket fuel that was tested in the 1950s and then dropped, because it is fiercely toxic and catches fire on its own in air. This mod takes both of those seriously.\n\nEverything is built on real data, with combustion figures calculated using NASA's CEA equilibrium code. And because boron burns green, so does everything here.\n\n![Wide view of a pentaborane explosion](ksa-image:4-explosion-wide)\n\n## Features\n\n- **Pentaborane fuel** and a **pentaborane + oxygen propellant**, based on real chemistry\n- **Pentaborane engines** to burn it\n- **Green fire**: boron-green flames, explosions and smoke\n- **Real hazards**: toxic exhaust, poison clouds from wrecks and leaks, and fuel that ignites on contact with air\n\n![A kitten near a pentaborane explosion](ksa-image:1-kitten-explosion)\n![A leaking pentaborane tank](ksa-image:3-leaking-tank)\n\nOnly kittens out on EVA are at risk. Crew inside a capsule, from any mod, are always safe.\n\nThe full, up-to-date list of parts and features is on the GitHub page below.\n\n## Requirements\n\n- **StarMap** (the KSA code mod loader) for the hazards. Without it, everything still works, but your kittens become magically immune to one of the most toxic rocket fuels ever made.\n\nBefore updating, check the changelog on GitHub for anything that affects your saves or craft.\n\n## Links\n\n- [Source, changelog and full feature list](https://github.com/Onyxms/PentARA)\n- [Bug reports and ideas](https://github.com/Onyxms/PentARA/issues). Your `PentARA.log` (in your Documents folder) helps a lot.\n\nReleased under the MIT license.",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay",
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/pentara.2199/",
+      "repository": "https://github.com/Onyxms/PentARA",
+      "bugtracker": "https://github.com/Onyxms/PentARA/issues"
+    }
+  }
+}
