@@ -1,0 +1,58 @@
+{
+  "spec_version": 1,
+  "id": "KSAero",
+  "type": "mod",
+  "version": "0.3.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-17T12:28:41Z",
+  "game_min": "2026.11.16.5901",
+  "game_min_revision": 5901,
+  "download": {
+    "url": "https://github.com/cairn5/KSAero/releases/download/v0.3.0/KSAero-0.3.0.zip",
+    "sha256": "BEA71DEFAE2F25C97B6F81956918EEB39C0ACDAA7219125C1F3BE415331D894E",
+    "size": 26005,
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://spacedock.info/mod/4647/KSAero/download/0.3.0"
+    ]
+  },
+  "install_size": 59363,
+  "install": {
+    "root": "KSAero",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.7",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "AdvancedFlightComputer",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/cairn5/KSAero/releases/tag/v0.3.0",
+  "changelog_text": "## What's Changed\n\n- **Surfaces can be parked for the end of a landing** (cairn5/KSAero#5). A fin or flap can be held at a set angle once the craft is slow, whatever the autopilot asks. It applies only to parts whose mod asks for it, so other craft fly as before. KSA-SpaceX 0.6.0 uses it: Super Heavy's grid fins straighten before they meet the tower, and Starship's flaps fold flat in the landing burn.\n- Surfaces stay out through the ascent, orbit and entry: by default they park only in thick air and tail first.\n- The fin debug window shows PARKED, and the log has a line each time a surface parks or lets go.\n- **For part makers:** `ParkBelowKPa`, `ParkDeg`, `ParkFoldDeg`, `ParkOnlyLit`, `ParkMinDensity` and `ParkMinAoADeg` in `KSAeroSurfaces.xml`. A landing in thin air, such as on Mars, needs its own `ParkMinDensity`.\n\n## Known\n\n- Parking has been flown on Starship and Super Heavy landings. A whole flight to orbit and back has not been flown with it.\n- AdvancedFlightComputer v0.20.2 is not told which surfaces are parked and may still ask them to move. They stay parked.\n\n**Full Changelog**: https://github.com/cairn5/KSAero/compare/v0.2.1...v0.3.0\n\n## Compatibility\nValidated against KSA build version **2026.12.7.6067**.\n\n## Installation\nExtract into `Documents\\My Games\\Kitten Space Agency\\mods\\`, so that the files end up in `mods\\KSAero\\`.\nRequires [StarMap](https://github.com/StarMapLoader/StarMap).\n\nYou can also download and install it with the mod manager **Borea**: https://ksamodding.github.io/Borea/\n\n## Downloads\n\n| File | SHA-256 |\n| --- | --- |\n| KSAero-0.3.0.zip | `bea71defae2f25c97b6f81956918eeb39c0acdaa7219125c1f3be415331d894e` |\n\n## Provenance\nThe zip was built by the nightly workflow of this repository. A promoted stable release carries the same bytes as the nightly it was promoted from, so the same attestation covers it. To check a download:\n\n```\ngh attestation verify <file> --repo cairn5/KSAero \\\n  --signer-workflow cairn5/KSAero/.github/workflows/nightly.yml\n```",
+  "listing": {
+    "name": "KSAero",
+    "authors": [
+      "cairn5"
+    ],
+    "abstract": "All-moving fins for Kitten Space Agency, flown on the game's own aerodynamics.",
+    "description": "Adds all-moving fins (1 m, 2 m and 3 m) that attach to a hull like a landing leg. Each blade turns about its span axis, up to 45 degrees either way at 30 degrees a second.\n\nThe fins fly on the game's own panel aerodynamics: KSAero turns the fin's panels in the game's aero mesh as the blade moves, so the vehicle is never re-meshed and the fins get the same flow, shielding and loads as the rest of the craft.\n\nKSAero registers its fins with [Advanced Flight Computer](https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer), whose attitude control and landing guidance fly them. Without it, nothing moves the fins.\n\nEarlier versions (0.1.x up to 0.1.2) replaced the game's drag with a simple body-of-revolution model. The game's own aerodynamics now does better, so that model is gone.\n",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksaero.1353/",
+      "repository": "https://github.com/cairn5/KSAero",
+      "spacedock": "https://spacedock.info/mod/4647/KSAero",
+      "bugtracker": "https://github.com/cairn5/KSAero/issues"
+    }
+  }
+}
