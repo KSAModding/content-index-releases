@@ -1,0 +1,47 @@
+{
+  "spec_version": 1,
+  "id": "KittenJebParts",
+  "type": "mod",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-18T08:45:59Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenJebParts-1.0.0/KittenJebParts.zip",
+    "sha256": "301F4836908F4556EE76D57D4E9041031D6F1414AADD496ECA98ACD2F9BA33AD",
+    "size": 345878271,
+    "content_type": "application/zip"
+  },
+  "install_size": 1144526873,
+  "install": {
+    "root": "KittenJebParts",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.5",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenJebParts-1.0.0",
+  "changelog_text": "Part of Making Life Multiplanetary (MLM) 1.0.0 - the full pack is in release v1.0.0.",
+  "listing": {
+    "name": "KittenJebParts",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "parts"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
