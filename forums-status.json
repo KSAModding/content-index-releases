@@ -99,6 +99,11 @@
       "in_sitemap": true
     },
     {
+      "id": "KittenCam",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
       "id": "KittenEngineerRedux",
       "thread": 443,
       "in_sitemap": true
@@ -107,6 +112,31 @@
       "id": "KittenExtensionsContinued",
       "thread": 1259,
       "in_sitemap": true
+    },
+    {
+      "id": "KittenIce",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "KittenJeb",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "KittenJebParts",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "KittenPlasma",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "KittenToolCam",
+      "thread": 2275,
+      "in_sitemap": false
     },
     {
       "id": "kRPC",
@@ -217,6 +247,46 @@
       "id": "MeasureTools",
       "thread": 992,
       "in_sitemap": true
+    },
+    {
+      "id": "MLM_FULLSTACKACTIVE",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "MLM_HLS_FULL_STACK",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "MLM_KJ_CARGO",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "MLM_KJ_DEPOT",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "MLM_KJ_DEPOT_STACK",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "MLM_KJ_STARBASE_TOWER",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "MLM_STARLINK50",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
+      "id": "MLM_STARLINK58",
+      "thread": 2275,
+      "in_sitemap": false
     },
     {
       "id": "ModernUI",
