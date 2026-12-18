@@ -1,0 +1,47 @@
+{
+  "spec_version": 1,
+  "id": "KittenIce",
+  "type": "mod",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-18T08:45:28Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenIce-1.0.0/KittenIce.zip",
+    "sha256": "830A48D62B6C50304590F8A94CC0A8EF031B01AC71B247A2A4A8CD7909992D47",
+    "size": 399302,
+    "content_type": "application/zip"
+  },
+  "install_size": 1569714,
+  "install": {
+    "root": "KittenIce",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.5",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenIce-1.0.0",
+  "changelog_text": "Part of Making Life Multiplanetary (MLM) 1.0.0 - the full pack is in release v1.0.0.",
+  "listing": {
+    "name": "KittenIce",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
