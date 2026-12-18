@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "EarthStream",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-18T20:14:45Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/cairn5/KSA-EarthStream/releases/download/v0.1.0/EarthStream-0.1.0.zip",
+    "sha256": "2802C42C9EB8718174778016E813D7B05DBF97E4433C77B1525EBA98D23ECB01",
+    "size": 286621036,
+    "content_type": "application/zip"
+  },
+  "install_size": 772523500,
+  "install": {
+    "root": "EarthStream",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.4.7",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/cairn5/KSA-EarthStream/releases/tag/v0.1.0",
+  "changelog_text": "The first release of EarthStream.\n\n**Note: this mod can cause high data usage, not recommended on a metered plan**\n\nDownload **EarthStream-0.1.0.zip** and extract the EarthStream folder into your KSA profile's mods folder. The GitHub source archives do not include the launch-site data. Keep the install path short on Windows. Some texture loaders cannot open paths over 259 characters.\n\n## Included\n\n- Starbase and LC-39A ground surfaces, terrain elevation, vegetation masks, prepared buildings and textures, pad locations and floodlight masts. Starbase includes vehicles, parking areas and fences. LC-39A includes the water tower.\n- Local site surfaces and props appear at full opacity once loaded. The game can display them before the first satellite pages arrive.\n- The windows start hidden. Press Ctrl+Shift+E to open them.\n\n## Streaming and updates\n\nSatellite and aerial imagery, surrounding terrain, roads, city buildings and vegetation stream as you fly. A clean-cache Starbase descent from 50 km to 1 km reached the requested aerial detail at all five views. Network coverage varies by region.\n\nProfiles share %LOCALAPPDATA%\\EarthStream\\cache by default. The baked page budget is 30 GB and retains the coarse global imagery. Only one process can use a cache at a time. Existing caches stay in place. To reuse an old cache, set cacheRoot to its full path in the [EarthStream] section of mod.local.toml, or copy it into the empty shared location while KSA is closed.\n\n## Known issues\n\n- Windows paths over 259 characters stop the building textures from loading. Keep the KSA profile and mods folder on a short path.\n- Low-altitude aerial detail (levels 16–18) hasn't been flown online at either site yet.\n\n## Compatibility\nValidated against KSA build version **2026.12.7.6067**.\n\n## Installation\nExtract into `Documents\\My Games\\Kitten Space Agency\\mods\\`, so that the files end up in `mods\\EarthStream\\`.\nRequires [StarMap](https://github.com/StarMapLoader/StarMap). The Starbase launch tower and mount come from [KSA-SpaceX](https://github.com/cairn5/KSA-SpaceX), not this mod.\n\n## Downloads\n\n| File | SHA-256 |\n| --- | --- |\n| EarthStream-0.1.0.zip | `2802c42c9eb8718174778016e813d7b05dbf97e4433c77b1525eba98d23ecb01` |\n\n## Provenance\nBuilt and packed locally from a0b9beb with tools/release/pack_release.ps1; LICENSE and CREDITS.md added from d56201a. Later releases come from the nightly workflow.",
+  "listing": {
+    "name": "EarthStream",
+    "authors": [
+      "cairn5"
+    ],
+    "abstract": "Real Earth for Kitten Space Agency: aerial photos, real terrain, buildings and night lights, streamed in as you fly.",
+    "description": "Replaces the game's Earth ground with the real one, fetched and baked as you fly and kept in a cache on disk.\n\n![LC-39A from the air](ksa-image:lc39a)\n\n## What you get\n\n- Imagery of the whole Earth: Sentinel-2 everywhere, aerial photos where they are published (US, France, Spain, Switzerland, Austria, Netherlands).\n- Real terrain heights: 30 m everywhere, 1 m lidar in the contiguous US, with fixes for coasts, lakes and launch pads.\n- Roads and railways from OpenStreetMap painted into the ground.\n- Buildings anywhere from OpenStreetMap and Overture, with photo roofs, plus pylons, wind turbines, masts, water towers and parked cars.\n- Trees and plants by place, from a canopy height map.\n- Night lights from NASA's map, with street lamps and lit windows close up.\n- It predicts where your vehicle is heading and fetches that ground first.\n\n![Miami, New York, Paris, Houston and the Grand Canyon](ksa-image:cities)\n\n## Launch sites\n\nLC-39A and Starbase ship inside the mod: their ground, real elevation, plants, buildings and floodlights, plus Starbase's cars, parking and fences and LC-39A's water tower. They load from disk, with no network and before a craft spawns. The launch towers come from the vehicle mods; KSA-SpaceX's Starbase tower stands on this ground.\n\n## Good to know\n\n- The first visit to a place needs a network connection. Until its imagery arrives you see the game's own ground, for a few seconds to a minute. After that it is in the cache, also offline.\n- Every profile shares one cache at `%LOCALAPPDATA%\\EarthStream\\cache`, 30 GB by default. The coarse imagery of the whole Earth is never thrown away.\n- The window starts hidden: Ctrl+Shift+E opens it.\n- Keep your KSA profile on a short path. Windows paths over 259 characters stop the building textures loading.\n\nImagery contains modified Copernicus Sentinel data. Heights: Copernicus DEM GLO-30, GEDTM30 by OpenGeoHub, USGS 3DEP. Maps and buildings © OpenStreetMap contributors and Overture Maps Foundation. Trees: Meta and WRI canopy height maps. Night lights: NASA Black Marble. The full credits are in the mod's window.\n",
+    "license": "MIT AND ODbL-1.0 AND CC-BY-4.0",
+    "tags": [
+      "visual",
+      "celestial"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/earthstream.2291/",
+      "repository": "https://github.com/cairn5/KSA-EarthStream",
+      "bugtracker": "https://github.com/cairn5/KSA-EarthStream/issues"
+    }
+  }
+}
