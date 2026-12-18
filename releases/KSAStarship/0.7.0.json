@@ -34,6 +34,11 @@
       "id": "KSAero",
       "kind": "recommends",
       "source": "authored"
+    },
+    {
+      "id": "EarthStream",
+      "kind": "recommends",
+      "source": "authored"
     }
   ],
   "changelog": "https://github.com/cairn5/KSA-SpaceX/releases/tag/v0.7.0",
