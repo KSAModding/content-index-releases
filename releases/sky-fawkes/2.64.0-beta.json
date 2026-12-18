@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "sky-fawkes",
+  "type": "mod",
+  "version": "2.64.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2026-12-18T19:24:19Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/sky-fawkes-2.64.0-beta/sky-fawkes-2.64.0-beta.zip",
+    "sha256": "2F32298671C7E3824169B3E9160CF7FB196F3535CBD973F7CACEEB37D9943BDD",
+    "size": 173051,
+    "content_type": "application/zip"
+  },
+  "install_size": 385946,
+  "install": {
+    "root": "sky-fawkes",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/sky-fawkes-2.64.0-beta",
+  "changelog_text": "Changes since [`sky-fawkes-2.63.0`](https://github.com/meow-sci/many-mods/compare/sky-fawkes-2.63.0...sky-fawkes-2.64.0-beta).\n\nNo user-facing changes; rebuilt from the current sources.\n\n**Updating:** back up any settings files in your existing `sky-fawkes/` mod folder, delete that old folder, extract the new `sky-fawkes/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Sky Fawkes",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A re-entry VFX mod",
+    "description": "Sky Fawkes adds plasma, shock glow and ionization trails to vessels during atmospheric entry.\n\nIt does not add any kind of re-entry heat calculations, this is VFX only.\n\nMod name courtesy of community member NoMrBond.\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)\n\n![screen7](ksa-image:screen7)",
+    "license": "MIT",
+    "tags": [
+      "visual",
+      "reentry",
+      "vfx",
+      "fire",
+      "flames",
+      "plasma"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sky-fawkes-release-reentry-vfx.1980/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/sky-fawkes",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/sky-fawkes",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
