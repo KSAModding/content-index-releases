@@ -12,7 +12,8 @@
     "url": "https://github.com/cairn5/KSA-SpaceX/releases/download/v0.6.0/KSA-SpaceX-0.6.0.zip",
     "sha256": "08A4560AA5B1273C2571E54F92A70997369D038214F0B65D5A752B399D18E265",
     "size": 183274043,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-18T13:21:12Z"
   },
   "install_size": 209915731,
   "install": {
