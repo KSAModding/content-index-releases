@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "MLM_STARLINK58",
+  "type": "vehicle",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-18T08:46:27Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/MLM_STARLINK58-1.0.0/MLM_STARLINK58.zip",
+    "sha256": "8B490FCAB844EF523F9BD52CD2AB7B11326A88DE265BA058CCCD7D6D8F0C0752",
+    "size": 33554,
+    "content_type": "application/zip"
+  },
+  "install_size": 543219,
+  "install": {
+    "root": "STARLINK 58",
+    "derived": true,
+    "folder": "STARLINK 58"
+  },
+  "dependencies": [
+    {
+      "id": "KittenJebParts",
+      "kind": "required",
+      "min": "1.0.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenJeb",
+      "kind": "required",
+      "min": "1.0.0",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/MLM_STARLINK58-1.0.0",
+  "changelog_text": "Part of Making Life Multiplanetary (MLM) 1.0.0 - the full pack is in release v1.0.0.",
+  "listing": {
+    "name": "STARLINK 58",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM"
+    }
+  }
+}
