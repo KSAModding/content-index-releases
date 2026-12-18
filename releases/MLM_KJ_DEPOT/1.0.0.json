@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "MLM_KJ_DEPOT",
+  "type": "vehicle",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-18T08:46:17Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/MLM_KJ_DEPOT-1.0.0/MLM_KJ_DEPOT.zip",
+    "sha256": "F948A2D51D4172BFC7CA150331B29C35D7E5173FEDC3C2B32F0050FD99F7D0B2",
+    "size": 1521,
+    "content_type": "application/zip"
+  },
+  "install_size": 12874,
+  "install": {
+    "root": "KJ_DEPOT",
+    "derived": true,
+    "folder": "KJ_DEPOT"
+  },
+  "dependencies": [
+    {
+      "id": "KittenJebParts",
+      "kind": "required",
+      "min": "1.0.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenJeb",
+      "kind": "required",
+      "min": "1.0.0",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/MLM_KJ_DEPOT-1.0.0",
+  "changelog_text": "Part of Making Life Multiplanetary (MLM) 1.0.0 - the full pack is in release v1.0.0.",
+  "listing": {
+    "name": "KJ_DEPOT",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM"
+    }
+  }
+}
