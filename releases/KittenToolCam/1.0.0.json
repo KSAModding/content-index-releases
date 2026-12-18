@@ -1,0 +1,47 @@
+{
+  "spec_version": 1,
+  "id": "KittenToolCam",
+  "type": "mod",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-18T08:46:06Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenToolCam-1.0.0/KittenToolCam.zip",
+    "sha256": "12F8AF233F6CEFDA3AE8D2C0CC941510909D0C9F1850DB423182DC19125AE30E",
+    "size": 605122,
+    "content_type": "application/zip"
+  },
+  "install_size": 1193116,
+  "install": {
+    "root": "KittenToolCam",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.5",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenToolCam-1.0.0",
+  "changelog_text": "Part of Making Life Multiplanetary (MLM) 1.0.0 - the full pack is in release v1.0.0.",
+  "listing": {
+    "name": "KittenToolCam",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
