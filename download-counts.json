@@ -968,16 +968,16 @@
     },
     {
       "id": "ArgiziontMKI",
-      "total": 27,
+      "total": 28,
       "hosts": {
-        "ksamods": 27
+        "ksamods": 28
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 27,
+          "total": 28,
           "hosts": {
-            "ksamods": 27
+            "ksamods": 28
           }
         }
       ]
@@ -4972,16 +4972,16 @@
     },
     {
       "id": "LunarLander",
-      "total": 69,
+      "total": 70,
       "hosts": {
-        "ksamods": 69
+        "ksamods": 70
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 69,
+          "total": 70,
           "hosts": {
-            "ksamods": 69
+            "ksamods": 70
           }
         }
       ]
@@ -7489,16 +7489,16 @@
     },
     {
       "id": "sillygoobshuttle",
-      "total": 33,
+      "total": 35,
       "hosts": {
-        "ksamods": 33
+        "ksamods": 35
       },
       "releases": [
         {
           "version": "0.9.0",
-          "total": 33,
+          "total": 35,
           "hosts": {
-            "ksamods": 33
+            "ksamods": 35
           }
         }
       ]
@@ -7803,16 +7803,16 @@
     },
     {
       "id": "Spaceplanev2",
-      "total": 30,
+      "total": 31,
       "hosts": {
-        "ksamods": 30
+        "ksamods": 31
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 30,
+          "total": 31,
           "hosts": {
-            "ksamods": 30
+            "ksamods": 31
           }
         }
       ]
@@ -8308,16 +8308,16 @@
     },
     {
       "id": "TinyGMKV",
-      "total": 16,
+      "total": 17,
       "hosts": {
-        "ksamods": 16
+        "ksamods": 17
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 16,
+          "total": 17,
           "hosts": {
-            "ksamods": 16
+            "ksamods": 17
           }
         }
       ]
