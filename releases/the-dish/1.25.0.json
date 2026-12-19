@@ -1,0 +1,51 @@
+{
+  "spec_version": 1,
+  "id": "the-dish",
+  "type": "mod",
+  "version": "1.25.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-19T14:18:47Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/the-dish-1.25.0/the-dish-1.25.0.zip",
+    "sha256": "147C0460D08ABF7E1FE03676F14934E9F54818410220629541A67D0940E27187",
+    "size": 56347690,
+    "content_type": "application/zip"
+  },
+  "install_size": 62412679,
+  "install": {
+    "root": "the-dish",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/the-dish-1.25.0",
+  "changelog_text": "Changes since [`the-dish-1.22.0`](https://github.com/meow-sci/many-mods/compare/the-dish-1.22.0...the-dish-1.25.0).\n\nNo user-facing changes; rebuilt from the current sources.\n\n**Updating:** back up any settings files in your existing `the-dish/` mod folder, delete that old folder, extract the new `the-dish/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "The Dish",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "The 64 m Parkes radio telescope as a vehicle part",
+    "description": "The Parkes Observatory radio telescope.\n\nAs a vehicle part.\n\nIt is probably bigger than your rocket, but there is a 2 m one too, for slightly more practicality.\n\n- A real antenna and relay that turns to follow its signal.\n- Track, Stow and Manual controls.\n- The tower of the big one is a fuel tank: put engines under it and it flies.\n- A button to pre-load a (almost) usable rocket variant into the vehicle editor.\n\n%23%23 Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)\n\n![screen7](ksa-image:screen7)",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "antenna",
+      "telescope"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/the-dish-parkes-observatory-as-a-antenna-part.2126/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/the-dish",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/the-dish",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
