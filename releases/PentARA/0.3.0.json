@@ -1,0 +1,49 @@
+{
+  "spec_version": 1,
+  "id": "PentARA",
+  "type": "mod",
+  "version": "0.3.0",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2026-12-19T16:13:05Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/Onyxms/PentARA/releases/download/v0.3/PentARA-v0.3.0.zip",
+    "sha256": "BE952D5F7578D4279F63779A4D1DD1C3F8AE07F929ACB823A5A65A4CDC51B5DC",
+    "size": 2329460,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 3572330,
+  "install": {
+    "root": "PentARA",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Onyxms/PentARA/releases/tag/v0.3",
+  "changelog_text": "**Download `PentARA-v0.3.0.zip` below**, not \"Source code\". Needs KSA 2026.12.7 or later, and StarMap for the hazards.\n\nPentARA's own engine is here.\n\n### Added\n- **PV-1 Verdure**, PentARA's own pentaborane engine, with its own model and textures. It steers: the nozzle swings up to 5 degrees in every direction. Made for the 1 m side of the game's engine plates. 6,650 kN in vacuum, with a specific impulse of 342 s in vacuum and 316 s at sea level.\n- **Two mounts for the Verdure**: a ring that fills the gap in an engine mount, or four pipes that hold it below a fuel tank (one height for 1 m and 2 m tanks, one for 3 m tanks). Pick them under Variant in the vehicle editor.\n- **A truer pentaborane flame**: white-hot at the nozzle, then green.\n- **Difficulty presets** in the PentARA menu: Relaxed, Normal and Realistic. Realistic has a larger danger zone, and poison that works twice as fast and wears off slowly.\n- **A short guide** when you first open a world: what pentaborane does, and how far away is safe. You can open it again from the PentARA menu.\n- **A switch for each kind of message**: exposure warnings, critical warnings, death messages and special death messages.\n- **Clear old debris** (off by default): removes wreckage after 5 minutes, or any time from 1 to 60. It never removes kittens, crewed or controllable craft, anything with an engine, RCS thrusters or a docking port, or fuel tanks you separate yourself.\n- **Danger zone colours for colour-blind players**, in eight sets: red-green, blue-yellow and complete colour blindness. The usual colours stay as they are.\n- **Distance labels** on the danger zones, in metres.\n- **An explanation for every option** in the PentARA menu: hold the mouse over the (?) beside it.\n- 24 more special death messages.\n\n### Changed\n- Pentaborane and oxygen tanks are now filled so that both run out at the same time.\n\n### Fixed\n- The exposure panel no longer opens partly outside the game's window.\n- Every engine now shows its own danger zone, not just the first one, and the large zone goes round all of them.\n\n### Updating\nReplace your `PentARA` folder with the one in the zip. Your settings stay as you left them.\n\nThe full list is in [CHANGELOG.md](https://github.com/Onyxms/PentARA/blob/main/CHANGELOG.md).",
+  "listing": {
+    "name": "PentARA",
+    "authors": [
+      "Onyx"
+    ],
+    "abstract": "Adds pentaborane rocket fuel and new engines",
+    "description": "# PentARA\n\n**Pentaborane Advanced Rocketry Applications**\n\n*High-energy boron fuel, green fire, and kittens who really should have stood further back.*\n\n## What is it?\n\nPentARA adds **pentaborane** (B5H9) to Kitten Space Agency: a real high-energy rocket fuel that was tested in the 1950s and then dropped, because it is fiercely toxic and catches fire on its own in air. This mod takes both of those seriously.\n\nEverything is built on real data, with combustion figures calculated using NASA's CEA equilibrium code. And because boron burns green, so does everything here.\n\n![Wide view of a pentaborane explosion](ksa-image:4-explosion-wide)\n\n## Features\n\n- **Pentaborane fuel** and a **pentaborane + oxygen propellant**, based on real chemistry\n- **Pentaborane engines** to burn it\n- **Green fire**: boron-green flames, explosions and smoke\n- **Real hazards**: toxic exhaust, poison clouds from wrecks and leaks, and fuel that ignites on contact with air\n\n![A kitten near a pentaborane explosion](ksa-image:1-kitten-explosion)\n![A leaking pentaborane tank](ksa-image:3-leaking-tank)\n\nOnly kittens out on EVA are at risk. Crew inside a capsule, from any mod, are always safe.\n\nThe full, up-to-date list of parts and features is on the GitHub page below.\n\n## Requirements\n\n- **StarMap** (the KSA code mod loader) for the hazards. Without it, everything still works, but your kittens become magically immune to one of the most toxic rocket fuels ever made.\n\nBefore updating, check the changelog on GitHub for anything that affects your saves or craft.\n\n## Links\n\n- [Source, changelog and full feature list](https://github.com/Onyxms/PentARA)\n- [Bug reports and ideas](https://github.com/Onyxms/PentARA/issues). Your `PentARA.log` (in your Documents folder) helps a lot.\n\nReleased under the MIT license.",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay",
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/pentara.2199/",
+      "repository": "https://github.com/Onyxms/PentARA",
+      "bugtracker": "https://github.com/Onyxms/PentARA/issues"
+    }
+  }
+}
