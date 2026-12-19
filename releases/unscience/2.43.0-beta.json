@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/unscience-2.43.0-beta/unscience-2.43.0-beta.zip",
     "sha256": "571CEB23C045563C718DDF83BA9D757C7391BFC8A798A1D8FB48E3C7CDED4F12",
     "size": 933102,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-19T19:31:52Z"
   },
   "install_size": 2105238,
   "install": {
