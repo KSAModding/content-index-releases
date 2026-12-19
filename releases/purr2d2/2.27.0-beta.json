@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/purr2d2-2.27.0-beta/purr2d2-2.27.0-beta.zip",
     "sha256": "DBB9FD4CD3FFA97AEFF9E2211CF5210D20B4A07C5FD0847E4DDB20A3DBE6B2FB",
     "size": 3653257,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-19T19:31:42Z"
   },
   "install_size": 5130206,
   "install": {
