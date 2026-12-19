@@ -1,0 +1,47 @@
+{
+  "spec_version": 1,
+  "id": "Wolkenliebe",
+  "type": "mod",
+  "version": "3.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-19T11:45:01Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "os": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "download": {
+    "url": "https://github.com/Lokimorty/Wolkenliebe/releases/download/v3/Wolkenliebe.zip",
+    "sha256": "181DEF48D3C4D866A029AB7DC8C5B137A93B97CF4892876192EB70BBEADD5ACE",
+    "size": 198598,
+    "content_type": "application/zip"
+  },
+  "install_size": 685947,
+  "install": {
+    "root": "Wolkenliebe",
+    "derived": true
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Lokimorty/Wolkenliebe/releases/tag/v3",
+  "changelog_text": "For Kitten Space Agency build 6067 on Windows, Linux, and macOS port.\n\n- Fixed flickering and loss of detail in clouds seen from orbit.\n- Reduced trailing behind the vessel when flying through clouds.\n\n1. Download [Wolkenliebe.zip](https://github.com/Lokimorty/Wolkenliebe/releases/download/v3/Wolkenliebe.zip).\n2. Copy the `Wolkenliebe` folder from the ZIP into `Documents/My Games/Kitten Space Agency/mods/`, replacing the Build 1 folder if you have it.\n3. Start KSA and choose **Enable**.",
+  "listing": {
+    "name": "Wolkenliebe",
+    "authors": [
+      "Artem G."
+    ],
+    "abstract": "Wolkenliebe gives cloud lighting path-tracer quality while being 10-30% cheaper than vanilla.",
+    "description": "Neural shader for lighting passing through and bouncing inside clouds. Also improves rocket plumes and explosion smoke because they work similarly to clouds in KSA. \n\n## Comparisons with path tracer and vanilla\n\n![Comparison 1](ksa-image:cloud-deck)\n\n![Comparison 2](ksa-image:close-up)\n\n![Comparison 3](ksa-image:cloud-towers)",
+    "license": "MIT",
+    "tags": [
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/wolkenliebe.2279/",
+      "repository": "https://github.com/Lokimorty/Wolkenliebe",
+      "bugtracker": "https://github.com/Lokimorty/Wolkenliebe/issues"
+    }
+  }
+}
