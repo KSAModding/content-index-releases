@@ -26,7 +26,7 @@
   },
   "dependencies": [],
   "changelog": "https://github.com/Lokimorty/Wolkenliebe/releases/tag/v3",
-  "changelog_text": "For Kitten Space Agency build 6067 on Windows, Linux, and macOS port.\n\n- Fixed flickering and loss of detail in clouds seen from orbit.\n- Reduced trailing behind the vessel when flying through clouds.\n\n1. Download [Wolkenliebe.zip](https://github.com/Lokimorty/Wolkenliebe/releases/download/v3/Wolkenliebe.zip).\n2. Copy the `Wolkenliebe` folder from the ZIP into `Documents/My Games/Kitten Space Agency/mods/`, replacing the Build 1 folder if you have it.\n3. Start KSA and choose **Enable**.",
+  "changelog_text": "For Kitten Space Agency build 6067 on Windows, Linux, and macOS port.\n\n- Fixed flickering and loss of detail in clouds seen from orbit.\n- Reduced trailing behind the vessel when flying through clouds.\n\n1. Download [Wolkenliebe.zip](https://github.com/Lokimorty/Wolkenliebe/releases/download/v3/Wolkenliebe.zip).\n2. Copy the `Wolkenliebe` folder from the ZIP into `Documents/My Games/Kitten Space Agency/mods/`, replacing existing folder if you have it.\n3. Start KSA and choose **Enable**.",
   "listing": {
     "name": "Wolkenliebe",
     "authors": [
