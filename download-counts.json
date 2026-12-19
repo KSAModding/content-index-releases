@@ -3,36 +3,36 @@
   "listings": [
     {
       "id": "AccelerationAbsorbers",
-      "total": 233,
+      "total": 241,
       "hosts": {
         "github": 19,
-        "spacedock": 214
+        "spacedock": 222
       },
       "releases": [
         {
           "version": "0.2.0",
-          "total": 233,
+          "total": 241,
           "hosts": {
             "github": 19,
-            "spacedock": 214
+            "spacedock": 222
           }
         }
       ]
     },
     {
       "id": "AdvancedFlightComputer",
-      "total": 3868,
+      "total": 3898,
       "hosts": {
-        "github": 2275,
-        "spacedock": 1593
+        "github": 2298,
+        "spacedock": 1600
       },
       "releases": [
         {
           "version": "0.21.0",
-          "total": 40,
+          "total": 70,
           "hosts": {
-            "github": 33,
-            "spacedock": 7
+            "github": 56,
+            "spacedock": 14
           }
         },
         {
@@ -917,16 +917,16 @@
     },
     {
       "id": "AndoyaSpaceport",
-      "total": 264,
+      "total": 268,
       "hosts": {
-        "github": 264
+        "github": 268
       },
       "releases": [
         {
           "version": "1.1.2",
-          "total": 46,
+          "total": 50,
           "hosts": {
-            "github": 46
+            "github": 50
           }
         },
         {
@@ -968,16 +968,16 @@
     },
     {
       "id": "ArgiziontMKI",
-      "total": 28,
+      "total": 29,
       "hosts": {
-        "ksamods": 28
+        "ksamods": 29
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 28,
+          "total": 29,
           "hosts": {
-            "ksamods": 28
+            "ksamods": 29
           }
         }
       ]
@@ -1032,11 +1032,32 @@
     },
     {
       "id": "blasto",
-      "total": 54,
+      "total": 69,
       "hosts": {
-        "github": 54
+        "github": 69
       },
       "releases": [
+        {
+          "version": "1.51.0",
+          "total": 4,
+          "hosts": {
+            "github": 4
+          }
+        },
+        {
+          "version": "1.49.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "1.48.0",
+          "total": 9,
+          "hosts": {
+            "github": 9
+          }
+        },
         {
           "version": "1.46.0-beta",
           "total": 2,
@@ -1224,18 +1245,18 @@
     },
     {
       "id": "CharacterManager",
-      "total": 393,
+      "total": 398,
       "hosts": {
         "github": 50,
-        "spacedock": 343
+        "spacedock": 348
       },
       "releases": [
         {
           "version": "0.5.1",
-          "total": 157,
+          "total": 162,
           "hosts": {
             "github": 27,
-            "spacedock": 130
+            "spacedock": 135
           }
         },
         {
@@ -1282,16 +1303,16 @@
     },
     {
       "id": "CineCam",
-      "total": 160,
+      "total": 161,
       "hosts": {
-        "github": 160
+        "github": 161
       },
       "releases": [
         {
           "version": "0.5.0",
-          "total": 26,
+          "total": 27,
           "hosts": {
-            "github": 26
+            "github": 27
           }
         },
         {
@@ -1412,16 +1433,16 @@
     },
     {
       "id": "Compendium",
-      "total": 2189,
+      "total": 2201,
       "hosts": {
-        "spacedock": 2189
+        "spacedock": 2201
       },
       "releases": [
         {
           "version": "0.18.0",
-          "total": 55,
+          "total": 67,
           "hosts": {
-            "spacedock": 55
+            "spacedock": 67
           }
         },
         {
@@ -1633,16 +1654,16 @@
     },
     {
       "id": "DebrisSweep",
-      "total": 64,
+      "total": 68,
       "hosts": {
-        "github": 64
+        "github": 68
       },
       "releases": [
         {
           "version": "0.2.0",
-          "total": 47,
+          "total": 51,
           "hosts": {
-            "github": 47
+            "github": 51
           }
         },
         {
@@ -1656,18 +1677,18 @@
     },
     {
       "id": "DeltaVMap",
-      "total": 8885,
+      "total": 8897,
       "hosts": {
-        "github": 7637,
-        "spacedock": 1248
+        "github": 7644,
+        "spacedock": 1253
       },
       "releases": [
         {
           "version": "1.7.0",
-          "total": 103,
+          "total": 115,
           "hosts": {
-            "github": 68,
-            "spacedock": 35
+            "github": 75,
+            "spacedock": 40
           }
         },
         {
@@ -1985,6 +2006,36 @@
       ]
     },
     {
+      "id": "EarthStream",
+      "total": 43,
+      "hosts": {
+        "github": 43
+      },
+      "releases": [
+        {
+          "version": "0.1.2",
+          "total": 7,
+          "hosts": {
+            "github": 7
+          }
+        },
+        {
+          "version": "0.1.1",
+          "total": 29,
+          "hosts": {
+            "github": 29
+          }
+        },
+        {
+          "version": "0.1.0",
+          "total": 7,
+          "hosts": {
+            "github": 7
+          }
+        }
+      ]
+    },
+    {
       "id": "Endurance1",
       "total": 9,
       "hosts": {
@@ -2002,16 +2053,16 @@
     },
     {
       "id": "ExtendedPropellants",
-      "total": 246,
+      "total": 249,
       "hosts": {
-        "github": 246
+        "github": 249
       },
       "releases": [
         {
           "version": "1.0.2",
-          "total": 117,
+          "total": 120,
           "hosts": {
-            "github": 117
+            "github": 120
           }
         },
         {
@@ -2032,16 +2083,16 @@
     },
     {
       "id": "FastAndPurrious",
-      "total": 194,
+      "total": 195,
       "hosts": {
-        "github": 194
+        "github": 195
       },
       "releases": [
         {
           "version": "0.1.18",
-          "total": 15,
+          "total": 16,
           "hosts": {
-            "github": 15
+            "github": 16
           }
         },
         {
@@ -2167,16 +2218,16 @@
     },
     {
       "id": "fighterjettest",
-      "total": 39,
+      "total": 40,
       "hosts": {
-        "ksamods": 39
+        "ksamods": 40
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 39,
+          "total": 40,
           "hosts": {
-            "ksamods": 39
+            "ksamods": 40
           }
         }
       ]
@@ -2206,16 +2257,16 @@
     },
     {
       "id": "GEE",
-      "total": 241,
+      "total": 242,
       "hosts": {
-        "github": 241
+        "github": 242
       },
       "releases": [
         {
           "version": "0.3.0",
-          "total": 148,
+          "total": 149,
           "hosts": {
-            "github": 148
+            "github": 149
           }
         },
         {
@@ -2342,27 +2393,48 @@
     },
     {
       "id": "inf_fuel",
-      "total": 35,
+      "total": 39,
       "hosts": {
-        "github": 35
+        "github": 39
       },
       "releases": [
         {
           "version": "0.1.0",
-          "total": 35,
+          "total": 39,
           "hosts": {
-            "github": 35
+            "github": 39
           }
         }
       ]
     },
     {
       "id": "influenced",
-      "total": 27,
+      "total": 37,
       "hosts": {
-        "github": 27
+        "github": 37
       },
       "releases": [
+        {
+          "version": "1.41.0",
+          "total": 3,
+          "hosts": {
+            "github": 3
+          }
+        },
+        {
+          "version": "1.39.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "1.38.0",
+          "total": 5,
+          "hosts": {
+            "github": 5
+          }
+        },
         {
           "version": "1.36.0-beta",
           "total": 2,
@@ -2451,16 +2523,16 @@
     },
     {
       "id": "KITN",
-      "total": 111,
+      "total": 112,
       "hosts": {
-        "github": 111
+        "github": 112
       },
       "releases": [
         {
           "version": "0.1.3",
-          "total": 106,
+          "total": 107,
           "hosts": {
-            "github": 106
+            "github": 107
           }
         },
         {
@@ -2481,26 +2553,26 @@
     },
     {
       "id": "KittenCam",
-      "total": 16,
+      "total": 28,
       "hosts": {
-        "github": 16
+        "github": 28
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 16,
+          "total": 28,
           "hosts": {
-            "github": 16
+            "github": 28
           }
         }
       ]
     },
     {
       "id": "KittenEngineerRedux",
-      "total": 5671,
+      "total": 5684,
       "hosts": {
-        "github": 411,
-        "spacedock": 5260
+        "github": 417,
+        "spacedock": 5267
       },
       "releases": [
         {
@@ -2512,10 +2584,10 @@
         },
         {
           "version": "0.6.0",
-          "total": 301,
+          "total": 314,
           "hosts": {
-            "github": 128,
-            "spacedock": 173
+            "github": 134,
+            "spacedock": 180
           }
         },
         {
@@ -2627,18 +2699,18 @@
     },
     {
       "id": "KittenExtensionsContinued",
-      "total": 661,
+      "total": 666,
       "hosts": {
-        "github": 301,
-        "spacedock": 360
+        "github": 302,
+        "spacedock": 364
       },
       "releases": [
         {
           "version": "0.6.0",
-          "total": 266,
+          "total": 271,
           "hosts": {
-            "github": 102,
-            "spacedock": 164
+            "github": 103,
+            "spacedock": 168
           }
         },
         {
@@ -2677,110 +2749,117 @@
     },
     {
       "id": "KittenIce",
-      "total": 15,
+      "total": 28,
       "hosts": {
-        "github": 15
+        "github": 28
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 15,
+          "total": 28,
           "hosts": {
-            "github": 15
+            "github": 28
           }
         }
       ]
     },
     {
       "id": "KittenJeb",
-      "total": 15,
+      "total": 31,
       "hosts": {
-        "github": 15
+        "github": 31
       },
       "releases": [
         {
-          "version": "1.0.0",
-          "total": 15,
+          "version": "1.0.1",
+          "total": 3,
           "hosts": {
-            "github": 15
+            "github": 3
+          }
+        },
+        {
+          "version": "1.0.0",
+          "total": 28,
+          "hosts": {
+            "github": 28
           }
         }
       ]
     },
     {
       "id": "KittenJebParts",
-      "total": 17,
+      "total": 30,
       "hosts": {
-        "github": 17
+        "github": 30
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 17,
+          "total": 30,
           "hosts": {
-            "github": 17
+            "github": 30
           }
         }
       ]
     },
     {
       "id": "KittenPlasma",
-      "total": 15,
+      "total": 26,
       "hosts": {
-        "github": 15
+        "github": 26
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 15,
+          "total": 26,
           "hosts": {
-            "github": 15
+            "github": 26
           }
         }
       ]
     },
     {
       "id": "KittenToolCam",
-      "total": 15,
+      "total": 27,
       "hosts": {
-        "github": 15
+        "github": 27
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 15,
+          "total": 27,
           "hosts": {
-            "github": 15
+            "github": 27
           }
         }
       ]
     },
     {
       "id": "kRPC",
-      "total": 171,
+      "total": 185,
       "hosts": {
-        "github": 171
+        "github": 185
       },
       "releases": [
         {
           "version": "0.3.0",
-          "total": 75,
+          "total": 83,
           "hosts": {
-            "github": 75
+            "github": 83
           }
         },
         {
           "version": "0.2.0",
-          "total": 61,
+          "total": 65,
           "hosts": {
-            "github": 61
+            "github": 65
           }
         },
         {
           "version": "0.1.0",
-          "total": 35,
+          "total": 37,
           "hosts": {
-            "github": 35
+            "github": 37
           }
         }
       ]
@@ -2803,16 +2882,16 @@
     },
     {
       "id": "KSA_SeaDragon",
-      "total": 603,
+      "total": 607,
       "hosts": {
-        "spacedock": 603
+        "spacedock": 607
       },
       "releases": [
         {
           "version": "0.2.3",
-          "total": 212,
+          "total": 216,
           "hosts": {
-            "spacedock": 212
+            "spacedock": 216
           }
         },
         {
@@ -2847,16 +2926,16 @@
     },
     {
       "id": "KSA_XR",
-      "total": 41,
+      "total": 42,
       "hosts": {
-        "github": 41
+        "github": 42
       },
       "releases": [
         {
           "version": "0.2.2",
-          "total": 11,
+          "total": 12,
           "hosts": {
-            "github": 11
+            "github": 12
           }
         },
         {
@@ -2884,16 +2963,16 @@
     },
     {
       "id": "KsaBabel",
-      "total": 351,
+      "total": 355,
       "hosts": {
-        "github": 351
+        "github": 355
       },
       "releases": [
         {
           "version": "0.2.7",
-          "total": 16,
+          "total": 18,
           "hosts": {
-            "github": 16
+            "github": 18
           }
         },
         {
@@ -2926,16 +3005,16 @@
         },
         {
           "version": "0.2.2",
-          "total": 12,
+          "total": 13,
           "hosts": {
-            "github": 12
+            "github": 13
           }
         },
         {
           "version": "0.2.1",
-          "total": 15,
+          "total": 16,
           "hosts": {
-            "github": 15
+            "github": 16
           }
         }
       ]
@@ -3028,17 +3107,17 @@
     },
     {
       "id": "KSAero",
-      "total": 914,
+      "total": 936,
       "hosts": {
         "github": 507,
-        "spacedock": 407
+        "spacedock": 429
       },
       "releases": [
         {
           "version": "0.3.0",
-          "total": 37,
+          "total": 59,
           "hosts": {
-            "spacedock": 37
+            "spacedock": 59
           }
         },
         {
@@ -3142,18 +3221,18 @@
     },
     {
       "id": "KSAGEffects",
-      "total": 832,
+      "total": 836,
       "hosts": {
         "github": 100,
-        "spacedock": 732
+        "spacedock": 736
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 127,
+          "total": 131,
           "hosts": {
             "github": 13,
-            "spacedock": 114
+            "spacedock": 118
           }
         },
         {
@@ -3277,16 +3356,16 @@
     },
     {
       "id": "KSAMultiplayer",
-      "total": 756,
+      "total": 757,
       "hosts": {
-        "github": 756
+        "github": 757
       },
       "releases": [
         {
           "version": "0.48.0",
-          "total": 18,
+          "total": 19,
           "hosts": {
-            "github": 18
+            "github": 19
           }
         },
         {
@@ -3867,18 +3946,18 @@
     },
     {
       "id": "KSArmory",
-      "total": 7184,
+      "total": 7190,
       "hosts": {
-        "github": 4718,
-        "spacedock": 2466
+        "github": 4720,
+        "spacedock": 2470
       },
       "releases": [
         {
           "version": "0.10.6",
-          "total": 85,
+          "total": 91,
           "hosts": {
-            "github": 37,
-            "spacedock": 48
+            "github": 39,
+            "spacedock": 52
           }
         },
         {
@@ -4461,18 +4540,18 @@
     },
     {
       "id": "KSARS",
-      "total": 496,
+      "total": 499,
       "hosts": {
         "github": 91,
-        "spacedock": 405
+        "spacedock": 408
       },
       "releases": [
         {
           "version": "1.1.2",
-          "total": 102,
+          "total": 105,
           "hosts": {
             "github": 12,
-            "spacedock": 90
+            "spacedock": 93
           }
         },
         {
@@ -4548,16 +4627,23 @@
     },
     {
       "id": "KSAStarship",
-      "total": 165,
+      "total": 174,
       "hosts": {
-        "github": 165
+        "github": 174
       },
       "releases": [
         {
-          "version": "0.7.0",
-          "total": 7,
+          "version": "0.7.1-nightly.20261219",
+          "total": 2,
           "hosts": {
-            "github": 7
+            "github": 2
+          }
+        },
+        {
+          "version": "0.7.0",
+          "total": 18,
+          "hosts": {
+            "github": 18
           }
         },
         {
@@ -4599,18 +4685,18 @@
     },
     {
       "id": "KSATelemetryOverlay",
-      "total": 1074,
+      "total": 1083,
       "hosts": {
-        "github": 521,
-        "spacedock": 553
+        "github": 523,
+        "spacedock": 560
       },
       "releases": [
         {
           "version": "1.2.4",
-          "total": 200,
+          "total": 209,
           "hosts": {
-            "github": 62,
-            "spacedock": 138
+            "github": 64,
+            "spacedock": 145
           }
         },
         {
@@ -4721,18 +4807,18 @@
     },
     {
       "id": "KSP-Characters",
-      "total": 526,
+      "total": 532,
       "hosts": {
         "github": 59,
-        "spacedock": 467
+        "spacedock": 473
       },
       "releases": [
         {
           "version": "0.8.0",
-          "total": 235,
+          "total": 241,
           "hosts": {
             "github": 25,
-            "spacedock": 210
+            "spacedock": 216
           }
         },
         {
@@ -4795,17 +4881,17 @@
     },
     {
       "id": "KSP-Redux",
-      "total": 2738,
+      "total": 2745,
       "hosts": {
         "github": 118,
-        "spacedock": 2620
+        "spacedock": 2627
       },
       "releases": [
         {
           "version": "1.3.2",
-          "total": 1699,
+          "total": 1706,
           "hosts": {
-            "spacedock": 1699
+            "spacedock": 1706
           }
         },
         {
@@ -4909,16 +4995,16 @@
     },
     {
       "id": "LaunchCatapult",
-      "total": 70,
+      "total": 73,
       "hosts": {
-        "github": 70
+        "github": 73
       },
       "releases": [
         {
           "version": "0.1.2",
-          "total": 44,
+          "total": 47,
           "hosts": {
-            "github": 44
+            "github": 47
           }
         },
         {
@@ -4939,18 +5025,18 @@
     },
     {
       "id": "LonelyPlanets",
-      "total": 334,
+      "total": 336,
       "hosts": {
         "github": 38,
-        "spacedock": 296
+        "spacedock": 298
       },
       "releases": [
         {
           "version": "1.2.4",
-          "total": 159,
+          "total": 161,
           "hosts": {
             "github": 9,
-            "spacedock": 150
+            "spacedock": 152
           }
         },
         {
@@ -5011,11 +5097,32 @@
     },
     {
       "id": "magic-legs",
-      "total": 39,
+      "total": 55,
       "hosts": {
-        "github": 39
+        "github": 55
       },
       "releases": [
+        {
+          "version": "1.13.0",
+          "total": 4,
+          "hosts": {
+            "github": 4
+          }
+        },
+        {
+          "version": "1.11.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "1.10.0",
+          "total": 10,
+          "hosts": {
+            "github": 10
+          }
+        },
         {
           "version": "1.8.0-beta",
           "total": 2,
@@ -5069,18 +5176,18 @@
     },
     {
       "id": "MeasureTools",
-      "total": 1461,
+      "total": 1470,
       "hosts": {
-        "github": 475,
-        "spacedock": 986
+        "github": 478,
+        "spacedock": 992
       },
       "releases": [
         {
           "version": "1.1.23",
-          "total": 137,
+          "total": 146,
           "hosts": {
-            "github": 37,
-            "spacedock": 100
+            "github": 40,
+            "spacedock": 106
           }
         },
         {
@@ -5359,6 +5466,54 @@
     },
     {
       "id": "MLM_FULLSTACKACTIVE",
+      "total": 25,
+      "hosts": {
+        "github": 25
+      },
+      "releases": [
+        {
+          "version": "1.0.0",
+          "total": 25,
+          "hosts": {
+            "github": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLM_HLS_FULL_STACK",
+      "total": 19,
+      "hosts": {
+        "github": 19
+      },
+      "releases": [
+        {
+          "version": "1.0.0",
+          "total": 19,
+          "hosts": {
+            "github": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLM_KJ_CARGO",
+      "total": 16,
+      "hosts": {
+        "github": 16
+      },
+      "releases": [
+        {
+          "version": "1.0.0",
+          "total": 16,
+          "hosts": {
+            "github": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLM_KJ_DEPOT",
       "total": 15,
       "hosts": {
         "github": 15
@@ -5374,129 +5529,81 @@
       ]
     },
     {
-      "id": "MLM_HLS_FULL_STACK",
-      "total": 11,
-      "hosts": {
-        "github": 11
-      },
-      "releases": [
-        {
-          "version": "1.0.0",
-          "total": 11,
-          "hosts": {
-            "github": 11
-          }
-        }
-      ]
-    },
-    {
-      "id": "MLM_KJ_CARGO",
-      "total": 9,
-      "hosts": {
-        "github": 9
-      },
-      "releases": [
-        {
-          "version": "1.0.0",
-          "total": 9,
-          "hosts": {
-            "github": 9
-          }
-        }
-      ]
-    },
-    {
-      "id": "MLM_KJ_DEPOT",
-      "total": 9,
-      "hosts": {
-        "github": 9
-      },
-      "releases": [
-        {
-          "version": "1.0.0",
-          "total": 9,
-          "hosts": {
-            "github": 9
-          }
-        }
-      ]
-    },
-    {
       "id": "MLM_KJ_DEPOT_STACK",
-      "total": 9,
+      "total": 14,
       "hosts": {
-        "github": 9
+        "github": 14
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 9,
+          "total": 14,
           "hosts": {
-            "github": 9
+            "github": 14
           }
         }
       ]
     },
     {
       "id": "MLM_KJ_STARBASE_TOWER",
-      "total": 9,
+      "total": 17,
       "hosts": {
-        "github": 9
+        "github": 17
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 9,
+          "total": 17,
           "hosts": {
-            "github": 9
+            "github": 17
           }
         }
       ]
     },
     {
       "id": "MLM_STARLINK50",
-      "total": 9,
+      "total": 16,
       "hosts": {
-        "github": 9
+        "github": 16
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 9,
+          "total": 16,
           "hosts": {
-            "github": 9
+            "github": 16
           }
         }
       ]
     },
     {
       "id": "MLM_STARLINK58",
-      "total": 11,
+      "total": 20,
       "hosts": {
-        "github": 11
+        "github": 20
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 11,
+          "total": 20,
           "hosts": {
-            "github": 11
+            "github": 20
           }
         }
       ]
     },
     {
       "id": "ModernUI",
-      "total": 264,
+      "total": 272,
       "hosts": {
-        "github": 264
+        "github": 272
       },
       "releases": [
         {
           "version": "0.7.0",
-          "total": 44,
+          "total": 52,
           "hosts": {
-            "github": 44
+            "github": 52
           }
         },
         {
@@ -5559,18 +5666,18 @@
     },
     {
       "id": "ModMenu",
-      "total": 2947,
+      "total": 2957,
       "hosts": {
-        "github": 606,
-        "spacedock": 2341
+        "github": 610,
+        "spacedock": 2347
       },
       "releases": [
         {
           "version": "0.2.3",
-          "total": 717,
+          "total": 727,
           "hosts": {
-            "github": 204,
-            "spacedock": 513
+            "github": 208,
+            "spacedock": 519
           }
         },
         {
@@ -5625,17 +5732,17 @@
     },
     {
       "id": "ModMenu.ExampleMod",
-      "total": 781,
+      "total": 782,
       "hosts": {
-        "github": 44,
+        "github": 45,
         "spacedock": 737
       },
       "releases": [
         {
           "version": "1.0.1",
-          "total": 714,
+          "total": 715,
           "hosts": {
-            "github": 42,
+            "github": 43,
             "spacedock": 672
           }
         },
@@ -5651,18 +5758,18 @@
     },
     {
       "id": "MPFX",
-      "total": 1204,
+      "total": 1207,
       "hosts": {
         "github": 127,
-        "spacedock": 1077
+        "spacedock": 1080
       },
       "releases": [
         {
           "version": "0.3.8",
-          "total": 232,
+          "total": 235,
           "hosts": {
             "github": 23,
-            "spacedock": 209
+            "spacedock": 212
           }
         },
         {
@@ -5787,16 +5894,16 @@
     },
     {
       "id": "newaa",
-      "total": 111,
+      "total": 114,
       "hosts": {
-        "github": 111
+        "github": 114
       },
       "releases": [
         {
           "version": "1.4.0",
-          "total": 20,
+          "total": 23,
           "hosts": {
-            "github": 20
+            "github": 23
           }
         },
         {
@@ -5831,23 +5938,23 @@
     },
     {
       "id": "NodeLock",
-      "total": 49,
+      "total": 51,
       "hosts": {
-        "github": 49
+        "github": 51
       },
       "releases": [
         {
           "version": "0.1.4",
-          "total": 21,
+          "total": 22,
           "hosts": {
-            "github": 21
+            "github": 22
           }
         },
         {
           "version": "0.1.1",
-          "total": 15,
+          "total": 16,
           "hosts": {
-            "github": 15
+            "github": 16
           }
         },
         {
@@ -5877,16 +5984,16 @@
     },
     {
       "id": "OhMyStars",
-      "total": 635,
+      "total": 646,
       "hosts": {
-        "spacedock": 635
+        "spacedock": 646
       },
       "releases": [
         {
           "version": "1.9.0",
-          "total": 49,
+          "total": 60,
           "hosts": {
-            "spacedock": 49
+            "spacedock": 60
           }
         },
         {
@@ -5991,16 +6098,16 @@
     },
     {
       "id": "Oxidizer",
-      "total": 151,
+      "total": 153,
       "hosts": {
-        "github": 151
+        "github": 153
       },
       "releases": [
         {
           "version": "0.15.0",
-          "total": 30,
+          "total": 32,
           "hosts": {
-            "github": 30
+            "github": 32
           }
         },
         {
@@ -6140,16 +6247,16 @@
     },
     {
       "id": "Oxidizer.StarMap",
-      "total": 125,
+      "total": 126,
       "hosts": {
-        "github": 125
+        "github": 126
       },
       "releases": [
         {
           "version": "0.15.0",
-          "total": 28,
+          "total": 29,
           "hosts": {
-            "github": 28
+            "github": 29
           }
         },
         {
@@ -6289,16 +6396,16 @@
     },
     {
       "id": "PawPrints",
-      "total": 196,
+      "total": 197,
       "hosts": {
-        "github": 196
+        "github": 197
       },
       "releases": [
         {
           "version": "0.6.7",
-          "total": 35,
+          "total": 36,
           "hosts": {
-            "github": 35
+            "github": 36
           }
         },
         {
@@ -6368,23 +6475,30 @@
     },
     {
       "id": "PentARA",
-      "total": 26,
+      "total": 21,
       "hosts": {
-        "github": 26
+        "github": 21
       },
       "releases": [
         {
-          "version": "0.2.4",
-          "total": 5,
+          "version": "0.3.0",
+          "total": 3,
           "hosts": {
-            "github": 5
+            "github": 3
+          }
+        },
+        {
+          "version": "0.2.4",
+          "total": 3,
+          "hosts": {
+            "github": 3
           }
         },
         {
           "version": "0.2.3",
-          "total": 7,
+          "total": 3,
           "hosts": {
-            "github": 7
+            "github": 3
           }
         },
         {
@@ -6444,16 +6558,16 @@
     },
     {
       "id": "PrincipiaKSA",
-      "total": 146,
+      "total": 148,
       "hosts": {
-        "github": 146
+        "github": 148
       },
       "releases": [
         {
           "version": "1.3.1",
-          "total": 44,
+          "total": 46,
           "hosts": {
-            "github": 44
+            "github": 46
           }
         },
         {
@@ -6495,16 +6609,16 @@
     },
     {
       "id": "ProcAeroParts",
-      "total": 95,
+      "total": 98,
       "hosts": {
-        "github": 95
+        "github": 98
       },
       "releases": [
         {
           "version": "0.5.4",
-          "total": 49,
+          "total": 52,
           "hosts": {
-            "github": 49
+            "github": 52
           }
         },
         {
@@ -6567,11 +6681,32 @@
     },
     {
       "id": "purr2d2",
-      "total": 217,
+      "total": 227,
       "hosts": {
-        "github": 217
+        "github": 227
       },
       "releases": [
+        {
+          "version": "2.50.0",
+          "total": 3,
+          "hosts": {
+            "github": 3
+          }
+        },
+        {
+          "version": "2.48.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "2.47.0",
+          "total": 5,
+          "hosts": {
+            "github": 5
+          }
+        },
         {
           "version": "2.45.0-beta",
           "total": 2,
@@ -6933,16 +7068,16 @@
     },
     {
       "id": "PurrlineFacet",
-      "total": 319,
+      "total": 324,
       "hosts": {
-        "github": 319
+        "github": 324
       },
       "releases": [
         {
           "version": "1.2.0",
-          "total": 64,
+          "total": 69,
           "hosts": {
-            "github": 64
+            "github": 69
           }
         },
         {
@@ -6991,16 +7126,16 @@
     },
     {
       "id": "PurrlineFairings",
-      "total": 256,
+      "total": 259,
       "hosts": {
-        "github": 256
+        "github": 259
       },
       "releases": [
         {
           "version": "1.0.2",
-          "total": 138,
+          "total": 141,
           "hosts": {
-            "github": 138
+            "github": 141
           }
         },
         {
@@ -7021,16 +7156,16 @@
     },
     {
       "id": "PurrlinePrisma",
-      "total": 326,
+      "total": 330,
       "hosts": {
-        "github": 326
+        "github": 330
       },
       "releases": [
         {
           "version": "1.3.2",
-          "total": 53,
+          "total": 57,
           "hosts": {
-            "github": 53
+            "github": 57
           }
         },
         {
@@ -7086,16 +7221,16 @@
     },
     {
       "id": "PurrlineTessera",
-      "total": 267,
+      "total": 271,
       "hosts": {
-        "github": 267
+        "github": 271
       },
       "releases": [
         {
           "version": "1.1.3",
-          "total": 59,
+          "total": 63,
           "hosts": {
-            "github": 59
+            "github": 63
           }
         },
         {
@@ -7137,18 +7272,18 @@
     },
     {
       "id": "RealAtmospheres",
-      "total": 794,
+      "total": 800,
       "hosts": {
-        "github": 372,
-        "spacedock": 422
+        "github": 373,
+        "spacedock": 427
       },
       "releases": [
         {
           "version": "1.1.0",
-          "total": 482,
+          "total": 488,
           "hosts": {
-            "github": 237,
-            "spacedock": 245
+            "github": 238,
+            "spacedock": 250
           }
         },
         {
@@ -7187,18 +7322,18 @@
     },
     {
       "id": "RealStars",
-      "total": 553,
+      "total": 560,
       "hosts": {
-        "github": 189,
-        "spacedock": 364
+        "github": 191,
+        "spacedock": 369
       },
       "releases": [
         {
           "version": "1.2.0",
-          "total": 402,
+          "total": 409,
           "hosts": {
-            "github": 127,
-            "spacedock": 275
+            "github": 129,
+            "spacedock": 280
           }
         },
         {
@@ -7304,18 +7439,18 @@
     },
     {
       "id": "ShaderExtensions",
-      "total": 1591,
+      "total": 1598,
       "hosts": {
-        "github": 278,
-        "spacedock": 1313
+        "github": 279,
+        "spacedock": 1319
       },
       "releases": [
         {
           "version": "1.2.1",
-          "total": 233,
+          "total": 239,
           "hosts": {
-            "github": 35,
-            "spacedock": 198
+            "github": 36,
+            "spacedock": 203
           }
         },
         {
@@ -7440,10 +7575,10 @@
         },
         {
           "version": "0.1.3",
-          "total": 102,
+          "total": 103,
           "hosts": {
             "github": 7,
-            "spacedock": 95
+            "spacedock": 96
           }
         },
         {
@@ -7489,27 +7624,48 @@
     },
     {
       "id": "sillygoobshuttle",
-      "total": 35,
+      "total": 36,
       "hosts": {
-        "ksamods": 35
+        "ksamods": 36
       },
       "releases": [
         {
           "version": "0.9.0",
-          "total": 35,
+          "total": 36,
           "hosts": {
-            "ksamods": 35
+            "ksamods": 36
           }
         }
       ]
     },
     {
       "id": "sky-fawkes",
-      "total": 267,
+      "total": 295,
       "hosts": {
-        "github": 267
+        "github": 295
       },
       "releases": [
+        {
+          "version": "2.69.0",
+          "total": 5,
+          "hosts": {
+            "github": 5
+          }
+        },
+        {
+          "version": "2.67.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "2.66.0",
+          "total": 20,
+          "hosts": {
+            "github": 20
+          }
+        },
         {
           "version": "2.64.0-beta",
           "total": 2,
@@ -7519,9 +7675,9 @@
         },
         {
           "version": "2.63.0",
-          "total": 9,
+          "total": 10,
           "hosts": {
-            "github": 9
+            "github": 10
           }
         },
         {
@@ -7745,11 +7901,32 @@
     },
     {
       "id": "spacecat-spiff",
-      "total": 22,
+      "total": 31,
       "hosts": {
-        "github": 22
+        "github": 31
       },
       "releases": [
+        {
+          "version": "1.23.0",
+          "total": 4,
+          "hosts": {
+            "github": 4
+          }
+        },
+        {
+          "version": "1.21.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "1.20.0",
+          "total": 3,
+          "hosts": {
+            "github": 3
+          }
+        },
         {
           "version": "1.18.0-beta",
           "total": 2,
@@ -7803,32 +7980,32 @@
     },
     {
       "id": "Spaceplanev2",
-      "total": 32,
+      "total": 33,
       "hosts": {
-        "ksamods": 32
+        "ksamods": 33
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 32,
+          "total": 33,
           "hosts": {
-            "ksamods": 32
+            "ksamods": 33
           }
         }
       ]
     },
     {
       "id": "SpatialHud",
-      "total": 59,
+      "total": 62,
       "hosts": {
-        "github": 59
+        "github": 62
       },
       "releases": [
         {
           "version": "0.1.1",
-          "total": 42,
+          "total": 45,
           "hosts": {
-            "github": 42
+            "github": 45
           }
         },
         {
@@ -7842,16 +8019,16 @@
     },
     {
       "id": "StarMap",
-      "total": 6745,
+      "total": 6798,
       "hosts": {
-        "github": 6745
+        "github": 6798
       },
       "releases": [
         {
           "version": "0.5.4",
-          "total": 921,
+          "total": 974,
           "hosts": {
-            "github": 921
+            "github": 974
           }
         },
         {
@@ -8061,16 +8238,16 @@
     },
     {
       "id": "SterlingCondor",
-      "total": 107,
+      "total": 110,
       "hosts": {
-        "github": 107
+        "github": 110
       },
       "releases": [
         {
           "version": "1.0.1",
-          "total": 48,
+          "total": 51,
           "hosts": {
-            "github": 48
+            "github": 51
           }
         },
         {
@@ -8084,16 +8261,16 @@
     },
     {
       "id": "SterlingOrbital",
-      "total": 184,
+      "total": 186,
       "hosts": {
-        "github": 184
+        "github": 186
       },
       "releases": [
         {
           "version": "1.1.1",
-          "total": 54,
+          "total": 56,
           "hosts": {
-            "github": 54
+            "github": 56
           }
         },
         {
@@ -8146,11 +8323,32 @@
     },
     {
       "id": "the-dish",
-      "total": 36,
+      "total": 45,
       "hosts": {
-        "github": 36
+        "github": 45
       },
       "releases": [
+        {
+          "version": "1.25.0",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "1.23.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "1.22.0",
+          "total": 5,
+          "hosts": {
+            "github": 5
+          }
+        },
         {
           "version": "1.20.0-beta",
           "total": 2,
@@ -8255,16 +8453,16 @@
     },
     {
       "id": "TheHailMary",
-      "total": 63,
+      "total": 64,
       "hosts": {
-        "ksamods": 63
+        "ksamods": 64
       },
       "releases": [
         {
           "version": "1.3.0",
-          "total": 62,
+          "total": 63,
           "hosts": {
-            "ksamods": 62
+            "ksamods": 63
           }
         },
         {
@@ -8356,16 +8554,16 @@
     },
     {
       "id": "Transelectrica",
-      "total": 22,
+      "total": 24,
       "hosts": {
-        "github": 22
+        "github": 24
       },
       "releases": [
         {
           "version": "0.3.6",
-          "total": 7,
+          "total": 9,
           "hosts": {
-            "github": 7
+            "github": 9
           }
         },
         {
@@ -8386,11 +8584,32 @@
     },
     {
       "id": "unscience",
-      "total": 297,
+      "total": 308,
       "hosts": {
-        "github": 297
+        "github": 308
       },
       "releases": [
+        {
+          "version": "2.62.0",
+          "total": 3,
+          "hosts": {
+            "github": 3
+          }
+        },
+        {
+          "version": "2.60.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "2.59.0",
+          "total": 6,
+          "hosts": {
+            "github": 6
+          }
+        },
         {
           "version": "2.57.0-beta",
           "total": 2,
@@ -8773,11 +8992,39 @@
     },
     {
       "id": "wing-walker",
-      "total": 32,
+      "total": 42,
       "hosts": {
-        "github": 32
+        "github": 42
       },
       "releases": [
+        {
+          "version": "1.57.0",
+          "total": 3,
+          "hosts": {
+            "github": 3
+          }
+        },
+        {
+          "version": "1.55.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "1.54.0",
+          "total": 3,
+          "hosts": {
+            "github": 3
+          }
+        },
+        {
+          "version": "1.53.0",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
         {
           "version": "1.51.0-beta",
           "total": 2,
@@ -8894,11 +9141,32 @@
     },
     {
       "id": "wobbly-windows",
-      "total": 91,
+      "total": 98,
       "hosts": {
-        "github": 91
+        "github": 98
       },
       "releases": [
+        {
+          "version": "2.44.0",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "2.42.0-beta",
+          "total": 2,
+          "hosts": {
+            "github": 2
+          }
+        },
+        {
+          "version": "2.41.0",
+          "total": 3,
+          "hosts": {
+            "github": 3
+          }
+        },
         {
           "version": "2.39.0-beta",
           "total": 2,
@@ -9071,16 +9339,23 @@
     },
     {
       "id": "Wolkenliebe",
-      "total": 21,
+      "total": 36,
       "hosts": {
-        "github": 21
+        "github": 36
       },
       "releases": [
         {
-          "version": "2.0.0",
-          "total": 5,
+          "version": "3.0.0",
+          "total": 7,
           "hosts": {
-            "github": 5
+            "github": 7
+          }
+        },
+        {
+          "version": "2.0.0",
+          "total": 13,
+          "hosts": {
+            "github": 13
           }
         },
         {
