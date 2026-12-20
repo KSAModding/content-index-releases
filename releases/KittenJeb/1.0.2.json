@@ -1,0 +1,78 @@
+{
+  "spec_version": 1,
+  "id": "KittenJeb",
+  "type": "mod",
+  "version": "1.0.2",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-20T18:49:01Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenJeb-1.0.2/KittenJeb.zip",
+    "sha256": "B28DB30675908004F964429970A9AEF306B273BE987A15CC629A89C422A1F6F8",
+    "size": 13333625,
+    "content_type": "application/zip"
+  },
+  "install_size": 62502667,
+  "install": {
+    "root": "KittenJeb",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "KittenJebParts",
+      "kind": "required",
+      "min": "1.0.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenCam",
+      "kind": "recommends",
+      "min": "1.0.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenToolCam",
+      "kind": "recommends",
+      "min": "1.0.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenIce",
+      "kind": "recommends",
+      "min": "1.0.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenPlasma",
+      "kind": "recommends",
+      "min": "1.0.0",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenJeb-1.0.2",
+  "changelog_text": "Part of Making Life Multiplanetary (MLM) 1.0.2 - the full pack is in release v1.0.2.\n\nFix: KSA crashed at start-up with \"More launch sites than allocated for. Max allowed: 6\" when Ground Clutter (vegetation) is on in the graphics settings. KSA counted the mod's ground stations as launch sites; now only real launch pads are counted.",
+  "listing": {
+    "name": "KittenJeb",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
