@@ -334,6 +334,11 @@
       "in_sitemap": true
     },
     {
+      "id": "ooo-launch-complex",
+      "thread": 2370,
+      "in_sitemap": false
+    },
+    {
       "id": "ooo-rovers",
       "thread": 2368,
       "in_sitemap": false
