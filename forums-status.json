@@ -334,6 +334,11 @@
       "in_sitemap": true
     },
     {
+      "id": "ooo-rovers",
+      "thread": 2368,
+      "in_sitemap": false
+    },
+    {
       "id": "ooo-rovers-core",
       "thread": 2368,
       "in_sitemap": false
