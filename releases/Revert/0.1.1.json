@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "Revert",
+  "type": "mod",
+  "version": "0.1.1",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-21T10:26:25Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/Onyxms/KSA-Revert/releases/download/v0.1.1/Revert-0.1.1.zip",
+    "sha256": "411A4B940B8F9E8F83A5BDF32D9A3A4A270E2DDAA336454BEA17F6C00291331C",
+    "size": 6721,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 12900,
+  "install": {
+    "root": "Revert",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Onyxms/KSA-Revert/releases/tag/v0.1.1",
+  "changelog_text": "**Download `Revert-0.1.1.zip` below**, not \"Source code\". Needs KSA 2026.12.7 or later and StarMap.\n\nA small update that makes Revert to VAB work like it does in KSP.\n\n### Changed\n- **Revert to VAB opens the normal vehicle editor.** Before, it opened the editor right where your rocket stood on the pad, so the pad and the horizon showed up at an angle. Now your rocket comes off the pad and you get the usual level editor with it loaded, under the same name.\n- **Press Launch Vehicle in the editor to fly it again.** That counts as a new launch, so you can revert to it again.\n- **Your crew stay in their seats** when you relaunch from the editor.\n- **Leaving the editor without launching** leaves the pad empty. Revert to Launch still brings your rocket back.\n\n### Updating\nUpdate in Borea, or replace your `Revert` folder with the one in the zip.\n\nThe full list is in [CHANGELOG.md](https://github.com/Onyxms/KSA-Revert/blob/main/CHANGELOG.md).",
+  "listing": {
+    "name": "Revert",
+    "authors": [
+      "Onyx"
+    ],
+    "abstract": "Adds Revert to Launch and Revert to VAB to the pause menu, like in Kerbal Space Program.",
+    "description": "# Revert\n\nMade a mistake on the way up? Go back and try again.\n\n![The pause menu with the two revert buttons](ksa-image:1-pause-menu)\n\n- **Revert to Launch** puts your rocket back on the pad as it was at launch. Everything since then is undone.\n- **Revert to VAB** does the same, then opens the vehicle editor on the rocket. Change it, leave the editor, and it stands on the pad ready to fly again.\n\n![Revert to VAB asks before it does anything](ksa-image:2-revert-to-vab)\n![The vehicle editor, opened on the reverted rocket](ksa-image:3-vehicle-editor)\n![Back on the pad, ready to fly again](ksa-image:4-back-on-pad)\n\nBoth ask before they do anything, and work for rockets launched from the launch window or the editor. They are greyed out until your first launch since starting the game, and after you load another save.\n\nRight after each launch the mod saves the game as **revert-launch**, which you will see in your save list. Each launch writes over it.\n\n## Requirements\n\n- **StarMap** (the KSA code mod loader)\n\n## Links\n\n- [Source and changelog](https://github.com/Onyxms/KSA-Revert)\n- [Bug reports and ideas](https://github.com/Onyxms/KSA-Revert/issues)\n\nReleased under the MIT license.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-revert.2363/",
+      "repository": "https://github.com/Onyxms/KSA-Revert",
+      "bugtracker": "https://github.com/Onyxms/KSA-Revert/issues"
+    }
+  }
+}
