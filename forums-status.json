@@ -334,6 +334,11 @@
       "in_sitemap": true
     },
     {
+      "id": "ooo-rovers-core",
+      "thread": 2368,
+      "in_sitemap": false
+    },
+    {
       "id": "Oxidizer",
       "thread": 1559,
       "in_sitemap": true
