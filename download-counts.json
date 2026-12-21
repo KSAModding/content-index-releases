@@ -7645,16 +7645,16 @@
     },
     {
       "id": "sillygoobshuttle",
-      "total": 36,
+      "total": 37,
       "hosts": {
-        "ksamods": 36
+        "ksamods": 37
       },
       "releases": [
         {
           "version": "0.9.0",
-          "total": 36,
+          "total": 37,
           "hosts": {
-            "ksamods": 36
+            "ksamods": 37
           }
         }
       ]
