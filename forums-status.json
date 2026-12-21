@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-20T21:52:31Z",
-  "counted_at": "2026-12-20T21:52:31Z",
+  "checked_at": "2026-12-21T21:33:11Z",
+  "counted_at": "2026-12-21T21:33:11Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -66,7 +66,7 @@
     {
       "id": "EarthStream",
       "thread": 2291,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "ExtendedPropellants",
@@ -106,7 +106,7 @@
     {
       "id": "KittenCam",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KittenEngineerRedux",
@@ -121,27 +121,27 @@
     {
       "id": "KittenIce",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KittenJeb",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KittenJebParts",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KittenPlasma",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KittenToolCam",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "kRPC",
@@ -251,7 +251,7 @@
     {
       "id": "making-life-multiplanetary",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MeasureTools",
@@ -261,42 +261,42 @@
     {
       "id": "MLM_FULLSTACKACTIVE",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MLM_HLS_FULL_STACK",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MLM_KJ_CARGO",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MLM_KJ_DEPOT",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MLM_KJ_DEPOT_STACK",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MLM_KJ_STARBASE_TOWER",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MLM_STARLINK50",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MLM_STARLINK58",
       "thread": 2275,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "ModernUI",
@@ -491,7 +491,7 @@
     {
       "id": "Wolkenliebe",
       "thread": 2279,
-      "in_sitemap": false
+      "in_sitemap": true
     }
   ]
 }
