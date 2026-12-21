@@ -1,0 +1,49 @@
+{
+  "spec_version": 1,
+  "id": "wobbly-windows",
+  "type": "mod",
+  "version": "2.45.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-21T16:55:39Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/wobbly-windows-2.45.0/wobbly-windows-2.45.0.zip",
+    "sha256": "CB297E793F24E01D12200173271BA7F208E703BF476D93EA43D326394C58097C",
+    "size": 33834,
+    "content_type": "application/zip"
+  },
+  "install_size": 68911,
+  "install": {
+    "root": "wobbly-windows",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/wobbly-windows-2.45.0",
+  "changelog_text": "Changes since [`wobbly-windows-2.44.0`](https://github.com/meow-sci/many-mods/compare/wobbly-windows-2.44.0...wobbly-windows-2.45.0).\n\nNo user-facing changes; rebuilt from the current sources.\n\n**Updating:** back up any settings files in your existing `wobbly-windows/` mod folder, delete that old folder, extract the new `wobbly-windows/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Wobbly Windows",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A mod that makes the game's windows wobble",
+    "description": "wobbly wobble wobble\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)",
+    "license": "MIT",
+    "tags": [
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/wobbly-windows.1566/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/wobbly-windows",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/wobbly-windows",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
