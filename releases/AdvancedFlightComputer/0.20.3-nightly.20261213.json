@@ -6,8 +6,8 @@
   "version_scheme": "semver",
   "release_status": "dev",
   "release_date": "2026-12-13T18:14:11Z",
-  "game_min": "2026.11.25.5949",
-  "game_min_revision": 5949,
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
   "download": {
     "url": "https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/releases/download/v0.20.3-nightly.20261213/AdvancedFlightComputer-0.20.3-nightly.20261213.zip",
     "sha256": "6574BDC3DA6E9A14F9BBAB4B1C5153DE47F8567DEA9AF6414084884ED72513E8",
