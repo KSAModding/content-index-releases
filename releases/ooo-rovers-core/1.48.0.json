@@ -1,0 +1,51 @@
+{
+  "spec_version": 1,
+  "id": "ooo-rovers-core",
+  "type": "mod",
+  "version": "1.48.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-22T15:01:30Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/ooo-rovers-core-1.48.0/ooo-rovers-core-1.48.0.zip",
+    "sha256": "DAAFE83638A506346E414BD347D05640BEAFB625D5A18AB6EF1F186D01E58BC7",
+    "size": 668882,
+    "content_type": "application/zip"
+  },
+  "install_size": 1306725,
+  "install": {
+    "root": "ooo-rovers-core",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/ooo-rovers-core-1.48.0",
+  "changelog_text": "Changes since [`ooo-rovers-core-1.45.0`](https://github.com/meow-sci/many-mods/compare/ooo-rovers-core-1.45.0...ooo-rovers-core-1.48.0).\n\n### Features\n\n- **ooo-rovers:** give the Baja trucks straight sides that take the game's panels (9bbf3bb)\n\n**Updating:** back up any settings files in your existing `ooo-rovers-core/` mod folder, delete that old folder, extract the new `ooo-rovers-core/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Out of Options Rovers (Core)",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A required rover physics dependency for Out of Alignment Rovers",
+    "description": "# DO NOT INSTALL DIRECTLY\n\n**THIS IS NOT THE MOD YOU WANT!**\n\nThis mod provides rover physics and part templates only. Install **Out of Alignment Rovers** instead. Borea installs this core automatically as a dependency.",
+    "license": "MIT",
+    "tags": [
+      "rovers",
+      "gameplay",
+      "kittens"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/out-of-alignment-rovers.2368/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers-core",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers-core",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
