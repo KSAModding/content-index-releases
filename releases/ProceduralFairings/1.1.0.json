@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "ProceduralFairings",
+  "type": "mod",
+  "version": "1.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-22T14:20:25Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/ardenarrison/KSA-Farings/releases/download/v1.1.0/ProceduralFairings-1.1.0.zip",
+    "sha256": "3A8EAEB2FAAC82004351DE3A931B330E4789086A369936170BAAD8C624A0E25F",
+    "size": 70172,
+    "content_type": "application/zip"
+  },
+  "install_size": 397166,
+  "install": {
+    "root": "ProceduralFairings",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/ardenarrison/KSA-Farings/releases/tag/v1.1.0",
+  "changelog_text": "KSP-style procedural fairings for Kitten Space Agency.\n\n## New in 1.1.0\n- **3 m fairing base**, `ProceduralFairings_Base3W`, under Structural and Cargo. KSA has no stock 3 m petal base, so it uses the stock 2 m base model scaled 1.5×, with connectors, collider and mass sized for 3 m. (#1)\n\n## Features\n- **Build fairings with the mouse.** Place a fairing base, then move the mouse up/down and away from the center to shape the next section, and click to add it. Move close to the center line to close the nose and finish. Backspace undoes a section; Enter/Esc stops with an open top.\n- **Fairing window** (right-click the base): drag profile points, type exact heights and radii, or generate a shape (ogive, elliptical, cone, power 1/2 or open nose, with an optional bulbous flare).\n- 2, 3, 4, 6, 8 or 12 petals, adjustable skin density (sets the mass), and a cutaway view for the editor.\n- Mass and aerodynamics follow the shape, so the fairing shields its payload until it is jettisoned.\n- Jettison by sequence (stage) number, automatically above a set altitude, or from the in-flight **Fairings** window.\n- Shape and settings are saved with vehicles and game saves, and editor undo/redo works.\n- Three bases: `ProceduralFairings_Base1W` (1 m), `ProceduralFairings_Base2W` (2 m) and `ProceduralFairings_Base3W` (3 m), under Structural and Cargo. All work with the scale tool.\n\n## Install\nRequires the [StarMap](https://github.com/StarMapLoader/StarMap) mod loader.\n1. Unzip `ProceduralFairings-1.1.0.zip` into `Documents\\My Games\\Kitten Space Agency\\mods\\`, so you get `mods\\ProceduralFairings\\`.\n2. Add this to `Documents\\My Games\\Kitten Space Agency\\manifest.toml`:\n   ```toml\n   [[mods]]\n   id = \"ProceduralFairings\"\n   enabled = true\n   ```\n3. Launch the game through StarMap.\n\nOr clone the repo and run `install.ps1`, which builds and does both steps.\n\nBuilt against KSA v2026.12.7.6067 and StarMap 0.5.4.\n\n## Known limitations\n- Jettisoned petals are an animation (they swing open and drift away for 6 s), not physical debris.\n- The fairing shell has no collision, so parts can't rest on it.\n- The staging list shows the fairing as \"--\"; set its stage in the fairing window.\n- A game update may break a hook. Each hook fails on its own and logs a line starting `[ProceduralFairings]`.\n\n## License\nLicensed under the [Apache License 2.0](https://github.com/ardenarrison/KSA-Farings/blob/master/LICENSE). Copyright 2026 Arden Arrison. The zip includes `LICENSE` and `NOTICE`.",
+  "listing": {
+    "name": "Procedural Fairings",
+    "authors": [
+      "Arden Arrison"
+    ],
+    "abstract": "KSP-style procedural fairings: place a fairing base, then build the shell with the mouse in the vehicle editor.",
+    "description": "Procedural Fairings adds KSP-style fairings that you shape yourself in the vehicle editor.\n\n## Building a fairing\n\n1. In the vehicle editor, open **Structural** or **Cargo** and place **ProceduralFairings_Base1W** (1 m) or **ProceduralFairings_Base2W** (2 m) on your vehicle. The scale tool works too, because the fairing scales with its base.\n2. Building starts as soon as the base is placed. Move the mouse up and down to set the height of the next section, and toward or away from the center line to set its width. A live preview follows the mouse.\n3. Click to add that section. Widths close to the previous section or to the base snap to it, so straight walls are easy.\n4. Move the mouse close to the center line and the outline turns orange. That click closes the nose and finishes the fairing.\n\n**Backspace** removes the last section, and **Enter** or **Esc** stops with an open top. The whole build is one undo step.\n\n## The fairing window\n\nRight-click a fairing base to open its window. There you can:\n\n- Rebuild the shell with the mouse, or remove it.\n- Drag the profile points, or type exact heights and radii.\n- Generate a shape from a body radius and length, an optional bulbous flare, and a nose (tangent ogive, elliptical, cone, power 1/2 or open).\n- Pick 2, 3, 4, 6, 8 or 12 petals and the skin density, which sets the mass.\n- Set the sequence (stage) that jettisons the fairing, or an altitude to jettison it automatically.\n- Turn on a cutaway view so you can see the payload in the editor.\n\nThe fairing's mass and aerodynamics follow its shape, so it shields the payload until it is jettisoned. In flight, a **Fairings** window has a **Jettison** button for each fairing. Shapes and settings are saved with vehicles and game saves.\n\n## Installation\n\n**With Borea:** install Procedural Fairings from the mod list.\n\n**Manually:**\n\n1. Install [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.4 or later and start the game with `StarMap.exe`.\n2. Download `ProceduralFairings-<version>.zip` from the [releases](https://github.com/ardenarrison/KSA-Farings/releases/latest).\n3. Extract it into `Documents/My Games/Kitten Space Agency/mods/`, giving `mods/ProceduralFairings/`, and enable the mod when the game asks.\n\n## Known limitations\n\n- Jettisoned petals swing open and drift away for a few seconds, then disappear. They are not physical debris.\n- The fairing shell has no collision, so parts cannot rest on it.\n- The staging list shows the fairing as \"--\". Set its stage in the fairing window.\n\nReport problems on the [issue tracker](https://github.com/ardenarrison/KSA-Farings/issues).\n",
+    "license": "Apache-2.0",
+    "tags": [
+      "parts"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/procedural-fairings.2382/",
+      "repository": "https://github.com/ardenarrison/KSA-Farings",
+      "spacedock": "https://spacedock.info/mod/5010/Procedural%20Fairings",
+      "bugtracker": "https://github.com/ardenarrison/KSA-Farings/issues"
+    }
+  }
+}
