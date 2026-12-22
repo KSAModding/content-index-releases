@@ -6,8 +6,8 @@
   "version_scheme": "semver",
   "release_status": "stable",
   "release_date": "2026-11-22T11:01:51Z",
-  "game_min": "2026.11.16.5901",
-  "game_min_revision": 5901,
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
   "download": {
     "url": "https://github.com/krpc/krpc/releases/download/ksa-v0.3.0/krpc-ksa-0.3.0.zip",
     "sha256": "66AEE79B0B97E0447C2272A0877FEFF1649CB416E5A4C59CAC4F53EAAE1E3628",
