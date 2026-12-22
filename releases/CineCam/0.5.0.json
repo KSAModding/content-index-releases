@@ -6,8 +6,8 @@
   "version_scheme": "semver",
   "release_status": "stable",
   "release_date": "2026-12-11T22:20:17Z",
-  "game_min": "2026.11.16.5901",
-  "game_min_revision": 5901,
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
   "download": {
     "url": "https://github.com/Maximilian-Nesslauer/KSA-CineCam/releases/download/v0.5.0/CineCam-0.5.0.zip",
     "sha256": "36A3B9778A657ED202415F0A6F172C742104A4F17F5448AE4F04D303869A24ED",
