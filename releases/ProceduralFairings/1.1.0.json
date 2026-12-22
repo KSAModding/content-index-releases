@@ -12,7 +12,10 @@
     "url": "https://github.com/ardenarrison/KSA-Farings/releases/download/v1.1.0/ProceduralFairings-1.1.0.zip",
     "sha256": "3A8EAEB2FAAC82004351DE3A931B330E4789086A369936170BAAD8C624A0E25F",
     "size": 70172,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://spacedock.info/mod/5010/Procedural%20Fairings/download/1.1"
+    ]
   },
   "install_size": 397166,
   "install": {
