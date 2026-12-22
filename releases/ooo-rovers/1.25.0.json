@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "ooo-rovers",
+  "type": "mod",
+  "version": "1.25.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-22T04:12:29Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/ooo-rovers-ooa-1.25.0/ooo-rovers-1.25.0.zip",
+    "sha256": "D8E9D8AC84D45B5FB53B9D85C6A1C9221AFF59DA996F58C44497617968128A80",
+    "size": 38275671,
+    "content_type": "application/zip"
+  },
+  "install_size": 48452924,
+  "install": {
+    "root": "ooo-rovers",
+    "derived": true
+  },
+  "dependencies": [
+    {
+      "id": "ooo-rovers-core",
+      "kind": "required",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/ooo-rovers-ooa-1.25.0",
+  "changelog_text": "Changes since [`ooo-rovers-ooa-1.22.0`](https://github.com/meow-sci/many-mods/compare/ooo-rovers-ooa-1.22.0...ooo-rovers-ooa-1.25.0).\n\n### Features\n\n- **ooo-rovers-core:** add per-wheel steering rate limits (42cc154)\n\n**Updating:** back up any settings files in your existing `ooo-rovers/` mod folder, delete that old folder, extract the new `ooo-rovers/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Out of Alignment Rovers",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A mod for building and driving rovers in Kitten Space Agency",
+    "description": "Build and drive rovers on stock worlds, with simulated wheels, soil, suspension and motors.\n\nChoose from seven ready-made rover designs or build your own using wheels, hub motors, suspension, batteries, cores, chassis, open seats, a camera mast and reusable cart running gear.\n\n- Resize wheels, motors and suspensions independently in the editor; their physical dimensions, mass and physics follow the chosen scale\n- Drive with W and S, steer with A and D, crab with Q and E, turn in place with J and L, change ride height with I and K, and brake with X or the rover gauge\n- Wheels sink and slip in soft soil and climb boulders; a rover that loses wheels drives on with the rest\n- Moving wheels leave soil tire tracks saved with the game, with an adjustable global budget of 0-8,192 marks\n- Enable experimental wheel dust in Visual effects to see slipping tires kick up grit and fine dust. Adjust the amount or turn off fine dust to reduce the rendering cost\n- Set each motor's top speed and how fast it speeds up; settings are kept in designs and saves\n- Tune each motor's stall torque and no-load RPM up to 5x and 3x its rated values, or reset to the rated defaults; wheel torque caps stay independent\n- See signed wheel push and gravity on the driving gauge. TELEM adds per-wheel torque, contact count, stall warnings and a SETTINGS panel for each wheel\n- Toggle rover power, traction, steering and downhill hold from the driving HUD. Illuminated indicators show when the aids intervene, and the spin arrows are direct J/L control shortcuts\n- Open the rover controls and status guide from the driving gauge's (i) button, with a shortcut to Rover settings\n- Use the camera button beside RESET to watch individual wheels and suspension in movable camera windows while driving\n- Set each wheel to drive, freespin or locked, choose which wheels steer, and switch between sticky speed and car-style coasting\n- Open the rover console (Mods > Out of Alignment Rovers) with sections for Build, Drive, Motors, Status, World, Physics tuning and Misc. Pick a ready-made design or start a guided scratch build in the stock editor\n- Other mods can add their own rover parts and ready-made craft through ordinary KSA asset XML, with no code needed\n- Time compression always works at the speed you choose\n\nBoulders are only solid with the game's experimental Enable Collisions setting; the rover window can turn it on.\n\nRequires Out of Options Rovers (Core) and StarMap 0.5.4 or later. Borea installs the required dependency automatically. Visit One Way Works Spaceport for its carts and Jazzy Rover Proving Grounds. Out of Power Systems adds optional native lights.\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)\n\n![screen7](ksa-image:screen7)\n\n![screen8](ksa-image:screen8)",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "rovers",
+      "kittens"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/out-of-alignment-rovers.2368/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
