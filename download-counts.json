@@ -1188,16 +1188,16 @@
     },
     {
       "id": "BlipA",
-      "total": 21,
+      "total": 22,
       "hosts": {
-        "ksamods": 21
+        "ksamods": 22
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 21,
+          "total": 22,
           "hosts": {
-            "ksamods": 21
+            "ksamods": 22
           }
         }
       ]
@@ -2377,16 +2377,16 @@
     },
     {
       "id": "hangglider",
-      "total": 25,
+      "total": 26,
       "hosts": {
-        "ksamods": 25
+        "ksamods": 26
       },
       "releases": [
         {
           "version": "1.1.0",
-          "total": 11,
+          "total": 12,
           "hosts": {
-            "ksamods": 11
+            "ksamods": 12
           }
         },
         {
@@ -7723,16 +7723,16 @@
     },
     {
       "id": "Ringwingshuttle",
-      "total": 22,
+      "total": 23,
       "hosts": {
-        "ksamods": 22
+        "ksamods": 23
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 22,
+          "total": 23,
           "hosts": {
-            "ksamods": 22
+            "ksamods": 23
           }
         }
       ]
@@ -8310,16 +8310,16 @@
     },
     {
       "id": "Spaceplanev2",
-      "total": 34,
+      "total": 35,
       "hosts": {
-        "ksamods": 34
+        "ksamods": 35
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 34,
+          "total": 35,
           "hosts": {
-            "ksamods": 34
+            "ksamods": 35
           }
         }
       ]
@@ -8875,16 +8875,16 @@
     },
     {
       "id": "TinyGMKVII",
-      "total": 2,
+      "total": 3,
       "hosts": {
-        "ksamods": 2
+        "ksamods": 3
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 2,
+          "total": 3,
           "hosts": {
-            "ksamods": 2
+            "ksamods": 3
           }
         }
       ]
