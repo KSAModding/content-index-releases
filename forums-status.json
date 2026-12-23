@@ -49,6 +49,11 @@
       "in_sitemap": true
     },
     {
+      "id": "CustomFC",
+      "thread": 2408,
+      "in_sitemap": false
+    },
+    {
       "id": "DarkSky",
       "thread": 1887,
       "in_sitemap": true
