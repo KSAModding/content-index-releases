@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-22T21:23:00Z",
-  "counted_at": "2026-12-22T21:23:00Z",
+  "checked_at": "2026-12-23T21:22:44Z",
+  "counted_at": "2026-12-23T21:22:44Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -51,7 +51,7 @@
     {
       "id": "CustomFC",
       "thread": 2408,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "DarkSky",
@@ -266,7 +266,7 @@
     {
       "id": "MinecraftKSA",
       "thread": 2383,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "MLM_FULLSTACKACTIVE",
@@ -346,17 +346,17 @@
     {
       "id": "ooo-launch-complex",
       "thread": 2370,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "ooo-rovers",
       "thread": 2368,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "ooo-rovers-core",
       "thread": 2368,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "Oxidizer",
@@ -391,7 +391,7 @@
     {
       "id": "ProceduralFairings",
       "thread": 2382,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "purr2d2",
@@ -436,7 +436,7 @@
     {
       "id": "Revert",
       "thread": 2363,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "rhai_studio",
