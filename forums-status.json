@@ -154,6 +154,11 @@
       "in_sitemap": true
     },
     {
+      "id": "KSA-Reprogrammed",
+      "thread": 2424,
+      "in_sitemap": false
+    },
+    {
       "id": "KSA-Simplified-Chinese-Localization",
       "thread": 1599,
       "in_sitemap": true
