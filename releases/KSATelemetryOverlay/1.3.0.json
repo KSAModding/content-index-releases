@@ -29,7 +29,7 @@
   },
   "dependencies": [],
   "changelog": "https://github.com/elevatorctln/KSA-Public-Telemetry/releases/tag/1.3.0",
-  "changelog_text": "**Major Visuals Rework**\n\nSignificant changes:\nAll visual elements have been reworked to much better match the real thing. Font has been swapped as well.\nThe timeline now goes from flat to curved based on altitude.\nFixed the flight recorded being broken on the last few KSA builds.\nMod settings window has been redone to match KSA's imgui styling and rules.\nTons of bug fixes and optimizations.",
+  "changelog_text": "**1.3.0 Major Visuals Rework**\n\nSignificant changes:\n-All visual elements have been reworked to much better match the real thing. Font has been swapped as well.\n-The timeline now goes from flat to curved based on altitude.\n-Changed engine diagram for single engine stages, it now displays a small dot with a soft glow around it when ignited.\n-Fixed the flight recorder being broken on the last few KSA builds.\n-Mod settings window has been redone to match KSA's imgui styling and rules.\n-Tons of bug fixes and optimizations, several smaller changes.",
   "listing": {
     "name": "Webcast Telemetry Overlay",
     "authors": [
