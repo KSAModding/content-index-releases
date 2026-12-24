@@ -5139,16 +5139,16 @@
     },
     {
       "id": "LunarLander",
-      "total": 74,
+      "total": 75,
       "hosts": {
-        "ksamods": 74
+        "ksamods": 75
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 74,
+          "total": 75,
           "hosts": {
-            "ksamods": 74
+            "ksamods": 75
           }
         }
       ]
@@ -8510,16 +8510,16 @@
     },
     {
       "id": "Spaceplanev2",
-      "total": 35,
+      "total": 36,
       "hosts": {
-        "ksamods": 35
+        "ksamods": 36
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 35,
+          "total": 36,
           "hosts": {
-            "ksamods": 35
+            "ksamods": 36
           }
         }
       ]
