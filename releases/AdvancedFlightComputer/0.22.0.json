@@ -12,7 +12,10 @@
     "url": "https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/releases/download/v0.22.0/AdvancedFlightComputer-0.22.0.zip",
     "sha256": "F2AD2B5207A90D373B61957DA15908D6582D6FF7E4834C254B75A0441F068E97",
     "size": 2953670,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "mirrors": [
+      "https://spacedock.info/mod/4253/AdvancedFlightComputer/download/0.22.0"
+    ]
   },
   "install_size": 7124818,
   "install": {
