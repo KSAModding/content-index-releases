@@ -1,0 +1,51 @@
+{
+  "spec_version": 1,
+  "id": "ooo-rovers-core",
+  "type": "mod",
+  "version": "1.52.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2026-12-24T13:14:22Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/ooo-rovers-core-1.52.0-beta/ooo-rovers-core-1.52.0-beta.zip",
+    "sha256": "45658828148135520A5092A87A2495DB881427E790BD0CD988A731641A7B2CC2",
+    "size": 671371,
+    "content_type": "application/zip"
+  },
+  "install_size": 1313908,
+  "install": {
+    "root": "ooo-rovers-core",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/ooo-rovers-core-1.52.0-beta",
+  "changelog_text": "Changes since [`ooo-rovers-core-1.51.0`](https://github.com/meow-sci/many-mods/compare/ooo-rovers-core-1.51.0...ooo-rovers-core-1.52.0-beta).\n\n### Features\n\n- rovers drive on the floor of a spinning space station (84e425a)\n\n### Fixes\n\n- the driving HUD never shows orbital speed for a rover thrown off a station floor (5ad84fb)\n\n**Updating:** back up any settings files in your existing `ooo-rovers-core/` mod folder, delete that old folder, extract the new `ooo-rovers-core/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Out of Options Rovers (Core)",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A required rover physics dependency for Out of Alignment Rovers",
+    "description": "# DO NOT INSTALL DIRECTLY\n\n**THIS IS NOT THE MOD YOU WANT!**\n\nThis mod provides rover physics and part templates only. Install **Out of Alignment Rovers** instead. Borea installs this core automatically as a dependency.",
+    "license": "MIT",
+    "tags": [
+      "rovers",
+      "gameplay",
+      "kittens"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/out-of-alignment-rovers.2368/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers-core",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers-core",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
