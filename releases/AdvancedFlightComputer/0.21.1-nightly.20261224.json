@@ -1,0 +1,56 @@
+{
+  "spec_version": 1,
+  "id": "AdvancedFlightComputer",
+  "type": "mod",
+  "version": "0.21.1-nightly.20261224",
+  "version_scheme": "semver",
+  "release_status": "dev",
+  "release_date": "2026-12-24T21:55:11Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/releases/download/v0.21.1-nightly.20261224/AdvancedFlightComputer-0.21.1-nightly.20261224.zip",
+    "sha256": "C7BCB2CB5867F5E3A9020DDA11DFDF300E235A1A5CF15CFA4F94AE0662315A6C",
+    "size": 2951791,
+    "content_type": "application/zip"
+  },
+  "install_size": 7119186,
+  "install": {
+    "root": "AdvancedFlightComputer",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "KSAero",
+      "kind": "recommends",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/releases/tag/v0.21.1-nightly.20261224",
+  "changelog_text": "Nightly build of `main` at 84d9ba857c88c8c648be7b566d42e9b8736a861a, for testing. It has not been flown as a release, so it can break things that the latest stable release does not.\n\nBorea offers nightlies only on its `dev` channel, and SpaceDock never gets them.\n\n## What's Changed\n* Port to KSA 2026.12.16.6121 by @Maximilian-Nesslauer in https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/pull/371\n\n\n**Full Changelog**: https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/compare/v0.20.3-nightly.20261217...v0.21.1-nightly.20261224\n\n## Compatibility\nValidated against KSA build version **2026.12.16.6121**.\n\n## Installation\nExtract into `Documents\\My Games\\Kitten Space Agency\\mods\\`, so that the files end up in `mods\\AdvancedFlightComputer\\`.\nRequires [StarMap](https://github.com/StarMapLoader/StarMap).\n\nYou can also download and install it with the mod manager **Borea**: https://ksamodding.github.io/Borea/\n\n## Downloads\n\n| File | SHA-256 |\n| --- | --- |\n| AdvancedFlightComputer-0.21.1-nightly.20261224.zip | `c7bcb2cb5867f5e3a9020dda11dfdf300e235a1a5cf15cfa4f94ae0662315a6c` |\n\n## Provenance\nThe zip was built by the nightly workflow of this repository. A promoted stable release carries the same bytes as the nightly it was promoted from, so the same attestation covers it. To check a download:\n\n```\ngh attestation verify <file> --repo Maximilian-Nesslauer/KSA-AdvancedFlightComputer \\\n  --signer-workflow Maximilian-Nesslauer/KSA-AdvancedFlightComputer/.github/workflows/nightly.yml\n```",
+  "listing": {
+    "name": "Advanced Flight Computer",
+    "authors": [
+      "Maxi",
+      "cairn5"
+    ],
+    "abstract": "Maneuver planning, burn execution and closed-loop guidance for Kitten Space Agency.",
+    "description": "Advanced Flight Computer (AFC) plans your maneuvers, flies your burns, stages your rocket and guides it through ascent, booster return, entry and powered landing. Everything is in one window, the AFC console.\n\nThis mod is written against the [StarMap loader](https://github.com/StarMapLoader/StarMap). The [User Guide](https://maximilian-nesslauer.github.io/KSA-AdvancedFlightComputer/user-guide/) explains every page and setting.\n\n## The AFC console\n\nPress F4 or use the AFC menu in the top bar to open the console. Its tabs follow the order of a mission, with LAUNCH, MANEUVER, TRANSFER, BURNS and LAND first, and STAGING and TUNE for the setup. The head shows who flies the craft and has one button to stop it. The button at the bottom starts what the page has planned.\n\nThe stock Transfer Planner stays available from the TRANSFER page. If you want F4 to open it as before, turn off F4 OPENS AFC in the AFC menu.\n\n## Maneuvers and transfers\n\n- Circularize, set the periapsis or apoapsis, and match or set the inclination with a single burn. A sketch shows the new orbit before you create the burn.\n- You can also right-click the orbit of your craft and open Advanced Flight Computer to pick one of these tools.\n- Plan a transfer to another body on a porkchop plot and see it drawn in the map.\n- Aim a transfer at a flyby with the periapsis and the side you choose, instead of at the center of the target. After the departure to a moon, AFC checks the course and adds up to two small correction burns when they are needed.\n- Target the interstellar comets Oumuamua, 2I/Borisov and 3I/ATLAS, which the stock planner leaves out.\n\n### Multi-pass burns\n\n![A transfer from low Earth orbit to Luna, split into several passes](ksa-image:multi-pass)\n\nSplit a maneuver or a transfer into 2 to 10 shorter burns on successive orbits. Each burn stays close to the periapsis, which saves propellant on craft with low thrust, such as ion engines, small kick stages and nuclear tugs. Set the PASSES slider, create the passes and press FLY BURN. AFC then flies each pass and plans the next one. With automatic staging on, the whole departure runs without your help.\n\n## Burns\n\n![RCS burn options under the burn editor](ksa-image:rcs-burn-panel)\n\n- Fly a planned burn with the RCS thrusters alone. This helps with small corrections and with probes that have no main engine.\n- AFC holds the attitude or turns the strongest thrusters to the burn, whichever needs less propellant. You can also choose it yourself.\n- Warp to the moment before the craft turns for its burn.\n- Finished burns leave the plan by themselves. You can turn this off on the BURNS page.\n\n## Automatic staging\n\n**Stock**\n\n![Stock engine gauge panel](ksa-image:autostage-stock)\n\n**With AFC**\n\n![Engine gauge panel with the AUTOSTAGE button](ksa-image:autostage-button)\n\n- The AUTOSTAGE button on the engine gauge panel turns it on for each craft. It then fires the next sequence when the active engines run dry, and a planned burn goes on after the staging.\n- Empty boosters drop as soon as they burn out, while the core keeps firing.\n- Stock payload fairings open once the air is thin enough. You set the limits on the LAUNCH page.\n- You can set a delay for decouplers and engines, for each part or for a single sequence of a craft.\n- A sequence that would separate the last control module is never staged automatically.\n\n## Powered guidance\n\n[![Two boosters land under powered guidance](ksa-image:twin-boosters)](https://youtu.be/hSUcV6tx3oY)\n\n- Fly an ascent to the orbit you set, with an optional launch window, g-limit and propellant reserve for a returning booster. You can launch into the orbit of another craft too.\n- Launch to a flyby or an orbit of a moon. AFC plans the departure, the corrections and the capture burn.\n- Fly a separated booster back to its landing site.\n- Land from orbit. In an atmosphere, AFC flies a belly-first entry and then a flip landing or an engine-first landing. On an airless body, it flies the deorbit burn, the braking and the touchdown.\n- Land from where the craft is now, or hover and come down slowly.\n- Choose which engines fire for the landing, and when the legs deploy.\n- Other mods can add their own landing sites and catch towers.\n\nGuidance takes a craft only when you press the button of a page, and it lets go when you abort, take over the attitude or arm a stock Auto burn. An abort during a powered landing leaves the engine as it is, so that the craft does not drop.\n\n## Craft without signal\n\nAFC follows the signal rules of the game. An uncrewed craft without signal takes no new commands from AFC. A program that you started with signal still flies to its end, and you can always stop it. A craft with an able kitten in its command module has full control, and so does every craft when Require Signal is off.\n\n## Installation\n\n1. Install [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.4 or later.\n2. Download the latest release from the [Releases](https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/releases) tab.\n3. Extract the zip into `Documents\\My Games\\Kitten Space Agency\\mods\\`. It already contains the `AdvancedFlightComputer` folder.\n4. The game finds new mods and asks to enable them. You can also add this to `Documents\\My Games\\Kitten Space Agency\\manifest.toml`:\n\n```toml\n[[mods]]\nid = \"AdvancedFlightComputer\"\nenabled = true\n```\n\n## Mod compatibility\n\n[AutoStage](https://github.com/Maximilian-Nesslauer/KSA-AutoStage), [AutoRemoveFinishedBurns](https://github.com/Maximilian-Nesslauer/KSA-AutoRemoveFinishedBurns) and [PoweredGuidance](https://github.com/cairn5/PoweredGuidance) are now part of this mod. Delete their folders under `mods` before you start the game, because it is not enough to disable them.\n\n## Credits\n\n- Oliver Cairns ([cairn5](https://github.com/cairn5)) wrote [PoweredGuidance](https://github.com/cairn5/PoweredGuidance), which is the powered guidance in this mod, and is co-author of the project.\n- [PEGAS](https://github.com/Noiredd/PEGAS) by Noiredd is the reference for the UPFG ascent guidance. Its MIT license is kept at [`third_party/pegas/LICENSE`](https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/blob/main/third_party/pegas/LICENSE).\n- G-FOLD follows Acikmese and Ploen, *Convex Programming Approach to Powered Descent Guidance for Mars Landing* (2007), and Acikmese, Carson and Blackmore, *Lossless Convexification of Nonconvex Control Bound and Pointing Constraints of the Soft Landing Optimal Control Problem* (2013).\n- [Clarabel](https://github.com/oxfordcontrol/Clarabel.rs) by Goulart and Chen and [SCS](https://github.com/cvxgrp/scs) by O'Donoghue are the solvers behind the ascent and landing guidance.\n\n## License\n\nMIT, see [`LICENSE`](https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/blob/main/LICENSE). Vendored code keeps its own license, see [`THIRD-PARTY-NOTICES.md`](https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/blob/main/THIRD-PARTY-NOTICES.md).\n\n## Community\n\nThread on the KSA forums: https://forums.ahwoo.com/threads/advanced-flight-computer.783/\n\n## Check out my other mods\n\n- [CineCam](https://github.com/Maximilian-Nesslauer/KSA-CineCam) - quick cameras, takes with a timeline and a flight replay ([forum thread](https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/cinecam.1636/))\n- [DeltaVMap](https://github.com/Maximilian-Nesslauer/KSA-DeltaVMap) - interactive delta-v subway map and transfer-window planner, auto-generated from the loaded system ([forum thread](https://forums.ahwoo.com/threads/deltavmap.978/))\n- [MeasureTools](https://github.com/Maximilian-Nesslauer/KSA-MeasureTools) - click-to-measure ruler, protractor, and surface measuring in the map view ([forum thread](https://forums.ahwoo.com/threads/measuretools.992/))\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/threads/advanced-flight-computer.783/",
+      "repository": "https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer",
+      "spacedock": "https://spacedock.info/mod/4253/AdvancedFlightComputer",
+      "bugtracker": "https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/issues",
+      "discussions": "https://github.com/Maximilian-Nesslauer/KSA-AdvancedFlightComputer/discussions"
+    }
+  }
+}
