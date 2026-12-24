@@ -1,0 +1,58 @@
+{
+  "spec_version": 1,
+  "id": "NodeLock",
+  "type": "mod",
+  "version": "0.1.5",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-24T21:26:34Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "game_max": "2026.12.7.6067",
+  "game_max_revision": 6067,
+  "os": [
+    "windows"
+  ],
+  "download": {
+    "url": "https://github.com/DymndLab/NodeLock/releases/download/v0.1.5/NodeLock-0.1.5.zip",
+    "sha256": "C9B9F952D98CA9E81D3A0300BA7AC974F30D85FAA4CEC98CCA3C2E1729FC22E2",
+    "size": 30587,
+    "content_type": "application/zip"
+  },
+  "install_size": 63926,
+  "install": {
+    "root": "NodeLock",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "PurrlineTessera",
+      "kind": "optional",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/DymndLab/NodeLock/releases/tag/v0.1.5",
+  "changelog_text": "Updated for **KSA 2026.12.16.6121** on Windows with **StarMap 0.5.4+**.\n\nThe controls and placement behavior are unchanged. This release includes the radial battery and spherical tank bay patches. PurrlineTessera remains optional.\n\nThe Windows editor smoke test passed in Borea with StarMap 0.5.4. If you are still on KSA 6067, use [NodeLock 0.1.4](https://github.com/DymndLab/NodeLock/releases/tag/v0.1.4).",
+  "listing": {
+    "name": "NodeLock",
+    "authors": [
+      "Dymnd"
+    ],
+    "abstract": "Lock attachment nodes while placing parts, with battery and tank bay compatibility included.",
+    "description": "Keep a part snapped to the attachment node you choose while rotating it into place. Hover over a node and tap **Tab** to lock it. Press **Q/E** to spin the part or **W/A/S/D** to turn it toward another connector. Hold **Shift** for fine adjustments. Click to attach or tap **Tab** again to unlock.\n\n![Tab locks the node. Q and E rotate the tank in opposite directions while it stays locked to the selected node.](ksa-image:controls)\n\nIncludes bay compatibility for radial batteries and spherical tanks.",
+    "license": "MIT",
+    "tags": [
+      "editor"
+    ],
+    "links": {
+      "repository": "https://github.com/DymndLab/NodeLock",
+      "bugtracker": "https://github.com/DymndLab/NodeLock/issues",
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/nodelock-attachment-node-tool-for-ksa.1771/"
+    }
+  }
+}
