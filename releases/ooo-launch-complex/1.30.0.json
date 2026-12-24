@@ -1,0 +1,62 @@
+{
+  "spec_version": 1,
+  "id": "ooo-launch-complex",
+  "type": "mod",
+  "version": "1.30.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-24T13:38:38Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/ooo-launch-complex-1.30.0/ooo-launch-complex-1.30.0.zip",
+    "sha256": "439F2E56EFF2C00B88B7E105DC3B806075394E094E3C341297955B9FEEC2905E",
+    "size": 64216145,
+    "content_type": "application/zip"
+  },
+  "install_size": 99941830,
+  "install": {
+    "root": "ooo-launch-complex",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "ooo-rovers-core",
+      "kind": "required",
+      "source": "authored"
+    },
+    {
+      "id": "ooo-rovers",
+      "kind": "required",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/ooo-launch-complex-1.30.0",
+  "changelog_text": "Changes since [`ooo-launch-complex-1.27.0`](https://github.com/meow-sci/many-mods/compare/ooo-launch-complex-1.27.0...ooo-launch-complex-1.30.0).\n\nNo user-facing changes; rebuilt from the current sources.\n\n**Updating:** back up any settings files in your existing `ooo-launch-complex/` mod folder, delete that old folder, extract the new `ooo-launch-complex/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "One Way Works Spaceport",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A launch complex and the foundations for playing through Kitten Space Agency",
+    "description": "A full launch complex for Kitten Space Agency.\n\nThe **One Way Works Spaceport** at Cape Canaveral is a space center to walk, drive and launch from.\n\nBecause round trips are too expensive.\n\nAlso, it's a bit much.  Out of Options Conglomorate may have funnelled all your space program budgets to build it.\n\n- A VAB, a launch pad with its flame trench and service tower, a dish, offices, a crew building and proving grounds\n- Build a craft inside the VAB and launch it onto the crawler at its current position, then roll to the pad or lift off once clear of the VAB\n- Launch rovers from the vehicle editor directly to Jazzy Rover Proving Grounds\n- Drive banked features, hills and crater strips with 140 added rocks from buried roll-overs to tall obstacles, and two stunt ramps with 24m fence openings and clear landing corridors at Jazzy Proving Grounds\n- Kittens walk the site and drive the three plaza golf carts with off-road suspension in Hunter, Polaris and Banjo liveries\n- Lit at night, saved with the game, and other mods can add pieces of site with data alone\n- The floating Launch Complex button opens a resizable map with vehicle filters and switching, named kitten spawning, EVA teleport, platform controls and a help guide\n- Choose a blank, saved or ready-made rover design and a launch site, then take control of the launched vehicle from the map\n- Contextual kitten controls show nearby facilities, movement keys and exact-seat boarding and exit actions\n- Aim the Parkes Observatory Radiotelescope, stow it, track the controlled vessel with live acquisition status or toggle its lights from the map's Dish button\n- Watch the pad, Mission Control or the dish in independent camera windows with a shared arrangement and reset control\n- Quick Vessel Switch in the Launch Complex HUD and Mods menu lets the vessel switching keys cycle through the vessels you choose quickly.\n\nRequires Out of Options Rovers (Core), Out of Alignment Rovers and StarMap 0.5.4 or later. Out of Power Systems is an optional companion.\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)\n\n![screen7](ksa-image:screen7)\n\n![screen8](ksa-image:screen8)\n\n![screen9](ksa-image:screen9)\n\n![screen10](ksa-image:screen10)",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "kittens",
+      "launch-complex"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/one-way-works-spacecenter.2370/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-launch-complex",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-launch-complex",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
