@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/wobbly-windows-2.7.0/wobbly-windows-2.7.0.zip",
     "sha256": "6981A09CB2ED5ED7987A74F0D8C639C5CC13E0E4518C78C9A08280AAF8681980",
     "size": 24824,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-25T18:52:35Z"
   },
   "install_size": 46386,
   "install": {
