@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/wobbly-windows-2.26.0-beta/wobbly-windows-2.26.0-beta.zip",
     "sha256": "61668EB58891BBCDD359D55C287E2223169DA8164095882C91A98E8F29377FDC",
     "size": 33853,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-25T18:52:35Z"
   },
   "install_size": 68932,
   "install": {
