@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-24T21:22:32Z",
-  "counted_at": "2026-12-24T21:22:32Z",
+  "checked_at": "2026-12-25T21:12:33Z",
+  "counted_at": "2026-12-25T21:12:33Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -156,7 +156,7 @@
     {
       "id": "KSA-Reprogrammed",
       "thread": 2424,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "KSA-Simplified-Chinese-Localization",
