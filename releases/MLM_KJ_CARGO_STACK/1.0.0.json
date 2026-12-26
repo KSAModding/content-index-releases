@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "MLM_KJ_CARGO_STACK",
+  "type": "vehicle",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-26T02:42:38Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/MLM_KJ_CARGO_STACK-1.0.0/MLM_KJ_CARGO_STACK.zip",
+    "sha256": "5C6243A386132C4629C845135337F61D97F1DC69CBAEA2C0B92E7A212E3A063D",
+    "size": 6180,
+    "content_type": "application/zip"
+  },
+  "install_size": 66378,
+  "install": {
+    "root": "KJ_CARGO_STACK",
+    "derived": true,
+    "folder": "KJ_CARGO_STACK"
+  },
+  "dependencies": [
+    {
+      "id": "KittenJebParts",
+      "kind": "required",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenJeb",
+      "kind": "required",
+      "min": "1.1.0",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/MLM_KJ_CARGO_STACK-1.0.0",
+  "changelog_text": "The Cargo ship on its booster, ready for the launch pad. Only works with the latest version of the game: KSA 2026.12.16.6121 or newer. Needs MLM 1.1.0.",
+  "listing": {
+    "name": "KJ_CARGO_STACK",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM"
+    }
+  }
+}
