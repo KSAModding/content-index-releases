@@ -1,0 +1,78 @@
+{
+  "spec_version": 1,
+  "id": "KittenJeb",
+  "type": "mod",
+  "version": "1.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-26T02:42:36Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenJeb-1.1.0/KittenJeb.zip",
+    "sha256": "324A171CADD96F018069117122210848A78736398F95744428CF5E2A70FB55C4",
+    "size": 22251591,
+    "content_type": "application/zip"
+  },
+  "install_size": 71818136,
+  "install": {
+    "root": "KittenJeb",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "KittenJebParts",
+      "kind": "required",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenCam",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenToolCam",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenIce",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenPlasma",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenJeb-1.1.0",
+  "changelog_text": "# MLM 1.1.0 patch notes\n\n**This version only works with the latest version of the game: Kitten Space Agency 2026.12.16.6121 or newer.** Update the game first. If you are still on 6067, stay on MLM 1.0.2.\n\nThis is a big one. Flights now cost money, ships have names and a history, re-entry leaves marks on them, and the colony got a lot of new buildings and a long list of repairs. The colony is still experimental, so copy your save before updating.\n\n## Money and contracts\n\nYou now run a company. You start with $1,000 million, and so do saves from older versions.\n\n- Every vehicle has a price: $100 million for a booster or a Starship V3, $150 million for a Cargo, $200 million for an HLS. You see the bill before you confirm.\n- Catch a vehicle, press RECOVER, and it goes back to the hangar. Next time you only pay for its propellant.\n- Each Starlink V3 earns $100,000 a day once it is open and on its shell. A full load of 58 brings in $5.8 million a day.\n- There are two long programmes, one in orbit and one on the Moon, plus a board of shorter contracts with deadlines. A card on the screen tells you the next step and how to do it.\n- You can send science results to NASA from the HLS, the central station, the habitat or the science module.\n- If you run out of money, the bank lends you $300 million. It wants $330 million back.\n\nIf you only want to fly, turn off \"Money counts in this game\" on the Company page and everything is free.\n\n## Ships with a name\n\n- Boosters and ships are numbered (B32, S42...) and keep their own record of flights and catches. The new Fleet page lists them all.\n- The Launch page has been redone. Click the rocket on each pad and pick the mission, the ship and the booster. The pictures are taken from the real models.\n- There is now a single Starlink mission, with a slider from 0 to 58 satellites.\n- \"Edit in VAB\" opens the build of that pad in the game's editor.\n\n## Re-entry wear\n\nShips come home looking used. White streaks burn out of the joints between the tiles, mostly on the nose, with a few paler ones on the belly. The steel only takes heat colours in a strip next to the tiles.\n\nThe marks come out little by little during the re-entry. Each ship gets its own pattern, keeps it, and picks up more the next time it flies. If you prefer clean ships you can turn it off in the KittenIce window.\n\n## Graphics\n\n- Hot staging was remade from scratch with simulated gas. It leaves burn marks on the booster's dome.\n- New re-entry gas. It sticks to the belly, goes round the flaps and the nose, and trails behind.\n- Steam and water on the launch pad now have real volume. The wind moves them and the engines light them up.\n- The steel is close to a mirror and reflects the sky, the clouds and the ground. Turn on \"Cubemap Reflections\" in the graphics settings to see it.\n- Raptors glow hotter the longer they burn, and gather frost while they wait on a loaded rocket.\n- The plate around the ship's engines is now crumpled foil.\n- Base lights reach further, can be seen from far away and have a brightness slider.\n\n## Flight screen\n\n- New flight screen with your money, the clock, the warp, a card for the vehicle and an attitude ball. The KSA UI button brings back the game's own screen.\n- The Missions menu no longer pops up every time you open the map with M. Click its tab when you want it.\n- F2 hides the windows of the mods too.\n- The GO / NO-GO window can be moved and widened.\n\n## Kittens on foot\n\n- First person was reworked. The mouse looks, WASD walks where you are looking, and a left click uses whatever is under the dot. Hold Alt to get the cursor back.\n- Kittens can breathe standing up anywhere inside the HLS. Before, they had to be in a seat. It also works in habitats, science modules and farms.\n- They can walk around the HLS on the pad or hanging from the tower, and they float properly in orbit.\n- There is more room behind the HLS seats.\n\n## The colony\n\n**Getting started**\n- A 13-step tutorial starts when your first colony Cargo lands and takes you to your first oxygen. You can skip it.\n- The Cargo can be launched from the pad, and you choose what goes in its two crates. There are ready-made loads if you would rather not pick item by item.\n- \"Cargo to Malapert\" (experimental) puts a Cargo in lunar orbit, ready to land. Skipping the trip costs $500 million more.\n\n**New buildings and machines**\n- Hydroponic farm with lettuce, potatoes, wheat and tomatoes. Two Optimus or one kitten can run it.\n- Cold store for 12,000 meals. It feeds every kitten within 5 km.\n- Robot factory, which builds lunar robots from local materials.\n- Robot charging station with four places. Each one you build also lets your factories make eight more robots.\n- T1 and T2 surface drills, with core samples and six mini games.\n- Mini hauler and water splitter.\n\n**Changes**\n- REMOVE no longer deletes a building. The Optimus take it apart and you get the parts back.\n- Buildings are solid now. Robots and kittens used to walk through most of them.\n- Mining machines are built from printed parts.\n- Robots that run a machine help to build when they have nothing to do.\n- Optimus can move the stockpiles into the underground store.\n- The print queue shows everything in it and what each part is waiting for. The printer can also make Systems kits and Airlock kits.\n- You choose what the refinery makes first.\n- Several HLS and Cargo ships can share a base, each with its own load.\n- Endless upgrades go up one level at a time, when you ask for it, and you can stop them.\n- The Optimus crate runs on its own cable to the grid. It gets unplugged before anyone moves it.\n\n## Fixed\n\n**Flight**\n- Vacuum Raptors no longer flicker in space.\n- Exhaust no longer folds back over the engines when the booster brakes.\n- Starlinks lost nearly all their argon at very high warp and got stuck on the way up. Fixed, and the ones that ran dry are filled up again the next time you send them to a shell.\n- Coming home at very high warp could make the ship miss the tower by hundreds of kilometres. The warp now slows down by itself before the atmosphere.\n- Inner parts of the ship no longer show through the hull during re-entry.\n- The flap and nose cameras no longer see through the hull.\n- Steel no longer turns black from above on cloudy days.\n- Kittens no longer fall through the HLS floor on the pad.\n\n**Time warp**\n- Warp works at full speed with several ships parked at the base, and no longer stops by itself.\n- A kitten standing on the ground no longer holds it back.\n- Fixed a freeze that could last over a minute at very high warp.\n- Printed parts, sinter feedstock and plagioclase are now made at the right speed under warp.\n- Log files no longer grow out of control.\n\n**Colony**\n- Robot tools disappeared every time you loaded a save (\"no free E-beam welder\"). Old saves get them back.\n- Loading a save no longer gives you free production.\n- Asking to load a save with the editor open could wipe the colony. It no longer touches it.\n- Optimus follow orders again, and RELEASE really frees them.\n- Optimus no longer get stuck against buildings on long trips across the base.\n- Robots with an empty battery no longer stay dead for good.\n- Printers no longer stop when their racks are full.\n- Excavators no longer stop for good next to a parked bucket-wheel excavator, and mining machines no longer block each other at the charger.\n- The T2 refinery no longer uses power with nothing to process.\n- Some research projects could never be finished. Now they can.\n- Oxygen goals count both tanks and bottles.\n\n## Known issues\n\n- Tanks from other part mods do not get frost on this version of the game. The ones in MLM do.\n- Up close, a few rings of tiles on the nose look cut where one row meets the next. That comes from the model, not from the wear.\n\n## How to update\n\nDelete the six MLM folders from `Documents/My Games/Kitten Space Agency/mods/` and install the new ones. Replace all six, not only KittenJeb, because they depend on each other. The README has the full steps.\n\nYour colony, money and satellites are inside your save, so they stay. Settings and window positions go back to default.\n\nIf something breaks, send the log with your report: `mods/KittenJeb/logs/KittenJeb.log`.",
+  "listing": {
+    "name": "KittenJeb",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
