@@ -1,0 +1,47 @@
+{
+  "spec_version": 1,
+  "id": "KittenCam",
+  "type": "mod",
+  "version": "1.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-26T02:42:06Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenCam-1.1.0/KittenCam.zip",
+    "sha256": "403974F856004172D918E36C53180EBEAB9BCE14597A67FE885432B8D003BE92",
+    "size": 95560,
+    "content_type": "application/zip"
+  },
+  "install_size": 1495039,
+  "install": {
+    "root": "KittenCam",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenCam-1.1.0",
+  "changelog_text": "The flap and nose cameras no longer see through the hull. F2 hides its windows.\n\nOnly works with the latest version of the game: KSA 2026.12.16.6121 or newer. Use it with the other MLM mods in version 1.1.0.",
+  "listing": {
+    "name": "KittenCam",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
