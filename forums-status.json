@@ -289,6 +289,11 @@
       "in_sitemap": true
     },
     {
+      "id": "MLM_KJ_CARGO_STACK",
+      "thread": 2275,
+      "in_sitemap": false
+    },
+    {
       "id": "MLM_KJ_DEPOT",
       "thread": 2275,
       "in_sitemap": true
