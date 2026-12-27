@@ -2133,16 +2133,16 @@
     },
     {
       "id": "Endurance1",
-      "total": 14,
+      "total": 15,
       "hosts": {
-        "ksamods": 14
+        "ksamods": 15
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 14,
+          "total": 15,
           "hosts": {
-            "ksamods": 14
+            "ksamods": 15
           }
         }
       ]
@@ -5264,16 +5264,16 @@
     },
     {
       "id": "lander",
-      "total": 21,
+      "total": 22,
       "hosts": {
-        "ksamods": 21
+        "ksamods": 22
       },
       "releases": [
         {
           "version": "1.1.0",
-          "total": 21,
+          "total": 22,
           "hosts": {
-            "ksamods": 21
+            "ksamods": 22
           }
         }
       ]
@@ -8290,16 +8290,16 @@
     },
     {
       "id": "Ringwingshuttle",
-      "total": 24,
+      "total": 25,
       "hosts": {
-        "ksamods": 24
+        "ksamods": 25
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 24,
+          "total": 25,
           "hosts": {
-            "ksamods": 24
+            "ksamods": 25
           }
         }
       ]
@@ -8507,16 +8507,16 @@
     },
     {
       "id": "sillygoobshuttle",
-      "total": 39,
+      "total": 40,
       "hosts": {
-        "ksamods": 39
+        "ksamods": 40
       },
       "releases": [
         {
           "version": "0.9.0",
-          "total": 39,
+          "total": 40,
           "hosts": {
-            "ksamods": 39
+            "ksamods": 40
           }
         }
       ]
@@ -9399,16 +9399,16 @@
     },
     {
       "id": "TheHailMary",
-      "total": 71,
+      "total": 73,
       "hosts": {
-        "ksamods": 71
+        "ksamods": 73
       },
       "releases": [
         {
           "version": "1.3.0",
-          "total": 70,
+          "total": 72,
           "hosts": {
-            "ksamods": 70
+            "ksamods": 72
           }
         },
         {
@@ -9436,32 +9436,32 @@
     },
     {
       "id": "TinyGMKIV",
-      "total": 10,
+      "total": 11,
       "hosts": {
-        "ksamods": 10
+        "ksamods": 11
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 10,
+          "total": 11,
           "hosts": {
-            "ksamods": 10
+            "ksamods": 11
           }
         }
       ]
     },
     {
       "id": "TinyGMKV",
-      "total": 20,
+      "total": 21,
       "hosts": {
-        "ksamods": 20
+        "ksamods": 21
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 20,
+          "total": 21,
           "hosts": {
-            "ksamods": 20
+            "ksamods": 21
           }
         }
       ]
