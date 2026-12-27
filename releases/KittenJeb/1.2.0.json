@@ -1,0 +1,78 @@
+{
+  "spec_version": 1,
+  "id": "KittenJeb",
+  "type": "mod",
+  "version": "1.2.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-27T17:50:05Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenJeb-1.2.0/KittenJeb.zip",
+    "sha256": "AB439F38CC9BFA799EFFE51D16A77095D57E93FE047722B4E108FE0FCE6EFA7C",
+    "size": 60616334,
+    "content_type": "application/zip"
+  },
+  "install_size": 206068415,
+  "install": {
+    "root": "KittenJeb",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "KittenJebParts",
+      "kind": "required",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenCam",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenToolCam",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenIce",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenPlasma",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenJeb-1.2.0",
+  "changelog_text": "# MLM 1.2.0: Starbase on the ground\n\n**This version needs Kitten Space Agency 2026.12.16.6121 or newer.** Copy your save before updating.\n\nUntil now, Starbase was the place you launched from. Now it is also where you build. Order a booster and a ship, watch the factory make them, drive them to the pad, stack them with the tower arms, fuel them and launch. When they come back, lower them, change the engines that broke and fly them again.\n\n## In short\n\n- A working factory, inside and out, that builds ships and boosters piece by piece\n- Transporters, stands and tower arms that move, lower and stack your vehicles\n- Raptors with their own numbers that can fail, and that you can change by hand\n- Realistic engine sequences, and boosters that come into the middle of the arms\n- Two new suits for the kittens, with helmet lamps\n- Starbase lit at night\n- Vehicles that carry on with their orders after loading a save\n\n## Try it first\n\n1. Open the MISSIONS menu and go to the new **GROUND** page.\n2. Press **Factory**, order a booster and a ship, and press **LOOK INSIDE** to watch. \"At once\" skips the wait.\n3. When they are finished, send both stands to a pad. Click a stand, then a blue place on the map.\n4. **Stack** the booster, then the ship. Press **Refuel** and launch.\n5. After the catches, use **Back on the mount** for the booster and **Onto the booster** for the ship. Refuel and go again.\n\n## The factory\n\n- The whole production site is there: Starfactory, nose hall, two Mega Bays, the Gigabay, offices and car park.\n- Vehicles are made step by step. Robots weld rings and domes, cranes stack the sections, then the flaps or grid fins go on and the engines go in one by one. The parts are cut from the same models you fly.\n- LOOK INSIDE has a view for each area. The factory runs at x1, x3 or x10, and time warp works too.\n- **Engine store.** A Raptor costs $1 million, a vacuum Raptor $1.5 million. They arrive on a trailer and wait with their numbers on, up to 96. Order them ahead, or let the factory buy what is missing.\n- **Gigabay.** 18 places to keep ships and boosters. Bring one in from its stand, and send it back to a pad when you need it.\n- **Starlink loading.** Choose 0 to 58 satellites when you order a ship, or load them later into a ship parked in the Gigabay. The ship opens its door and they go in one at a time.\n\n## Ground crew\n\n- The GROUND page has a map of the site with everything named, and a view from above.\n- Four transporters (SPMTs) carry the stands along the road between the factory and the pads. They plan their own way, follow each other and give way.\n- You can drive one yourself: click it, then W S to drive, A D to turn, Q E to go sideways and F to take or set down a stand.\n- The tower arms work as a crane. They lower a caught ship or booster onto a stand, put it back on the mount, and stack a ship on a booster. It works for the Starlink ship, tanker, HLS, Cargo and Depot.\n- A stack made this way is empty until you press Refuel. With the economy on, the propellant for a ship and its booster now costs $20 million.\n\n## Engines\n\n- **Booster:** five engines stay lit through stage separation, 33 do the boostback, and the landing goes from 13 to 5 to 3.\n- **Ship:** it shuts one Raptor down just before the catch and settles on two.\n- **Engines can fail.** Every Raptor has a 1% chance on each flight. It stops with a flash, sparks and smoke, and the others take over its share. Only boosters and the Starlink and tanker ships are affected. The HLS, Cargo and Depot upper stages are not.\n- **Broken stays broken.** The vehicle remembers which engine it was. A booster may fly with one or two out if they are not in the centre. A ship needs all six.\n- **Engine swaps.** Open a vehicle in the Gigabay and pick engines on a drawing of the real layout. A lift takes the old one out and brings a new one from the store. Good ones go back to the store.\n- The flight screen shows every engine of the booster and the ship: lit, off or broken.\n- To see it happen, use \"Put one Raptor out (test)\" in the STARSHIP tab.\n\n## Catches\n\n- The booster now takes into account how long it needs to tilt. It comes in centred on the arms, even after losing an engine on the way down.\n- A caught ship settles onto the arms and straightens up, instead of freezing the way it arrived.\n- The pushers on the arms slide along with the vehicle.\n- A ship never goes to a tower with a booster on its mount. It takes the free tower, or tells you there is none.\n- Orders under way are saved with the game: ascents, landings, node burns, rendezvous, dockings, propellant transfers, countdowns and the trip to the Moon. Load a save made in the middle of one and the vehicle carries on. This works with saves made from 1.2.0 on.\n\n## Suits\n\n- Two new suits: a slim one for the cabin and a big one for the Moon, with its own backpack and helmet.\n- Take the helmet on or off, or change suits, at the hangers in the HLS and the habitat. Each kitten keeps its own.\n- The lunar helmet has lamps that light the ground. Press **U**.\n- You can turn the new suits off in the KittenJeb menu.\n\n## Starbase at night\n\n- Lights in the factory yard, along the road and on the pads, and red beacons up high. They come on at sunset.\n- Towers, mounts and bare steel no longer look black under the lamps.\n\n## Fixed\n\n- The tower arms leaned about one degree. They are straight now, also in old saves.\n- The arms open fully before a launch. A flap could catch on them.\n- Towers could tilt, sink or drift under time warp, and tanks emptying could lift them.\n- One of the two towers could be missing in a save without launches.\n- Vehicles parked on a pad could hold time warp down (\"Short Physics\").\n- Launching during high warp could leave the rocket burning on the pad.\n- A ship on its way to a tower could follow a rocket that had just launched from it.\n- Docking, rendezvous and refuelling no longer lose the target when it separates from another vehicle.\n- Boosters keep their hot staging marks when they fly again.\n- The nose of the Cargo ship on its booster was a quarter turn off.\n- Kittens in the laboratory and the farm were not always drawn.\n\n## Known issues\n\n- The factory adds many models and textures. If you are short on video memory, expect lower fps near Starbase. Many ships and boosters there also cost some fps.\n- Cargo ships already in an old save keep their nose a quarter turn off.\n- The two Mega Bays cannot store vehicles yet.\n- Hot staging marks lost in earlier versions do not come back.\n\n## How to update\n\nDelete the six MLM folders from `Documents/My Games/Kitten Space Agency/mods/` and install the new ones. Replace all six, because they depend on each other. The README has the full steps.\n\nYour colony, money and vehicles are inside your save, so they stay. Settings and window positions go back to default.\n\nIf something breaks, send the log with your report: `mods/KittenJeb/logs/KittenJeb.log`.\n\nRoad and yard layout: © OpenStreetMap contributors, ODbL.",
+  "listing": {
+    "name": "KittenJeb",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
