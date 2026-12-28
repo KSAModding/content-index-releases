@@ -8556,16 +8556,16 @@
     },
     {
       "id": "sillygoobshuttle",
-      "total": 41,
+      "total": 42,
       "hosts": {
-        "ksamods": 41
+        "ksamods": 42
       },
       "releases": [
         {
           "version": "0.9.0",
-          "total": 41,
+          "total": 42,
           "hosts": {
-            "ksamods": 41
+            "ksamods": 42
           }
         }
       ]
