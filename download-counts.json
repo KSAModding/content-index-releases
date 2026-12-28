@@ -5392,16 +5392,16 @@
     },
     {
       "id": "LunarLander",
-      "total": 80,
+      "total": 81,
       "hosts": {
-        "ksamods": 80
+        "ksamods": 81
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 80,
+          "total": 81,
           "hosts": {
-            "ksamods": 80
+            "ksamods": 81
           }
         }
       ]
@@ -9596,16 +9596,16 @@
     },
     {
       "id": "TinyGMKVII",
-      "total": 6,
+      "total": 7,
       "hosts": {
-        "ksamods": 6
+        "ksamods": 7
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 6,
+          "total": 7,
           "hosts": {
-            "ksamods": 6
+            "ksamods": 7
           }
         }
       ]
