@@ -1,0 +1,78 @@
+{
+  "spec_version": 1,
+  "id": "KittenJeb",
+  "type": "mod",
+  "version": "1.3.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-30T17:15:43Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenJeb-1.3.0/KittenJeb.zip",
+    "sha256": "3AEBB9A58839D71D656D0FB0581E8E267CD3F2BF34CADE2C95E8C687C8374174",
+    "size": 73624744,
+    "content_type": "application/zip"
+  },
+  "install_size": 236516935,
+  "install": {
+    "root": "KittenJeb",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "KittenJebParts",
+      "kind": "required",
+      "min": "1.3.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenCam",
+      "kind": "recommends",
+      "min": "1.3.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenToolCam",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenIce",
+      "kind": "recommends",
+      "min": "1.2.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenPlasma",
+      "kind": "recommends",
+      "min": "1.3.0",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenJeb-1.3.0",
+  "changelog_text": "# MLM 1.3.0: Mission control\n\n**This version needs Kitten Space Agency 2026.12.16.6121 or newer.** Copy your save before updating.\n\nYou can now run the whole flight from inside Starbase's own control room. Poll the launch, watch it from every camera, call GO or NO GO for the catch, and give your orders on the screens. Before that, take your ship and booster to the test site and prove their engines.\n\n## In short\n\n- A control room with working screens, live cameras and a crew of kittens\n- GO / NO GO before every launch and before every catch\n- Massey's test site: cryo tests and static fires\n- The HLS crew arrives by road, goes up the tower and walks across the arm to the ship\n- Live cameras that show sky, clouds, plasma, engine glow and pad water\n- Leftover propellant is vented after a catch\n\n## Try it first\n\n1. Press **MISSION CONTROL** in the bar at the top. Look around by dragging, and click any screen.\n2. Put a Starship stack on a pad. If its tanks are empty, press **REFUEL** on the TOWER screen.\n3. Start the launch from the director's desk. Look at the checks, then press **GO**.\n4. Pick what the big screens show, or leave **AUTO** on.\n5. When the booster and the ship come back, answer their GO / NO GO for the catch.\n\n## Mission control\n\n- A glass room on the roof of the factory offices, with both pads in view through the window.\n- Nine desks, each with its own screens: booster, gimbals, grid fins, propellant, tower, ship, flaps and range. The light on each desk is its answer in the GO / NO GO.\n- Orders for the ship, the booster and the tower can be given from the screens: launch, refuel, land, deploy, static fire, send the crew and more.\n- The big screens show live pictures: a long lens, the towers, the pads, the test site, and the cameras on each ship and booster in use. KSA allows three different live pictures at a time.\n- **AUTO** chooses the shots for you. Turned off, no picture ever changes by itself.\n- A vehicle tracker: a globe of the Earth with every craft and the orbit of the one you choose. Drag it to turn it.\n- Follow any flight with the buttons at the bottom, also when several are up at once.\n\n## GO / NO GO\n\n- Before a launch, the engines, gimbals, fins, flaps, propellant, tower and sky are checked. The countdown waits for your GO.\n- One launch in five shows a problem. Half of those are only a bad sensor, so you can look again, fly anyway or call it off. If you fly with a real fault, it can come true.\n- On the way down, you are asked again before the catch. On NO GO, the booster glides to the sea and the ship comes down in the water. The vehicle is lost and the tower is safe.\n- A tower arm can stick. A vehicle that sees it cannot be caught moves away from the tower instead of falling on it.\n- You can turn the checks off in the KittenJeb menu. The STARSHIP tab has test buttons to see each case.\n\n## Massey's test site\n\n- The test site stands at its real place, about 10 km from the pads, with a road from the factory, a flame trench, a tower and two cryo stands.\n- **Cryo test:** the vehicle goes without engines, is filled, frosts over, is pressed and drained. Sometimes one leaks.\n- **Static fire:** the ship fires in the trench, one engine for 15 s or all six for a minute. The booster fires all 33 on a launch pad.\n- Tests are worth it: the chance of a Raptor failing in flight goes from 1% to 0.6% with one test and 0.3% with both. A changed engine needs a new static fire.\n- Time warp works up to x10 during a static fire.\n\n## The HLS crew\n\n- Choose up to four kittens for an HLS launch, or send them to an HLS already on its pad.\n- They come in two Cybertrucks behind two Roadsters, take the tower's lift, walk the access arm and ride the ship's own elevator in. It takes about five minutes at x1. **Skip the walk** seats them at once.\n- **Get the crew off** does it all backwards when a launch is called off.\n- The tower does not fuel, launch or move its arms while people are on the way.\n\n## Cameras\n\n- The ships' cameras and the live pictures now show the sky, the sea, clouds, re-entry plasma, the glow of the Raptors, and the pad's water, steam and fire.\n- The haze and clouds in small pictures no longer jump from side to side.\n- Engine plumes are drawn in every camera, not only in the main view.\n\n## Vehicles\n\n- What is left in the tanks after a catch is vented through the thrusters in about a minute and a half.\n- New vehicles leave the factory without engines. They wait in the store until you press **Mount** in the Gigabay, and cost nothing extra. Vehicles made straight on a pad from LAUNCH come complete.\n- A factory boss in a suit strolls about the Starfactory. You can turn him off in the menu.\n- **Set up** and other costly buttons ask for a second press.\n\n## Fixed\n\n- Tanks emptied on the ground also lost the cabin's drinking water.\n- Engines could stay off while a ground camera was open.\n- Vehicles and stands were drawn out of place under high time warp while something was being carried.\n- A transporter parked in the way could leave another one going back and forth.\n- Sounds could not be heard from the ground cameras.\n- Vehicles in the Gigabay and the outer engines of boosters fit where they should.\n\n## Known issues\n\n- The live cameras do not have the sun's shadows yet.\n- The test site and the control room add more models and textures. If you are short on video memory, expect lower fps near Starbase.\n- KSA does not play sounds above x10.\n- The two Mega Bays cannot store vehicles yet.\n\n## How to update\n\nDelete the six MLM folders from `Documents/My Games/Kitten Space Agency/mods/` and install the new ones. Replace all six, because they depend on each other. The README has the full steps.\n\nYour colony, money and vehicles are inside your save, so they stay. Settings and window positions go back to default.\n\nIf something breaks, send the log with your report: `mods/KittenJeb/logs/KittenJeb.log`.\n\nRoad and yard layout: © OpenStreetMap contributors, ODbL. Earth map of the tracker: NASA Earth Observatory, Blue Marble.",
+  "listing": {
+    "name": "KittenJeb",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
