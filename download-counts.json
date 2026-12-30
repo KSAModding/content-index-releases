@@ -5392,16 +5392,16 @@
     },
     {
       "id": "LunarLander",
-      "total": 83,
+      "total": 84,
       "hosts": {
-        "ksamods": 83
+        "ksamods": 84
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 83,
+          "total": 84,
           "hosts": {
-            "ksamods": 83
+            "ksamods": 84
           }
         }
       ]
