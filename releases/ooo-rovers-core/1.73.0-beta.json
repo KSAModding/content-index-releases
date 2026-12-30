@@ -1,0 +1,51 @@
+{
+  "spec_version": 1,
+  "id": "ooo-rovers-core",
+  "type": "mod",
+  "version": "1.73.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2026-12-30T17:40:20Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/ooo-rovers-core-1.73.0-beta/ooo-rovers-core-1.73.0-beta.zip",
+    "sha256": "621E1F276A843B0C01BCEB01D8B73C73F525853E1E0778F0361F650446F379D3",
+    "size": 4976478,
+    "content_type": "application/zip"
+  },
+  "install_size": 5672399,
+  "install": {
+    "root": "ooo-rovers-core",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/ooo-rovers-core-1.73.0-beta",
+  "changelog_text": "Changes since [`ooo-rovers-core-1.72.0`](https://github.com/meow-sci/many-mods/compare/ooo-rovers-core-1.72.0...ooo-rovers-core-1.73.0-beta).\n\n### Breaking changes\n\n- **ooo-rovers-core,ooo-rovers:** save rovers in native XML and set launch defaults on cores (7b6d68c)\n\n### Features\n\n- give electric motors a deeper hum and softer high-speed whine (a397a38)\n- **ooo-rovers-core,ooo-rovers:** increase grip at speed, shorten reversals and add a HUD settings cog (a409b75)\n- **ooo-rovers:** start the Moon Buggy and Dune Runner with TRAC and STEER at level 1 (375b3f4)\n- **ooo-rovers-core,ooo-rovers:** give TRAC and STEER independent assist levels (c4297c4)\n- **ooo-rovers-core,ooo-rovers,shared:** launch rovers from the stock vehicle list and default both buggies to front steering (626f061)\n- reduce sliding at speed with adjustable grip on soil (0106737)\n\n### Fixes\n\n- launch at the displayed site after changing celestial bodies (283a145)\n- let assisted rovers turn tighter at medium speeds in low gravity (b02304a)\n\n### Reverts\n\n- leave launch site selection to the stock game (36b0e05)\n\n**Updating:** back up any settings files in your existing `ooo-rovers-core/` mod folder, delete that old folder, extract the new `ooo-rovers-core/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Out of Options Rovers (Core)",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A required rover physics dependency for Out of Alignment Rovers",
+    "description": "# DO NOT INSTALL DIRECTLY\n\n**THIS IS NOT THE MOD YOU WANT!**\n\nThis mod provides rover physics and part templates only. Install **Out of Alignment Rovers** instead. Borea installs this core automatically as a dependency.",
+    "license": "MIT",
+    "tags": [
+      "rovers",
+      "gameplay",
+      "kittens"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/out-of-alignment-rovers.2368/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers-core",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers-core",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
