@@ -1,0 +1,54 @@
+{
+  "spec_version": 1,
+  "id": "unscience",
+  "type": "mod",
+  "version": "2.70.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-30T17:20:33Z",
+  "game_min": "2026.12.7.6067",
+  "game_min_revision": 6067,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/unscience-2.70.0/unscience-2.70.0.zip",
+    "sha256": "4E330FF5604B3981BF76633AF9460FB459993053412FFD6EB8B0D2842E47A25D",
+    "size": 933725,
+    "content_type": "application/zip"
+  },
+  "install_size": 2107271,
+  "install": {
+    "root": "unscience",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/unscience-2.70.0",
+  "changelog_text": "Changes since [`unscience-2.67.0`](https://github.com/meow-sci/many-mods/compare/unscience-2.67.0...unscience-2.70.0).\n\n### Breaking changes\n\n- **dance-party,unscience:** move Blender dances into Dance Party with a Shift+E wheel (39bd6bd)\n\n### Features\n\n- fit Windmill Floss to the EVA suit and verify the full Blender rig (ab7ce05)\n- play Blender actions once on a selected EVA kitten (31f5599)\n- author EVA actions in Blender with a five-second Windmill Floss demo (691fe67)\n\n### Fixes\n\n- swing each glove across the lower back in Windmill Floss (da684ab)\n- rebuild Windmill Floss around a mirrored six-count phrase (47bb323)\n- restore alternating front and rear Windmill Floss sweeps (12172c6)\n- lower the elbows and relax the Windmill Floss sweeps (e04871e)\n- keep Windmill Floss gloves clear of the EVA suit (bd180b7)\n- retain the separate run take alongside the active EVA animations (567d689)\n\n**Updating:** back up any settings files in your existing `unscience/` mod folder, delete that old folder, extract the new `unscience/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "unscience",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A supermod of silly submods that break physics and resize, recolor and rearrange the game",
+    "description": "unscience lets you do things to KSA.\n\nIt changes physics, replaces colors, moves parts, resizes things, changes effects and shaders, and makes noises. In general, it helps you break stuff for fun and no profit.\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "gameplay",
+      "user-interface",
+      "visual",
+      "audio",
+      "tools"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/unscience-mod.1261/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/unscience",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/unscience",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
