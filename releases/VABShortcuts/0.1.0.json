@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "VABShortcuts",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-31T19:10:21Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/Onyxms/KSA-VAB-Shortcuts/releases/download/v0.1.0/VABShortcuts-0.1.0.zip",
+    "sha256": "970EB8B91E195BA2DCFEBF1E009F768E944F00DC6187DADC8E35FDE6418F6E7F",
+    "size": 10367,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 20087,
+  "install": {
+    "root": "VABShortcuts",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Onyxms/KSA-VAB-Shortcuts/releases/tag/v0.1.0",
+  "changelog_text": "**Download `VABShortcuts-0.1.0.zip` below**, not \"Source code\". Needs KSA 2026.12.16 or later and StarMap 0.5.4 or later.\n\nThe first version of VAB Shortcuts: Ctrl shortcuts for the vehicle editor.\n\n### Added\n- **Ctrl+S** saves the vehicle. It asks before it writes over a different saved vehicle.\n- **Ctrl+Shift+S** saves it under another name.\n- **Ctrl+O** opens the list of saved vehicles.\n- **Ctrl+N** starts a new vehicle. It asks first.\n- **Ctrl+L** launches.\n- **A page in the QoLity menu** (Mods > QoLity), which all seven QoLity mods share.\n\n### Install\nPut the `VABShortcuts` folder from the zip in `Documents\\My Games\\Kitten Space Agency\\mods`. Start the game through StarMap and click Enable when it finds VAB Shortcuts.\n\nThe full list is in [CHANGELOG.md](https://github.com/Onyxms/KSA-VAB-Shortcuts/blob/main/CHANGELOG.md).",
+  "listing": {
+    "name": "VAB Shortcuts",
+    "authors": [
+      "Onyx"
+    ],
+    "abstract": "Ctrl shortcuts for the vehicle editor: save, save as, open, new and launch.",
+    "description": "# VAB Shortcuts\n\nCtrl shortcuts for the vehicle editor.\n\n![Ctrl+S asks before it writes over a different saved vehicle](ksa-image:1-ctrl-s)\n\n- **Ctrl+S** saves the vehicle.\n- **Ctrl+Shift+S** saves it under another name.\n- **Ctrl+O** opens the list of saved vehicles.\n- **Ctrl+N** starts a new vehicle. It asks first.\n- **Ctrl+L** launches.\n\nCtrl+S uses the name the vehicle was last saved or loaded under, or the one in the Vehicle Name box if you changed it. It asks before it writes over a different saved vehicle.\n\nThe game already has Ctrl+Z to undo, Ctrl+Y to redo and Ctrl+D to duplicate a part.\n\n## The QoLity menu\n\nThis is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.\n\n## Requirements\n\n- **StarMap** (the KSA code mod loader)\n\n## Links\n\n- [Source and changelog](https://github.com/Onyxms/KSA-VAB-Shortcuts)\n- [Bug reports and ideas](https://github.com/Onyxms/KSA-VAB-Shortcuts/issues)\n\nReleased under the MIT license.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/",
+      "repository": "https://github.com/Onyxms/KSA-VAB-Shortcuts",
+      "bugtracker": "https://github.com/Onyxms/KSA-VAB-Shortcuts/issues"
+    }
+  }
+}
