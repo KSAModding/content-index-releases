@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/wing-walker-1.48.0-beta/wing-walker-1.48.0-beta.zip",
     "sha256": "C30B81B2162707E5D8CDA1A6A6AFC0621FD79B3DD36A05C0893B3AF20283C51B",
     "size": 928888,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-31T17:42:35Z"
   },
   "install_size": 1385674,
   "install": {
