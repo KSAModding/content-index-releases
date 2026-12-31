@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/blasto-1.43.0-beta/blasto-1.43.0-beta.zip",
     "sha256": "DC5703DA3CF57271A9D8C22564BA4BB6AC2F9F21B4469630EA981B34BFA37B8C",
     "size": 81559,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-31T03:21:49Z"
   },
   "install_size": 196726,
   "install": {
