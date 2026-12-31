@@ -1,0 +1,49 @@
+{
+  "spec_version": 1,
+  "id": "MLMVoices",
+  "type": "mod",
+  "version": "1.0.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-31T06:13:47Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/MLMVoices-1.0.0/MLMVoices-1.0.0.zip",
+    "sha256": "A7F59D8DCA690AB482CD633FB47587E786E1FE0AAD905A85FC4EDAE8A68157B6",
+    "size": 13918303,
+    "content_type": "application/zip"
+  },
+  "install_size": 14259643,
+  "install": {
+    "root": "MLMVoices",
+    "derived": true
+  },
+  "dependencies": [
+    {
+      "id": "KittenJeb",
+      "kind": "required",
+      "min": "1.3.1",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/MLMVoices-1.0.0",
+  "changelog_text": "Radio calls for the Starship flights of MLM: 66 short cuts, each played when its moment happens in your flight. When the ship is caught, you hear the clip from the stream of flight 15. It has its own switch. Needs KittenJeb 1.3.1 or newer.\n\nPut the `MLMVoices` folder in `Documents/My Games/Kitten Space Agency/mods`, next to KittenJeb. Turn the voices on or off in the STARSHIP tab. Remove the folder to take them out.\n\nThe recordings are short cuts from SpaceX's public launch broadcasts and belong to SpaceX. This is a free fan mod, not made, approved or endorsed by SpaceX, and the MLM license does not cover the recordings. The clip from flight 15 is shared free of charge with SpaceX's permission. If the rights holder asks, they will be taken down.",
+  "listing": {
+    "name": "MLM Voices",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "Optional radio calls for the Starship flights of MLM. https://github.com/LPATAN1/MLM",
+    "description": "Radio calls during the Starship flights of MLM, each when it happens. Needs KittenJeb 1.3.1 or newer.\n\nThe recordings are short cuts from SpaceX's public launch broadcasts and belong to SpaceX. This is a free fan mod, not made, approved or endorsed by SpaceX. The clip from flight 15 is shared free of charge with SpaceX's permission.\n\nhttps://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-Recordings-belong-to-SpaceX",
+    "tags": [
+      "audio"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
