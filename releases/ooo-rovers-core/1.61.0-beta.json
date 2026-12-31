@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/ooo-rovers-core-1.61.0-beta/ooo-rovers-core-1.61.0-beta.zip",
     "sha256": "7D7597B1AD21A25F7F9681D7FB4D4660302862C49A1BDC3BC45CA140C14166BE",
     "size": 672344,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-31T17:01:50Z"
   },
   "install_size": 1317492,
   "install": {
