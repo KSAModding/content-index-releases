@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "Quicksave",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-31T19:11:41Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/Onyxms/KSA-Quicksave/releases/download/v0.1.0/Quicksave-0.1.0.zip",
+    "sha256": "D856BB971C28DF0A90E67CCFD36EE2FCAA0C7263D3EF5E8F0578AB269B527CC8",
+    "size": 8405,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 16493,
+  "install": {
+    "root": "Quicksave",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Onyxms/KSA-Quicksave/releases/tag/v0.1.0",
+  "changelog_text": "**Download `Quicksave-0.1.0.zip` below**, not \"Source code\". Needs KSA 2026.12.16 or later and StarMap 0.5.4 or later.\n\nThe first version of Quicksave: quicksaves on the same keys as in KSP.\n\n### Added\n- **F5** saves the game as `quicksave`. Each F5 writes over it.\n- **Hold F9** to load the quicksave. A short press does nothing.\n- **Alt+F5** saves under a name you type.\n- **Alt+F9** opens the list of saves.\n- **A page in the QoLity menu** (Mods > QoLity), which all seven QoLity mods share.\n\n### Changed\n- **The flight plan moves from F5 to Shift+F5.**\n\n### Install\nPut the `Quicksave` folder from the zip in `Documents\\My Games\\Kitten Space Agency\\mods`. Start the game through StarMap and click Enable when it finds Quicksave.\n\nThe full list is in [CHANGELOG.md](https://github.com/Onyxms/KSA-Quicksave/blob/main/CHANGELOG.md).",
+  "listing": {
+    "name": "Quicksave",
+    "authors": [
+      "Onyx"
+    ],
+    "abstract": "Quicksaves on the keys from Kerbal Space Program: F5 saves, hold F9 to load.",
+    "description": "# Quicksave\n\nQuicksaves on the same keys as in Kerbal Space Program.\n\n![The game right after a quicksave](ksa-image:1-quicksaved)\n\n- **F5** saves the game.\n- **Hold F9** to load that save. A short press does nothing, so you cannot load by accident.\n- **Alt+F5** saves under a name you type.\n- **Alt+F9** opens the list of saves.\n- **Shift+F5** opens the flight plan. The game has this on F5.\n\nThe quicksave is a normal save called **quicksave**, which you will see in your save list. Each F5 writes over it.\n\nThe keys work in flight, not in the vehicle editor.\n\n## The QoLity menu\n\nThis is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.\n\n## Requirements\n\n- **StarMap** (the KSA code mod loader)\n\n## Links\n\n- [Source and changelog](https://github.com/Onyxms/KSA-Quicksave)\n- [Bug reports and ideas](https://github.com/Onyxms/KSA-Quicksave/issues)\n\nReleased under the MIT license.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/",
+      "repository": "https://github.com/Onyxms/KSA-Quicksave",
+      "bugtracker": "https://github.com/Onyxms/KSA-Quicksave/issues"
+    }
+  }
+}
