@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/magic-legs-1.15.0-beta/magic-legs-1.15.0-beta.zip",
     "sha256": "C6AE297829F7B9B945690DB9011894CF9578BDA1E882103E3A04C8B8B5D95BC0",
     "size": 1384,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-31T22:12:03Z"
   },
   "install_size": 1572,
   "install": {
