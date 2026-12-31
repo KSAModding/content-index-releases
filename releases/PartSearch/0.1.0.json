@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "PartSearch",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-31T19:09:59Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/Onyxms/KSA-Part-Search/releases/download/v0.1.0/PartSearch-0.1.0.zip",
+    "sha256": "FED2AD475B82C35C6CA912CBB8C8A0ECF8F3222253009A33D936C953D3D9B755",
+    "size": 9951,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 19057,
+  "install": {
+    "root": "PartSearch",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Onyxms/KSA-Part-Search/releases/tag/v0.1.0",
+  "changelog_text": "**Download `PartSearch-0.1.0.zip` below**, not \"Source code\". Needs KSA 2026.12.16 or later and StarMap 0.5.4 or later.\n\nThe first version of Part Search: a search box above the parts in the vehicle editor.\n\n### Added\n- **Search all categories at once.** Type more words to narrow it down.\n- **It looks in names, ids and categories,** also of parts from other mods.\n- **Ctrl+F** jumps to the search box, and the X next to it clears it.\n- The size filter keeps working.\n- **A page in the QoLity menu** (Mods > QoLity), which all seven QoLity mods share.\n\n### Install\nPut the `PartSearch` folder from the zip in `Documents\\My Games\\Kitten Space Agency\\mods`. Start the game through StarMap and click Enable when it finds PartSearch.\n\nThe full list is in [CHANGELOG.md](https://github.com/Onyxms/KSA-Part-Search/blob/main/CHANGELOG.md).",
+  "listing": {
+    "name": "Part Search",
+    "authors": [
+      "Onyx"
+    ],
+    "abstract": "A search box above the parts in the vehicle editor, with Ctrl+F to jump to it.",
+    "description": "# Part Search\n\nA search box above the parts in the vehicle editor.\n\n![Searching for tank](ksa-image:1-search-tank)\n\n- Type a word, such as **tank** or **LR91**, and you see every part that fits, from all categories.\n- Type more words to narrow it down.\n- It looks in the names, the ids and the categories of the parts, also those from other mods.\n- The size filter keeps working.\n- **Ctrl+F** jumps to the search box, and the X next to it clears it.\n\n![Searching for an engine from another mod](ksa-image:2-search-verdure)\n\n## The QoLity menu\n\nThis is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.\n\n## Requirements\n\n- **StarMap** (the KSA code mod loader)\n\n## Links\n\n- [Source and changelog](https://github.com/Onyxms/KSA-Part-Search)\n- [Bug reports and ideas](https://github.com/Onyxms/KSA-Part-Search/issues)\n\nReleased under the MIT license.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/",
+      "repository": "https://github.com/Onyxms/KSA-Part-Search",
+      "bugtracker": "https://github.com/Onyxms/KSA-Part-Search/issues"
+    }
+  }
+}
