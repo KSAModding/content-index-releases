@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/influenced-1.36.0-beta/influenced-1.36.0-beta.zip",
     "sha256": "BD2215955CE781EC615AFEDB0D3A8E4A2D6694D1F5FC518C212CD0C0D6BB574B",
     "size": 4341056,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-31T17:01:33Z"
   },
   "install_size": 4665306,
   "install": {
