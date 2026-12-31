@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/ooo-rovers-core-1.34.0/ooo-rovers-core-1.34.0.zip",
     "sha256": "79B1A8927E146306EC758076728B01FCE8111FCD2222C87D3EF3DD7E5033EF19",
     "size": 449323,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-31T18:01:47Z"
   },
   "install_size": 1056237,
   "install": {
