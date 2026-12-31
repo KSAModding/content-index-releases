@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/ooo-launch-complex-1.21.0-beta/ooo-launch-complex-1.21.0-beta.zip",
     "sha256": "EC1D3C592F3A323D23273EDAE0458B19ED4F3E3DCBBEE4F4C282E3AD2A8371FC",
     "size": 64216164,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-31T17:42:04Z"
   },
   "install_size": 99941845,
   "install": {
