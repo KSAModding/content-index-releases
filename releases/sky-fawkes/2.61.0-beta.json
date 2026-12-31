@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/sky-fawkes-2.61.0-beta/sky-fawkes-2.61.0-beta.zip",
     "sha256": "C1AF003A3126CB78E727B7A3FE3589E06C5F51252AA74E2A44B84BA29356DB61",
     "size": 173064,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2026-12-31T00:02:10Z"
   },
   "install_size": 385946,
   "install": {
