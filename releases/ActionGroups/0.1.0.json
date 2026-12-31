@@ -1,0 +1,48 @@
+{
+  "spec_version": 1,
+  "id": "ActionGroups",
+  "type": "mod",
+  "version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2026-12-31T19:09:05Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/Onyxms/KSA-Action-Groups/releases/download/v0.1.0/ActionGroups-0.1.0.zip",
+    "sha256": "7FA36C8E85488281A9DA090D0457E6BDC8F62F2E439266CA4B99738A6D7C8264",
+    "size": 17242,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 33399,
+  "install": {
+    "root": "ActionGroups",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/Onyxms/KSA-Action-Groups/releases/tag/v0.1.0",
+  "changelog_text": "**Download `ActionGroups-0.1.0.zip` below**, not \"Source code\". Needs KSA 2026.12.16 or later and StarMap 0.5.4 or later.\n\nThe first version of Action Groups: number keys that work the parts you choose, and an abort key.\n\n### Added\n- **Ten groups on 1 to 9 and 0.** They work engines, thrusters, lights, solar panels, landing legs, decouplers and parachutes.\n- **Abort on Backspace.** It stops engines that run and starts engines that are off, so tick your main engines too.\n- **A button in the vehicle editor,** in the staging list, to set them up. Ctrl+G opens the same page, also in flight.\n- **Groups are saved** with your vehicles and your games.\n- **A page in the QoLity menu** (Mods > QoLity), which all seven QoLity mods share.\n\n### Good to know\n- An engine that a group switches on needs the ignition (Z) before it burns. Abort turns the ignition on by itself.\n- The vehicle needs a crew or a working probe core.\n\n### Install\nPut the `ActionGroups` folder from the zip in `Documents\\My Games\\Kitten Space Agency\\mods`. Start the game through StarMap and click Enable when it finds ActionGroups.\n\nThe full list is in [CHANGELOG.md](https://github.com/Onyxms/KSA-Action-Groups/blob/main/CHANGELOG.md).",
+  "listing": {
+    "name": "Action Groups",
+    "authors": [
+      "Onyx"
+    ],
+    "abstract": "Number keys that work the parts you choose, and an abort on Backspace.",
+    "description": "# Action Groups\n\nNumber keys that work the parts you choose, and an abort key.\n\n![The Action Groups page and its button in the staging list](ksa-image:1-window)\n\n- **1 to 9 and 0** work the parts in that group, in flight.\n- **Backspace** aborts, in flight.\n- **ACTION GROUPS** in the staging list of the vehicle editor opens the page where you set them up. **Ctrl+G** opens it too, also in flight, if you want to change something after launch.\n\nTick what each key should do. Point at a row to see the part light up on your vehicle. Parts placed in symmetry share one row.\n\nGroups can switch engines, thrusters and lights on and off, deploy and retract solar panels and landing legs, decouple, open parachutes and cut them. They are saved with your vehicles and your games.\n\n**Engines need the ignition.** An engine that a group switches on starts burning once the ignition is on (Z), the same as with staging. Abort turns the ignition on by itself.\n\nThe vehicle must be under control, so it needs a crew or a working probe core.\n\n## Setting up an abort\n\n![An abort during the climb](ksa-image:2-abort)\n\nAbort stops engines that run and starts engines that are off. For a capsule with an escape tower, tick under Abort:\n\n1. the main engines that would be running,\n2. the decoupler under the capsule,\n3. the engine of the escape tower, but not its decoupler.\n\nDo not forget the main engines, or your own rocket will chase the capsule.\n\n## The QoLity menu\n\nThis is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.\n\n## Requirements\n\n- **StarMap** (the KSA code mod loader)\n\n## Links\n\n- [Source and changelog](https://github.com/Onyxms/KSA-Action-Groups)\n- [Bug reports and ideas](https://github.com/Onyxms/KSA-Action-Groups/issues)\n\nReleased under the MIT license.\n",
+    "license": "MIT",
+    "tags": [
+      "gameplay",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/",
+      "repository": "https://github.com/Onyxms/KSA-Action-Groups",
+      "bugtracker": "https://github.com/Onyxms/KSA-Action-Groups/issues"
+    }
+  }
+}
