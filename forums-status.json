@@ -9,14 +9,29 @@
       "in_sitemap": true
     },
     {
+      "id": "ActionGroups",
+      "thread": 2586,
+      "in_sitemap": false
+    },
+    {
       "id": "AdvancedFlightComputer",
       "thread": 783,
       "in_sitemap": true
     },
     {
+      "id": "Alarms",
+      "thread": 2586,
+      "in_sitemap": false
+    },
+    {
       "id": "AndoyaSpaceport",
       "thread": 1635,
       "in_sitemap": true
+    },
+    {
+      "id": "Autosave",
+      "thread": 2586,
+      "in_sitemap": false
     },
     {
       "id": "beiks-flight-planning-essentials-pack",
@@ -389,6 +404,11 @@
       "in_sitemap": true
     },
     {
+      "id": "PartSearch",
+      "thread": 2586,
+      "in_sitemap": false
+    },
+    {
       "id": "PawPrints",
       "thread": 1726,
       "in_sitemap": true
@@ -442,6 +462,11 @@
       "id": "PurrlineTessera",
       "thread": 1698,
       "in_sitemap": true
+    },
+    {
+      "id": "Quicksave",
+      "thread": 2586,
+      "in_sitemap": false
     },
     {
       "id": "RealAtmospheres",
@@ -512,6 +537,11 @@
       "id": "unscience",
       "thread": 1261,
       "in_sitemap": true
+    },
+    {
+      "id": "VABShortcuts",
+      "thread": 2586,
+      "in_sitemap": false
     },
     {
       "id": "wing-walker",
