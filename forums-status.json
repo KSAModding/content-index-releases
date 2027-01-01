@@ -1,7 +1,7 @@
 {
   "spec_version": 1,
-  "checked_at": "2026-12-31T20:23:07Z",
-  "counted_at": "2026-12-31T20:23:07Z",
+  "checked_at": "2027-01-01T20:23:13Z",
+  "counted_at": "2027-01-01T20:23:13Z",
   "listings": [
     {
       "id": "AccelerationAbsorbers",
@@ -11,7 +11,7 @@
     {
       "id": "ActionGroups",
       "thread": 2586,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "AdvancedFlightComputer",
@@ -21,7 +21,7 @@
     {
       "id": "Alarms",
       "thread": 2586,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "AndoyaSpaceport",
@@ -31,7 +31,7 @@
     {
       "id": "Autosave",
       "thread": 2586,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "beiks-flight-planning-essentials-pack",
@@ -46,7 +46,7 @@
     {
       "id": "carbon-nite-nite",
       "thread": 2594,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "CharacterManager",
@@ -391,7 +391,7 @@
     {
       "id": "one-small-step",
       "thread": 2579,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "ooo-launch-complex",
@@ -421,7 +421,7 @@
     {
       "id": "PartSearch",
       "thread": 2586,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "PawPrints",
@@ -481,12 +481,12 @@
     {
       "id": "QoLity",
       "thread": 2586,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "Quicksave",
       "thread": 2586,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "RealAtmospheres",
@@ -566,7 +566,7 @@
     {
       "id": "VABShortcuts",
       "thread": 2586,
-      "in_sitemap": false
+      "in_sitemap": true
     },
     {
       "id": "wing-walker",
