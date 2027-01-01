@@ -12,7 +12,8 @@
     "url": "https://github.com/meow-sci/many-mods/releases/download/magic-legs-1.7.0/magic-legs-1.7.0.zip",
     "sha256": "E08066025CA869545B6A802E229532DB0517D69B77635A6985F0CEBE944AA81A",
     "size": 1380,
-    "content_type": "application/zip"
+    "content_type": "application/zip",
+    "unavailable_since": "2027-01-01T02:51:33Z"
   },
   "install_size": 1566,
   "install": {
