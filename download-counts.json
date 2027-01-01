@@ -2274,16 +2274,16 @@
     },
     {
       "id": "Endurance1",
-      "total": 15,
+      "total": 16,
       "hosts": {
-        "ksamods": 15
+        "ksamods": 16
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 15,
+          "total": 16,
           "hosts": {
-            "ksamods": 15
+            "ksamods": 16
           }
         }
       ]
@@ -5603,16 +5603,16 @@
     },
     {
       "id": "LunarLander",
-      "total": 84,
+      "total": 85,
       "hosts": {
-        "ksamods": 84
+        "ksamods": 85
       },
       "releases": [
         {
           "version": "1.0.0",
-          "total": 84,
+          "total": 85,
           "hosts": {
-            "ksamods": 84
+            "ksamods": 85
           }
         }
       ]
