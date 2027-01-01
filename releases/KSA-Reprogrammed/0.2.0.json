@@ -8,6 +8,8 @@
   "release_date": "2026-12-23T17:44:11Z",
   "game_min": "2026.12.7.6067",
   "game_min_revision": 6067,
+  "game_max": "2026.12.7.6067",
+  "game_max_revision": 6067,
   "os": [
     "windows"
   ],
