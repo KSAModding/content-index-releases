@@ -529,6 +529,11 @@
       "in_sitemap": true
     },
     {
+      "id": "stargato",
+      "thread": 2602,
+      "in_sitemap": false
+    },
+    {
       "id": "StarMap",
       "thread": 384,
       "in_sitemap": true
