@@ -1,0 +1,79 @@
+{
+  "spec_version": 1,
+  "id": "KSA-Reprogrammed",
+  "type": "mod",
+  "version": "0.2.1",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2027-01-01T14:41:40Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "game_max": "2026.12.16.6121",
+  "game_max_revision": 6121,
+  "os": [
+    "windows"
+  ],
+  "download": {
+    "url": "https://github.com/KSA-Reprogrammed/core/releases/download/v0.2.1/KSA-Reprogrammed-0.2.1.zip",
+    "sha256": "C5AB84CF143DBD6FB7C0E04BE846B3C9F3EC1F0E56D2F4F9C16D65CD1CFCD9B0",
+    "size": 44615412,
+    "content_type": "application/x-zip-compressed"
+  },
+  "install_size": 117809200,
+  "install": {
+    "root": "KSA-Reprogrammed",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "KSP-Characters",
+      "kind": "recommends",
+      "min": "0.8.0",
+      "source": "authored"
+    },
+    {
+      "id": "CharacterManager",
+      "kind": "recommends",
+      "min": "0.5.1",
+      "source": "authored"
+    },
+    {
+      "id": "KSAMainMenu",
+      "kind": "conflict",
+      "source": "authored"
+    },
+    {
+      "id": "RealAtmospheres",
+      "kind": "conflict",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/KSA-Reprogrammed/core/releases/tag/v0.2.1",
+  "changelog_text": "Update for KSA 2026.12.16.6121, where 0.2.0 crashes.\n\n**Needs KSA 2026.12.16.6121** and StarMap 0.5.4. On KSA 2026.12.7.6067, stay on 0.2.0.\n\n- The signal network follows the game's new routing, signal strength and signal delay.\n\n**Known issue:** seen from about 3 km away, the ground can be drawn a few metres off from where things stand.\n\nInstalling and first start are as in [0.2.0](https://github.com/KSA-Reprogrammed/core/releases/tag/v0.2.0). Your saves and export are kept.\n\n---\n\n**SHA-256**\n\n`c5ab84cf143dbd6fb7c0e04be846b3c9f3ec1f0e56d2f4f9c16d65cd1cfcd9b0`",
+  "listing": {
+    "name": "KSA Reprogrammed",
+    "authors": [
+      "KSA-Reprogrammed"
+    ],
+    "abstract": "KSP1 career mode in KSA. The parts, the KSC and the Kerbol system are imported from your own KSP install.",
+    "description": "KSP1 career mode in KSA. The parts, the KSC and the Kerbol system are imported from your own KSP install. Nothing of KSP is in the download.\n\n![The Kerbal Space Center in the evening](ksa-image:space-center)\n\n![Building a rocket in the VAB](ksa-image:vab)\n\n![Kerbal X lifting off](ksa-image:launch)\n\n## What's in\n\n- Career and sandbox: contracts, funds, strategies, crew, building upgrades\n- Community Tech Tree or stock\n- Experiments that run over time, Kerbalism-style. Transmit the data or bring it home\n- Relays and occlusion\n- SCANsat-style maps, telescopes\n- Docking, EVA, ladders, flags, IVA\n- VAB with part search, symmetry, merge and 17 action groups\n- Life support, stress, radiation\n- ISRU\n- Kerbol, KSRSS or KSA's Solar System\n\n![The tech tree](ksa-image:tech-tree)\n\n![The ship panel in orbit of Kerbin](ksa-image:ship-panel)\n\n![Laythe in front of Jool](ksa-image:laythe)\n\n![Planting a flag on the Mun](ksa-image:flag)\n\nThe planets in these screenshots use Parallax Continued and blackrack's volumetric clouds. Both are optional and aren't downloaded automatically.\n\n## First start\n\nNeeds Windows, KSP 1.12.5 installed, and about 6 GB free on the disk your saves are on. It used 7.6 GB of graphics memory at 1080p.\n\n1. Want Kerbals instead of kittens? Install KSP Characters and Character Manager first.\n2. Start the game. It finds your KSP and lists the mods it builds on.\n3. Press EXPORT. It downloads what you lack (up to 350 MB), then restarts by itself. A few minutes, first time only.\n\nYour KSP is only read. Your settings and what is made from KSP are kept when the mod is updated or removed.\n\nIt has its own title screen and skies, made from Kitten Main Menu by ghost225 and Real Atmospheres by Brimfyr, so it can't run beside those two.\n\nUnofficial fan mod, not affiliated with RocketWerkz or the owners of Kerbal Space Program. Credits and licences are in NOTICES.txt.\n",
+    "license": "LicenseRef-KSA-Reprogrammed AND MIT AND OFL-1.1 AND PSF-2.0 AND BSD-3-Clause",
+    "tags": [
+      "gameplay",
+      "parts",
+      "celestial",
+      "user-interface"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-reprogrammed-0-2-0-ksp1-career-mode-in-ksa.2424/",
+      "repository": "https://github.com/KSA-Reprogrammed/core",
+      "bugtracker": "https://github.com/KSA-Reprogrammed/core/issues",
+      "patreon": "https://www.patreon.com/KSAReprogrammed"
+    }
+  }
+}
