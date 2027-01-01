@@ -1,0 +1,51 @@
+{
+  "spec_version": 1,
+  "id": "carbon-nite-nite",
+  "type": "mod",
+  "version": "1.9.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2027-01-01T23:33:49Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/carbon-nite-nite-1.9.0-beta/carbon-nite-nite-1.9.0-beta.zip",
+    "sha256": "20329C24500C3183BB97530ACA1848284385C299F4144C4E4017251BF6D5D791",
+    "size": 23163509,
+    "content_type": "application/zip"
+  },
+  "install_size": 23835222,
+  "install": {
+    "root": "carbon-nite-nite",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/carbon-nite-nite-1.9.0-beta",
+  "changelog_text": "Changes since [`carbon-nite-nite-1.8.0-beta`](https://github.com/meow-sci/many-mods/compare/carbon-nite-nite-1.8.0-beta...carbon-nite-nite-1.9.0-beta).\n\n### Fixes\n\n- make the cryotube withstand extreme impacts (522408d)\n\n**Updating:** back up any settings files in your existing `carbon-nite-nite/` mod folder, delete that old folder, extract the new `carbon-nite-nite/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Carbon Nite Nite",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A carbonite cryotube for kittens on long flights",
+    "description": "Mount an Out of Options cryotube on a crew cabin or snap tubes together on the top, bottom, sides or back. The foil rolls down and takes the shape of the kitten in one of five poses. Frost spreads around the glass.\n\n- Show the capture cone as a visual debug aide.\n- Send an EVA kitten up to 15 m in front of the unit into carbonite stasis.\n- Awesome sound effects\n- Wake the kitten back to EVA\n- 100 J to enter stasis, 50 J to thaw. No power draw in stasis\n- Dot-matrix display for status and kitten name\n- Freezing means no use of food, water, oxygen and scrubber capacity while asleep\n- Carbonite to shield kittens from radiation\n- Persists in game save state\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)",
+    "license": "MIT",
+    "tags": [
+      "parts",
+      "crew",
+      "life-support"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/carbon-nite-nite-kitten-stasis.2594/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/carbon-nite-nite",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/carbon-nite-nite",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
