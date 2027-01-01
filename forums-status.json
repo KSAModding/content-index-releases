@@ -79,6 +79,11 @@
       "in_sitemap": true
     },
     {
+      "id": "dance-party",
+      "thread": 2601,
+      "in_sitemap": false
+    },
+    {
       "id": "DarkSky",
       "thread": 1887,
       "in_sitemap": true
