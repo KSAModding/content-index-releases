@@ -59,6 +59,11 @@
       "in_sitemap": true
     },
     {
+      "id": "clamps",
+      "thread": 2600,
+      "in_sitemap": false
+    },
+    {
       "id": "CompactHUD",
       "thread": 1448,
       "in_sitemap": true
