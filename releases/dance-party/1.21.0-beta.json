@@ -1,0 +1,52 @@
+{
+  "spec_version": 1,
+  "id": "dance-party",
+  "type": "mod",
+  "version": "1.21.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2027-01-01T17:52:54Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/dance-party-1.21.0-beta/dance-party-1.21.0-beta.zip",
+    "sha256": "94607EB74EE9208C3E1677F0EA041F7B9EA1CDE92FC1B6D7C6C471933C33242D",
+    "size": 2377956,
+    "content_type": "application/zip"
+  },
+  "install_size": 3809927,
+  "install": {
+    "root": "dance-party",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/dance-party-1.21.0-beta",
+  "changelog_text": "Changes since [`dance-party-1.20.0`](https://github.com/meow-sci/many-mods/compare/dance-party-1.20.0...dance-party-1.21.0-beta).\n\n### Features\n\n- play Moonwalk four times by default and let players choose the count (3d5e6ac)\n- moonwalk backward on the ground with the backpack on (fb0448d)\n- add a four-step Moonwalk loop for Blender review (461eb16)\n\n### Fixes\n\n- swing arms beside the backpack and play Moonwalk once by default (5f8682f)\n\n**Updating:** back up any settings files in your existing `dance-party/` mod folder, delete that old folder, extract the new `dance-party/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Dance Party",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A customizable radial menu for EVA dances and local audio",
+    "description": "Press Shift+E on EVA to dance, play your own audio or start both with one button\n\n- Organize dances and tracks into nested wheels with up to 12 buttons each and customize each button’s two-line label\n- The backpack drops behind the kitten and slide back on when the dance ends\n- Switch between kittens to build a group dance! Each kitten keeps dancing and plays its own audio\n- Import local audio files, rescan the audio folder and add display labels\n- Set volume, speed, start delay, repeats and time between plays per button\n- Play Windmill Floss, You can't C me, Dab, Griddy, Neat or Moon Shot once or on a loop\n- Moon Shot chips a physical golf ball\n- Neat uses a camera prop with a working shutter and flash\n- Press Escape to interrupt with a short audio fade out\n- Radial menu works even with the HUD hidden\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)\n\n![screen7](ksa-image:screen7)",
+    "license": "MIT",
+    "tags": [
+      "eva",
+      "animation",
+      "audio",
+      "visual"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/dance-party.2601/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/dance-party",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/dance-party",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
