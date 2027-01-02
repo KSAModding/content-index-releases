@@ -1,0 +1,51 @@
+{
+  "spec_version": 1,
+  "id": "stargato",
+  "type": "mod",
+  "version": "1.9.0-beta",
+  "version_scheme": "semver",
+  "release_status": "testing",
+  "release_date": "2027-01-02T02:48:43Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/meow-sci/many-mods/releases/download/stargato-1.9.0-beta/stargato-1.9.0-beta.zip",
+    "sha256": "F4D6336BF7EAC5368E98B60E9B86954B8E7D65C65DD9201B3C99356D2B7AB5F7",
+    "size": 1561237,
+    "content_type": "application/zip"
+  },
+  "install_size": 2026682,
+  "install": {
+    "root": "stargato",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [],
+  "changelog": "https://github.com/meow-sci/many-mods/releases/tag/stargato-1.9.0-beta",
+  "changelog_text": "Changes since [`stargato-1.8.0`](https://github.com/meow-sci/many-mods/compare/stargato-1.8.0...stargato-1.9.0-beta).\n\nNo user-facing changes; rebuilt from the current sources.\n\n**Updating:** back up any settings files in your existing `stargato/` mod folder, delete that old folder, extract the new `stargato/` folder from this ZIP, then restore your saved settings. Restart KSA after updating.",
+  "listing": {
+    "name": "Stargato",
+    "authors": [
+      "Alex",
+      "aka tomservo"
+    ],
+    "abstract": "A handheld projector that links two walk-through gates for EVA kittens",
+    "description": "Portals!\n\nPress **P** on EVA to draw your portal gun and toggle the HUD\n\nThen click two visible surfaces, including terrain, rocks and vehicle hulls. \n\nChoose a color from four channels on the HUD. Each pair has one solid rim and one dashed rim. \n\nGuns on the same channel share their portals, even across different Kittens!  Link between different planets!\n\n- **P** draws the portal gun or stows the projector (leaves portals open)\n- Walk, jump or drive into the front of either portal and carry your momentum through the other\n- A wide rover transfers when its center crosses\n- Use **V** or the HUD to start parallel or perpendicular to a surface\n- Hold and drag to pivot during initial creation\n- Press **G** to switch ends or use the Translate, Rotate and Scale gizmos on a portal\n- Right-click to choose a solid or dashed rim for the next shot\n- Portals can follow moving hulls or link two planets\n- Move or resize the HUD\n- Select the active channel with one click, change the default size from 50% to 500% and use Apply to resize existing portals\n- Fire again to move the indicated end\n- Press **O** to clear portals on the selected channel\n- Set the reveal time and menu transparency in **Mods > Stargato**\n\n## Media\n\n![screen1](ksa-image:screen1)\n\n![screen2](ksa-image:screen2)\n\n![screen3](ksa-image:screen3)\n\n![screen4](ksa-image:screen4)\n\n![screen5](ksa-image:screen5)\n\n![screen6](ksa-image:screen6)\n\n![screen7](ksa-image:screen7)",
+    "license": "MIT",
+    "tags": [
+      "eva",
+      "kittens",
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/stargato-portals.2602/",
+      "homepage": "https://github.com/meow-sci/many-mods/tree/main/mods/stargato",
+      "repository": "https://github.com/meow-sci/many-mods/tree/main/mods/stargato",
+      "bugtracker": "https://github.com/meow-sci/many-mods/issues"
+    }
+  }
+}
