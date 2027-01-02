@@ -1,0 +1,84 @@
+{
+  "spec_version": 1,
+  "id": "KittenJeb",
+  "type": "mod",
+  "version": "1.4.0",
+  "version_scheme": "semver",
+  "release_status": "stable",
+  "release_date": "2027-01-02T01:53:51Z",
+  "game_min": "2026.12.16.6121",
+  "game_min_revision": 6121,
+  "download": {
+    "url": "https://github.com/LPATAN1/MLM/releases/download/KittenJeb-1.4.0/KittenJeb.zip",
+    "sha256": "A51C9A921684A140826CFD8AF1B1E100A73919C9168E08575387C9C295E6521D",
+    "size": 77086114,
+    "content_type": "application/zip"
+  },
+  "install_size": 240578631,
+  "install": {
+    "root": "KittenJeb",
+    "derived": true
+  },
+  "loader": {
+    "id": "StarMap",
+    "min": "0.5.4",
+    "source": "authored"
+  },
+  "dependencies": [
+    {
+      "id": "KittenJebParts",
+      "kind": "required",
+      "min": "1.4.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenCam",
+      "kind": "recommends",
+      "min": "1.4.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenToolCam",
+      "kind": "recommends",
+      "min": "1.1.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenIce",
+      "kind": "recommends",
+      "min": "1.4.0",
+      "source": "authored"
+    },
+    {
+      "id": "KittenPlasma",
+      "kind": "recommends",
+      "min": "1.4.0",
+      "source": "authored"
+    },
+    {
+      "id": "MLMVoices",
+      "kind": "recommends",
+      "min": "1.0.0",
+      "source": "authored"
+    }
+  ],
+  "changelog": "https://github.com/LPATAN1/MLM/releases/tag/KittenJeb-1.4.0",
+  "changelog_text": "# MLM 1.4.0: Mars, and a ship for your own payloads\n\n**This version needs Kitten Space Agency 2026.12.16.6121 or newer.** Copy your save before updating.\n\nEverything marked **EXPERIMENTAL** is still in development, and parts of it have had little testing. Expect bugs, and save before each trip.\n\n## New: Starship V3 Cargo\n\n- A ship V3 with big bay doors, for up to 110 t of **your own payload**. Build it inside the bay or load a craft you have saved.\n- The payload builder shows the mass, whether it fits and whether it can get out through the doors.\n- In orbit, one button turns the ship, opens the doors and lets the payload go. The ship then comes home to the tower as always.\n- A payload lift in the Gigabay puts a payload into a ship that is already built, or takes it out.\n- **Rideshare missions.** A turning column with 24 or 60 satellites from paying customers.\n- **Refuelling port** for the ship V3 and the V3 Cargo: they can now meet a depot, dock and fill up.\n\n## New: Mars (EXPERIMENTAL)\n\n- **Go to Mars.** Press one button with a refuelled V3 Cargo. It waits for the window, leaves, corrects its course and lands by itself. Choose straight in, straight in and about six months, or into an orbit first.\n- **Landing legs** and a **Mars cargo lift**, fitted to a V3 Cargo when you launch it or in the Gigabay.\n- **Make propellant there.** Build a plant or a level 2 fuel farm that turns air and ice into methane and oxygen. A robot plugs into the ship and fills it.\n- **Come home.** A full ship waits for its window, lifts off, crosses back to Earth, brakes before the air and is **caught by the tower**.\n- Mars has its own ground, with ice, iron and copper, and its own recipes for building parts.\n\n## New: big satellites and telescopes (EXPERIMENTAL)\n\n- Contracts for large satellites that come ready in the bay and unfold in orbit.\n- The telescopes work: point them at a world, zoom in, and measure its map and its air.\n\n## New: the Nomad rover (EXPERIMENTAL)\n\n- A pressurised rover you can walk into, with an airlock, bunks, a science bench and working screens.\n- Send it as cargo to the Moon or to Mars. Mars will get its own version later.\n- The DEBUG tab of the BASE window can also set down a rover, or a kitten, to try things out.\n\n## Changed\n\n- **Spawn depot costs more**: 475 M full, a quarter more than launching the depot and its 13 tankers yourself. It is there for anyone who does not want to fly them all.\n- The free mining machines are now in the DEBUG tab.\n- A ship launched to a depot now corrects its climb to arrive about 700 m from it.\n- From Mission control or the pad you can choose where a ship goes: its own orbit, or a depot.\n\n## Fixed\n\n- **Ships keep their signal away from Earth.** With nobody at the controls, a ship refused every order when the Moon was between it and the Earth. Relays around the Moon and Mars now keep it connected.\n- Ships and payloads are now created at a safe moment. This could crash 1.3.1.\n- High time warp while waiting for a launch to a depot.\n- What you choose for the lunar Cargo's two crates is what flies, in every combination.\n- The live cameras show the sea and the ground better.\n\n## Known issues\n\n- At x1,000,000 warp the game can freeze for up to a minute.\n- Small course corrections on the way to Mars and back were reworked just before this release.\n- The live cameras do not have the sun's shadows yet.\n- If you are short on video memory, expect lower fps near Starbase.\n\n## How to update\n\nDelete the six MLM mod folders and install the new ones. Settings go back to default; colony and money are inside your save.\n\nIf something breaks, send the log with your report: `mods/KittenJeb/logs/KittenJeb.log`.\n\nMLM is a free fan mod, not made, approved or endorsed by SpaceX or any space agency.\n\nRoad and yard layout: © OpenStreetMap contributors, ODbL. Earth map of the tracker: NASA Earth Observatory, Blue Marble. Moon map: NASA's Scientific Visualization Studio. Composition of Mars' ground: 2001 Mars Odyssey Gamma Ray Spectrometer, NASA PDS.",
+  "listing": {
+    "name": "KittenJeb",
+    "authors": [
+      "LPATAN1"
+    ],
+    "abstract": "https://github.com/LPATAN1/MLM",
+    "description": "https://github.com/LPATAN1/MLM\n",
+    "license": "LicenseRef-MLM-License",
+    "tags": [
+      "gameplay"
+    ],
+    "links": {
+      "forums": "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/",
+      "repository": "https://github.com/LPATAN1/MLM",
+      "bugtracker": "https://github.com/LPATAN1/MLM/issues"
+    }
+  }
+}
